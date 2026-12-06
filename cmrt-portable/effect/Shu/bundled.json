@@ -1,0 +1,50 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Shu",
+    "plugin_id": "audio.mikey.Shu"
+  },
+  "origin": "bundled",
+  "presets": [
+    {
+      "json_key": "Shu preset",
+      "value": "Silk",
+      "display": "Shu: Silk"
+    },
+    {
+      "json_key": "Shu preset",
+      "value": "Drift",
+      "display": "Shu: Drift"
+    },
+    {
+      "json_key": "Shu preset",
+      "value": "Plate",
+      "display": "Shu: Plate"
+    },
+    {
+      "json_key": "Shu preset",
+      "value": "Classic",
+      "display": "Shu: Classic"
+    },
+    {
+      "json_key": "Shu preset",
+      "value": "Slap",
+      "display": "Shu: Slap"
+    },
+    {
+      "json_key": "Shu preset",
+      "value": "Spring",
+      "display": "Shu: Spring"
+    },
+    {
+      "json_key": "Shu preset",
+      "value": "Ether",
+      "display": "Shu: Ether"
+    },
+    {
+      "json_key": "Shu preset",
+      "value": "Ether Decay Max",
+      "display": "Shu: Ether Decay Max"
+    }
+  ]
+}

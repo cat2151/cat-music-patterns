@@ -1,0 +1,300 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Voyage Voyage",
+    "plugin_id": "com.MusicalEntropy.VoyageVoyagex1"
+  },
+  "origin": "bundled",
+  "presets": [
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Delay/Cryogenic Limbo",
+      "display": "Voyage Voyage: Delay/Cryogenic Limbo"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Delay/Gates of Mariana",
+      "display": "Voyage Voyage: Delay/Gates of Mariana"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Delay/Ghostlight Paradise",
+      "display": "Voyage Voyage: Delay/Ghostlight Paradise"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Delay/Glacial Halo Bloom",
+      "display": "Voyage Voyage: Delay/Glacial Halo Bloom"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Delay/Gravity Psalm",
+      "display": "Voyage Voyage: Delay/Gravity Psalm"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Delay/Horizon Resonator",
+      "display": "Voyage Voyage: Delay/Horizon Resonator"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Delay/New Territories Echoes",
+      "display": "Voyage Voyage: Delay/New Territories Echoes"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Delay/Whispered Ascension",
+      "display": "Voyage Voyage: Delay/Whispered Ascension"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Misc/Guitare de Voyage",
+      "display": "Voyage Voyage: Misc/Guitare de Voyage"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Misc/Hakka no Togame",
+      "display": "Voyage Voyage: Misc/Hakka no Togame"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Misc/Just Singing in the Rain",
+      "display": "Voyage Voyage: Misc/Just Singing in the Rain"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Misc/Santa Monica",
+      "display": "Voyage Voyage: Misc/Santa Monica"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Misc/Spacey Sub Vocals",
+      "display": "Voyage Voyage: Misc/Spacey Sub Vocals"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Misc/Vintage Tape Reverb",
+      "display": "Voyage Voyage: Misc/Vintage Tape Reverb"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Base Reverb",
+      "display": "Voyage Voyage: Reverbs/Base Reverb"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Bright and Cool",
+      "display": "Voyage Voyage: Reverbs/Bright and Cool"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Brighter Reverb",
+      "display": "Voyage Voyage: Reverbs/Brighter Reverb"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Diffusion Brawling",
+      "display": "Voyage Voyage: Reverbs/Diffusion Brawling"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Long Tails",
+      "display": "Voyage Voyage: Reverbs/Long Tails"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Medium Plate",
+      "display": "Voyage Voyage: Reverbs/Medium Plate"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Outer Space",
+      "display": "Voyage Voyage: Reverbs/Outer Space"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Short Hollowness",
+      "display": "Voyage Voyage: Reverbs/Short Hollowness"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Reverbs/Warm Wrap",
+      "display": "Voyage Voyage: Reverbs/Warm Wrap"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Astral Observatory",
+      "display": "Voyage Voyage: Spacecraft/Astral Observatory"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Classic Shimmer",
+      "display": "Voyage Voyage: Spacecraft/Classic Shimmer"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Cosmic Fifths",
+      "display": "Voyage Voyage: Spacecraft/Cosmic Fifths"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Galactic War Echoes",
+      "display": "Voyage Voyage: Spacecraft/Galactic War Echoes"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Hyperdrive Dispatch",
+      "display": "Voyage Voyage: Spacecraft/Hyperdrive Dispatch"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/No return expedition",
+      "display": "Voyage Voyage: Spacecraft/No return expedition"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Nonlinear Singularities",
+      "display": "Voyage Voyage: Spacecraft/Nonlinear Singularities"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Small commotion from the stars",
+      "display": "Voyage Voyage: Spacecraft/Small commotion from the stars"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Terria Incognita",
+      "display": "Voyage Voyage: Spacecraft/Terria Incognita"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Spacecraft/Truths of the world",
+      "display": "Voyage Voyage: Spacecraft/Truths of the world"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Gritty Rumble",
+      "display": "Voyage Voyage: Submarine/Gritty Rumble"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Halcyon Depths",
+      "display": "Voyage Voyage: Submarine/Halcyon Depths"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Lights in the shadows",
+      "display": "Voyage Voyage: Submarine/Lights in the shadows"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Ocean Depths Exploration",
+      "display": "Voyage Voyage: Submarine/Ocean Depths Exploration"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Search for new species",
+      "display": "Voyage Voyage: Submarine/Search for new species"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Sonar waves",
+      "display": "Voyage Voyage: Submarine/Sonar waves"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Sub Oscillations",
+      "display": "Voyage Voyage: Submarine/Sub Oscillations"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Underwater Abandoned City",
+      "display": "Voyage Voyage: Submarine/Underwater Abandoned City"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Submarine/Water in the hatches",
+      "display": "Voyage Voyage: Submarine/Water in the hatches"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Asteroids Rain",
+      "display": "Voyage Voyage: Textures/Asteroids Rain"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Barberpole Coral Riser Reverb",
+      "display": "Voyage Voyage: Textures/Barberpole Coral Riser Reverb"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Barberpole Star Riser Reverb",
+      "display": "Voyage Voyage: Textures/Barberpole Star Riser Reverb"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Beating of the stars",
+      "display": "Voyage Voyage: Textures/Beating of the stars"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Black matter",
+      "display": "Voyage Voyage: Textures/Black matter"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Chaotic Rumbling",
+      "display": "Voyage Voyage: Textures/Chaotic Rumbling"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Crowds from the depths",
+      "display": "Voyage Voyage: Textures/Crowds from the depths"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Crowds from the space",
+      "display": "Voyage Voyage: Textures/Crowds from the space"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Ethereal dissonance",
+      "display": "Voyage Voyage: Textures/Ethereal dissonance"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Fall of the Moon",
+      "display": "Voyage Voyage: Textures/Fall of the Moon"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Galaxy Territories",
+      "display": "Voyage Voyage: Textures/Galaxy Territories"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Invertebrate creature",
+      "display": "Voyage Voyage: Textures/Invertebrate creature"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Law of chaos",
+      "display": "Voyage Voyage: Textures/Law of chaos"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Law of relativity",
+      "display": "Voyage Voyage: Textures/Law of relativity"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Recollection of the Void",
+      "display": "Voyage Voyage: Textures/Recollection of the Void"
+    },
+    {
+      "json_key": "Voyage Voyage preset",
+      "value": "Textures/Sunken Paradise",
+      "display": "Voyage Voyage: Textures/Sunken Paradise"
+    }
+  ]
+}

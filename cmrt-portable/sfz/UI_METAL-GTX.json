@@ -1,0 +1,186 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "UI_METAL-GTX",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_metal-gtx/programs/01-metal-gtx full.sfz",
+        "reference": {
+          "display": "sfz/UI_METAL-GTX/Programs/01-METAL-GTX Full.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_METAL-GTX/Programs/01-METAL-GTX Full.sfz",
+          "path_rest": "sfz/UI_METAL-GTX/Programs/01-METAL-GTX Full.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 716,
+      "sfz_sample_bytes": 1251183303,
+      "sfz_sample_files": 2635,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (153 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_metal-gtx/programs/02-metal-gtx lite.sfz",
+        "reference": {
+          "display": "sfz/UI_METAL-GTX/Programs/02-METAL-GTX Lite.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_METAL-GTX/Programs/02-METAL-GTX Lite.sfz",
+          "path_rest": "sfz/UI_METAL-GTX/Programs/02-METAL-GTX Lite.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 797,
+      "sfz_sample_bytes": 383180805,
+      "sfz_sample_files": 1308,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (151 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_metal-gtx/programs/03-metal-gtx xtracking.sfz",
+        "reference": {
+          "display": "sfz/UI_METAL-GTX/Programs/03-METAL-GTX XTracking.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_METAL-GTX/Programs/03-METAL-GTX XTracking.sfz",
+          "path_rest": "sfz/UI_METAL-GTX/Programs/03-METAL-GTX XTracking.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 893,
+      "sfz_sample_bytes": 1251183303,
+      "sfz_sample_files": 2635,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (153 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_metal-gtx/programs/04-guitar chord central.sfz",
+        "reference": {
+          "display": "sfz/UI_METAL-GTX/Programs/04-Guitar Chord Central.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_METAL-GTX/Programs/04-Guitar Chord Central.sfz",
+          "path_rest": "sfz/UI_METAL-GTX/Programs/04-Guitar Chord Central.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 644,
+      "sfz_sample_bytes": 160436984,
+      "sfz_sample_files": 192,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (110 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_metal-gtx/programs/05-simple arpeggio.sfz",
+        "reference": {
+          "display": "sfz/UI_METAL-GTX/Programs/05-Simple Arpeggio.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_METAL-GTX/Programs/05-Simple Arpeggio.sfz",
+          "path_rest": "sfz/UI_METAL-GTX/Programs/05-Simple Arpeggio.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 121,
+      "sfz_sample_bytes": 37520268,
+      "sfz_sample_files": 19,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (8 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    }
+  ]
+}

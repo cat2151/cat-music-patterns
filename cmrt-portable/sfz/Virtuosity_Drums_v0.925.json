@@ -1,0 +1,3238 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "Virtuosity_Drums_v0.925",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/01-basic-kit.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/01-basic-kit.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/01-basic-kit.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/01-basic-kit.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "kickmic_kick_snoff_vl1_rr1 +47"
+        ],
+        [
+          36,
+          "kickmic_kick_snon_vl1_rr1 +47"
+        ],
+        [
+          37,
+          "kickmic_snare_stickshot1_vl1 +23"
+        ],
+        [
+          38,
+          "kickmic_snare_center_vl1 +107"
+        ],
+        [
+          39,
+          "kickmic_snare_offcenter_vl1 +107"
+        ],
+        [
+          40,
+          "kickmic_snare_rimshot_vl1 +35"
+        ],
+        [
+          41,
+          "kickmic_ltom_center_vl1 +47"
+        ],
+        [
+          42,
+          "kickmic_hh_closed_vl1_rr1 +48"
+        ],
+        [
+          43,
+          "kickmic_ltom_offcenter_vl1 +35"
+        ],
+        [
+          44,
+          "kickmic_hh_pedal_vl1_rr1 +36"
+        ],
+        [
+          45,
+          "kickmic_ltom_rimshot_vl1 +29"
+        ],
+        [
+          46,
+          "kickmic_hh_open_vl1_rr1 +35"
+        ],
+        [
+          47,
+          "kickmic_ltom_crossstick_vl1 +29"
+        ],
+        [
+          48,
+          "kickmic_htom_center_vl1 +47"
+        ],
+        [
+          49,
+          "kickmic_crash_crash_vl1_rr1 +35"
+        ],
+        [
+          50,
+          "kickmic_htom_offcenter_vl1 +47"
+        ],
+        [
+          51,
+          "kickmic_ride_ride_vl1_rr1 +35"
+        ],
+        [
+          53,
+          "kickmic_ride_bell_vl1_rr1 +26"
+        ],
+        [
+          54,
+          "Tamb1_Shake_rr1_Close +19"
+        ],
+        [
+          55,
+          "kickmic_flatride_crash_vl1 +11"
+        ],
+        [
+          56,
+          "Cowbell1_Normal_v1_rr1_Close +41"
+        ],
+        [
+          57,
+          "kickmic_crash_sizzle_vl1_rr1 +35"
+        ],
+        [
+          58,
+          "Vibraslap1_1_Hit_1_70_rr1_Close +31"
+        ],
+        [
+          59,
+          "kickmic_flatride_ride_vl1_rr1 +35"
+        ],
+        [
+          60,
+          "BongoH_Hit1_v1_rr1_Close +47"
+        ],
+        [
+          61,
+          "BongoL_Hit1_v1_rr1_Close +47"
+        ],
+        [
+          62,
+          "Conga_17_HitHM1_1_70_rr1_Close +31"
+        ],
+        [
+          63,
+          "Conga_22_HitN_1_50_rr1_Close +47"
+        ],
+        [
+          64,
+          "Tumba_24_HitN_1_40_rr1_Close +63"
+        ],
+        [
+          65,
+          "timb13_vl1_rr1 +19"
+        ],
+        [
+          66,
+          "timb14_vl1_rr1 +15"
+        ],
+        [
+          67,
+          "Agogo_High_v1_rr1_Close +47"
+        ],
+        [
+          68,
+          "Agogo_Low_v1_rr1_Close +31"
+        ],
+        [
+          69,
+          "Cabasa1_Rub_v1_rr1_Close +31"
+        ],
+        [
+          70,
+          "LShaker_Shake1U_rr1_Close +13"
+        ],
+        [
+          71,
+          "Close_BallWhistle_Short-001 +5"
+        ],
+        [
+          72,
+          "Close_BallWhistle_Long-001 +1"
+        ],
+        [
+          73,
+          "Guiro_Med_rr1_Close +15"
+        ],
+        [
+          74,
+          "Guiro_Fast_rr1_Close +15"
+        ],
+        [
+          75,
+          "Claves1_Hit_v1_rr1_Close +47"
+        ],
+        [
+          76,
+          "woodblock_hi_vl1_rr1 +23"
+        ],
+        [
+          77,
+          "woodblock_lo_vl1_rr1 +23"
+        ],
+        [
+          78,
+          "Long_p7_Main_vl1_rr1 +4"
+        ],
+        [
+          79,
+          "Long_p2_Main_vl1_rr1 +6"
+        ],
+        [
+          80,
+          "Triangle1_HitM_v1_rr1_Close +15"
+        ],
+        [
+          81,
+          "Triangle1_Hit_v1_rr1_Close +31"
+        ],
+        [
+          82,
+          "LShaker_Shake1D_rr1_Close +13"
+        ],
+        [
+          83,
+          "Sleighbells_Hit_rr1_Close +15"
+        ],
+        [
+          84,
+          "BellTree_Stroke_rr1_Close +21"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "drum_kit_one_shot_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 97,
+      "sfz_sample_bytes": 442411669,
+      "sfz_sample_files": 1659,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 4: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/02-full-kit.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/02-full-kit.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/02-full-kit.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/02-full-kit.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "kickmic_kick_snoff_vl1_rr1 +191"
+        ],
+        [
+          36,
+          "kickmic_kick_snon_vl1_rr1 +191"
+        ],
+        [
+          37,
+          "kickmic_snare_stickshot1_vl1 +107"
+        ],
+        [
+          38,
+          "kickmic_snare_center_vl1 +287"
+        ],
+        [
+          39,
+          "kickmic_snare_offcenter_vl1 +287"
+        ],
+        [
+          40,
+          "kickmic_snare_rimshot_vl1 +143"
+        ],
+        [
+          41,
+          "kickmic_ltom_center_vl1 +95"
+        ],
+        [
+          42,
+          "kickmic_hh_closed_vl1_rr1 +96"
+        ],
+        [
+          43,
+          "kickmic_ltom_offcenter_vl1 +71"
+        ],
+        [
+          44,
+          "kickmic_hh_pedal_vl1_rr1 +72"
+        ],
+        [
+          45,
+          "kickmic_ltom_rimshot_vl1 +59"
+        ],
+        [
+          46,
+          "kickmic_hh_open_vl1_rr1 +71"
+        ],
+        [
+          47,
+          "kickmic_ltom_crossstick_vl1 +59"
+        ],
+        [
+          48,
+          "kickmic_htom_center_vl1 +95"
+        ],
+        [
+          49,
+          "kickmic_crash_crash_vl1_rr1 +71"
+        ],
+        [
+          50,
+          "kickmic_htom_offcenter_vl1 +95"
+        ],
+        [
+          51,
+          "kickmic_ride_ride_vl1_rr1 +71"
+        ],
+        [
+          53,
+          "kickmic_ride_bell_vl1_rr1 +53"
+        ],
+        [
+          54,
+          "Tamb1_Shake_rr1_Close +39"
+        ],
+        [
+          55,
+          "kickmic_flatride_crash_vl1 +23"
+        ],
+        [
+          56,
+          "Cowbell1_Normal_v1_rr1_Close +83"
+        ],
+        [
+          57,
+          "kickmic_crash_sizzle_vl1_rr1 +71"
+        ],
+        [
+          58,
+          "Vibraslap1_1_Hit_1_70_rr1_Close +63"
+        ],
+        [
+          59,
+          "kickmic_flatride_ride_vl1_rr1 +71"
+        ],
+        [
+          60,
+          "BongoH_Hit1_v1_rr1_Close +95"
+        ],
+        [
+          61,
+          "BongoL_Hit1_v1_rr1_Close +95"
+        ],
+        [
+          62,
+          "Conga_17_HitHM1_1_70_rr1_Close +63"
+        ],
+        [
+          63,
+          "Conga_22_HitN_1_50_rr1_Close +95"
+        ],
+        [
+          64,
+          "Tumba_24_HitN_1_40_rr1_Close +127"
+        ],
+        [
+          65,
+          "timb13_vl1_rr1 +19"
+        ],
+        [
+          66,
+          "timb14_vl1_rr1 +15"
+        ],
+        [
+          67,
+          "Agogo_High_v1_rr1_Close +95"
+        ],
+        [
+          68,
+          "Agogo_Low_v1_rr1_Close +63"
+        ],
+        [
+          69,
+          "Cabasa1_Rub_v1_rr1_Close +63"
+        ],
+        [
+          70,
+          "LShaker_Shake1U_rr1_Close +27"
+        ],
+        [
+          71,
+          "Close_BallWhistle_Short-001 +5"
+        ],
+        [
+          72,
+          "Close_BallWhistle_Long-001 +1"
+        ],
+        [
+          73,
+          "Guiro_Med_rr1_Close +31"
+        ],
+        [
+          74,
+          "Guiro_Fast_rr1_Close +31"
+        ],
+        [
+          75,
+          "Claves1_Hit_v1_rr1_Close +95"
+        ],
+        [
+          76,
+          "woodblock_hi_vl1_rr1 +23"
+        ],
+        [
+          77,
+          "woodblock_lo_vl1_rr1 +23"
+        ],
+        [
+          78,
+          "Long_p7_Main_vl1_rr1 +4"
+        ],
+        [
+          79,
+          "Long_p2_Main_vl1_rr1 +6"
+        ],
+        [
+          80,
+          "Triangle1_HitM_v1_rr1_Close +31"
+        ],
+        [
+          81,
+          "Triangle1_Hit_v1_rr1_Close +63"
+        ],
+        [
+          82,
+          "LShaker_Shake1D_rr1_Close +27"
+        ],
+        [
+          83,
+          "Sleighbells_Hit_rr1_Close +31"
+        ],
+        [
+          84,
+          "BellTree_Stroke_rr1_Close +43"
+        ],
+        [
+          85,
+          "kickmic_snare_stickshot2_vl1 +167"
+        ],
+        [
+          86,
+          "kickmic_snare_muted_vl1 +167"
+        ],
+        [
+          87,
+          "kickmic_snare_halfopen_vl1 +167"
+        ],
+        [
+          88,
+          "kickmic_snare_crossstick_vl1 +155"
+        ],
+        [
+          89,
+          "kickmic_ltom_muted_vl1 +95"
+        ],
+        [
+          90,
+          "kickmic_hh_half_vl1_rr1 +96"
+        ],
+        [
+          91,
+          "kickmic_ltom_halfopen_vl1 +95"
+        ],
+        [
+          92,
+          "kickmic_hh_splash_rr1 +23"
+        ],
+        [
+          93,
+          "kickmic_snare_buzz_vl1 +143"
+        ],
+        [
+          94,
+          "kickmic_hh_34_vl1_rr1 +96"
+        ],
+        [
+          95,
+          "kickmic_snare_flam_vl1 +143"
+        ],
+        [
+          96,
+          "kickmic_snare_roll_vl1 +59"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "drum_kit_one_shot_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 376,
+      "sfz_sample_bytes": 1462452383,
+      "sfz_sample_files": 4834,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 4: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/03-kick-mic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/03-kick-mic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/03-kick-mic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/03-kick-mic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "kickmic_kick_snoff_vl1_rr1 +31"
+        ],
+        [
+          36,
+          "kickmic_kick_snon_vl1_rr1 +31"
+        ],
+        [
+          37,
+          "kickmic_snare_stickshot1_vl1 +17"
+        ],
+        [
+          38,
+          "kickmic_snare_center_vl1 +47"
+        ],
+        [
+          39,
+          "kickmic_snare_offcenter_vl1 +47"
+        ],
+        [
+          40,
+          "kickmic_snare_rimshot_vl1 +23"
+        ],
+        [
+          41,
+          "kickmic_ltom_center_vl1 +15"
+        ],
+        [
+          42,
+          "kickmic_hh_closed_vl1_rr1 +16"
+        ],
+        [
+          43,
+          "kickmic_ltom_offcenter_vl1 +11"
+        ],
+        [
+          44,
+          "kickmic_hh_pedal_vl1_rr1 +12"
+        ],
+        [
+          45,
+          "kickmic_ltom_rimshot_vl1 +9"
+        ],
+        [
+          46,
+          "kickmic_hh_open_vl1_rr1 +11"
+        ],
+        [
+          47,
+          "kickmic_ltom_crossstick_vl1 +9"
+        ],
+        [
+          48,
+          "kickmic_htom_center_vl1 +15"
+        ],
+        [
+          49,
+          "kickmic_crash_crash_vl1_rr1 +11"
+        ],
+        [
+          50,
+          "kickmic_htom_offcenter_vl1 +15"
+        ],
+        [
+          51,
+          "kickmic_ride_ride_vl1_rr1 +11"
+        ],
+        [
+          53,
+          "kickmic_ride_bell_vl1_rr1 +8"
+        ],
+        [
+          55,
+          "kickmic_flatride_crash_vl1 +3"
+        ],
+        [
+          57,
+          "kickmic_crash_sizzle_vl1_rr1 +11"
+        ],
+        [
+          59,
+          "kickmic_flatride_ride_vl1_rr1 +11"
+        ],
+        [
+          85,
+          "kickmic_snare_stickshot2_vl1 +27"
+        ],
+        [
+          86,
+          "kickmic_snare_muted_vl1 +27"
+        ],
+        [
+          87,
+          "kickmic_snare_halfopen_vl1 +27"
+        ],
+        [
+          88,
+          "kickmic_snare_crossstick_vl1 +25"
+        ],
+        [
+          89,
+          "kickmic_ltom_muted_vl1 +15"
+        ],
+        [
+          90,
+          "kickmic_hh_half_vl1_rr1 +16"
+        ],
+        [
+          91,
+          "kickmic_ltom_halfopen_vl1 +15"
+        ],
+        [
+          92,
+          "kickmic_hh_splash_rr1 +3"
+        ],
+        [
+          93,
+          "kickmic_snare_buzz_vl1 +23"
+        ],
+        [
+          94,
+          "kickmic_hh_34_vl1_rr1 +16"
+        ],
+        [
+          95,
+          "kickmic_snare_flam_vl1 +23"
+        ],
+        [
+          96,
+          "kickmic_snare_roll_vl1 +9"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        55,
+        57,
+        59,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "drum_kit_one_shot_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        55,
+        57,
+        59,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 170,
+      "sfz_sample_bytes": 101889518,
+      "sfz_sample_files": 575,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 4: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/04-snare-mic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/04-snare-mic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/04-snare-mic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/04-snare-mic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "snaremic_kick_snoff_vl1_rr1 +31"
+        ],
+        [
+          36,
+          "snaremic_kick_snon_vl1_rr1 +31"
+        ],
+        [
+          37,
+          "snaremic_snare_stickshot1_vl1 +17"
+        ],
+        [
+          38,
+          "snaremic_snare_center_vl1 +47"
+        ],
+        [
+          39,
+          "snaremic_snare_offcenter_vl1 +47"
+        ],
+        [
+          40,
+          "snaremic_snare_rimshot_vl1 +23"
+        ],
+        [
+          41,
+          "snaremic_ltom_center_vl1 +15"
+        ],
+        [
+          42,
+          "snaremic_hh_closed_vl1_rr1 +16"
+        ],
+        [
+          43,
+          "snaremic_ltom_offcenter_vl1 +11"
+        ],
+        [
+          44,
+          "snaremic_hh_pedal_vl1_rr1 +12"
+        ],
+        [
+          45,
+          "snaremic_ltom_rimshot_vl1 +9"
+        ],
+        [
+          46,
+          "snaremic_hh_open_vl1_rr1 +11"
+        ],
+        [
+          47,
+          "snaremic_ltom_crossstick_vl1 +9"
+        ],
+        [
+          48,
+          "snaremic_htom_center_vl1 +15"
+        ],
+        [
+          49,
+          "snaremic_crash_crash_vl1_rr1 +11"
+        ],
+        [
+          50,
+          "snaremic_htom_offcenter_vl1 +15"
+        ],
+        [
+          51,
+          "snaremic_ride_ride_vl1_rr1 +11"
+        ],
+        [
+          53,
+          "snaremic_ride_bell_vl1_rr1 +8"
+        ],
+        [
+          54,
+          "Tamb1_Shake_rr1_Close +9"
+        ],
+        [
+          55,
+          "snaremic_flatride_crash_vl1 +3"
+        ],
+        [
+          56,
+          "Cowbell1_Normal_v1_rr1_Close +20"
+        ],
+        [
+          57,
+          "snaremic_crash_sizzle_vl1_rr1 +11"
+        ],
+        [
+          58,
+          "Vibraslap1_1_Hit_1_70_rr1_Close +15"
+        ],
+        [
+          59,
+          "snaremic_flatride_ride_vl1_rr1 +11"
+        ],
+        [
+          60,
+          "BongoH_Hit1_v1_rr1_Close +23"
+        ],
+        [
+          61,
+          "BongoL_Hit1_v1_rr1_Close +23"
+        ],
+        [
+          62,
+          "Conga_17_HitHM1_1_70_rr1_Close +15"
+        ],
+        [
+          63,
+          "Conga_22_HitN_1_50_rr1_Close +23"
+        ],
+        [
+          64,
+          "Tumba_24_HitN_1_40_rr1_Close +31"
+        ],
+        [
+          67,
+          "Agogo_High_v1_rr1_Close +23"
+        ],
+        [
+          68,
+          "Agogo_Low_v1_rr1_Close +15"
+        ],
+        [
+          69,
+          "Cabasa1_Rub_v1_rr1_Close +15"
+        ],
+        [
+          70,
+          "LShaker_Shake1U_rr1_Close +6"
+        ],
+        [
+          71,
+          "Close_BallWhistle_Short-001 +5"
+        ],
+        [
+          72,
+          "Close_BallWhistle_Long-001 +1"
+        ],
+        [
+          73,
+          "Guiro_Med_rr1_Close +7"
+        ],
+        [
+          74,
+          "Guiro_Fast_rr1_Close +7"
+        ],
+        [
+          75,
+          "Claves1_Hit_v1_rr1_Close +23"
+        ],
+        [
+          80,
+          "Triangle1_HitM_v1_rr1_Close +7"
+        ],
+        [
+          81,
+          "Triangle1_Hit_v1_rr1_Close +15"
+        ],
+        [
+          82,
+          "LShaker_Shake1D_rr1_Close +6"
+        ],
+        [
+          83,
+          "Sleighbells_Hit_rr1_Close +7"
+        ],
+        [
+          84,
+          "BellTree_Stroke_rr1_Close +10"
+        ],
+        [
+          85,
+          "snaremic_snare_stickshot2_vl1 +27"
+        ],
+        [
+          86,
+          "snaremic_snare_muted_vl1 +27"
+        ],
+        [
+          87,
+          "snaremic_snare_halfopen_vl1 +27"
+        ],
+        [
+          88,
+          "snaremic_snare_crossstick_vl1 +25"
+        ],
+        [
+          89,
+          "snaremic_ltom_muted_vl1 +15"
+        ],
+        [
+          90,
+          "snaremic_hh_half_vl1_rr1 +16"
+        ],
+        [
+          91,
+          "snaremic_ltom_halfopen_vl1 +15"
+        ],
+        [
+          92,
+          "snaremic_hh_splash_rr1 +3"
+        ],
+        [
+          93,
+          "snaremic_snare_buzz_vl1 +23"
+        ],
+        [
+          94,
+          "snaremic_hh_34_vl1_rr1 +16"
+        ],
+        [
+          95,
+          "snaremic_snare_flam_vl1 +23"
+        ],
+        [
+          96,
+          "snaremic_snare_roll_vl1 +9"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "drum_kit_one_shot_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 73,
+      "sfz_sample_bytes": 150470475,
+      "sfz_sample_files": 903,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 4: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/05-oh-mic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/05-oh-mic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/05-oh-mic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/05-oh-mic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "oh_kick_snoff_vl1_rr1 +31"
+        ],
+        [
+          36,
+          "oh_kick_snon_vl1_rr1 +31"
+        ],
+        [
+          37,
+          "oh_snare_stickshot1_vl1 +17"
+        ],
+        [
+          38,
+          "oh_snare_center_vl1 +47"
+        ],
+        [
+          39,
+          "oh_snare_offcenter_vl1 +47"
+        ],
+        [
+          40,
+          "oh_snare_rimshot_vl1 +23"
+        ],
+        [
+          41,
+          "oh_ltom_center_vl1 +15"
+        ],
+        [
+          42,
+          "oh_hh_closed_vl1_rr1 +16"
+        ],
+        [
+          43,
+          "oh_ltom_offcenter_vl1 +11"
+        ],
+        [
+          44,
+          "oh_hh_pedal_vl1_rr1 +12"
+        ],
+        [
+          45,
+          "oh_ltom_rimshot_vl1 +9"
+        ],
+        [
+          46,
+          "oh_hh_open_vl1_rr1 +11"
+        ],
+        [
+          47,
+          "oh_ltom_crossstick_vl1 +9"
+        ],
+        [
+          48,
+          "oh_htom_center_vl1 +15"
+        ],
+        [
+          49,
+          "oh_crash_crash_vl1_rr1 +11"
+        ],
+        [
+          50,
+          "oh_htom_offcenter_vl1 +15"
+        ],
+        [
+          51,
+          "oh_ride_ride_vl1_rr1 +11"
+        ],
+        [
+          53,
+          "oh_ride_bell_vl1_rr1 +8"
+        ],
+        [
+          54,
+          "Tamb1_Shake_rr1_Overhead +9"
+        ],
+        [
+          55,
+          "oh_flatride_crash_vl1 +3"
+        ],
+        [
+          56,
+          "Cowbell1_Normal_v1_rr1_Overhead +20"
+        ],
+        [
+          57,
+          "oh_crash_sizzle_vl1_rr1 +11"
+        ],
+        [
+          58,
+          "Vibraslap1_1_Hit_1_70_rr1_Overhead +15"
+        ],
+        [
+          59,
+          "oh_flatride_ride_vl1_rr1 +11"
+        ],
+        [
+          60,
+          "BongoH_Hit1_v1_rr1_Overhead +23"
+        ],
+        [
+          61,
+          "BongoL_Hit1_v1_rr1_Overhead +23"
+        ],
+        [
+          62,
+          "Conga_17_HitHM1_1_70_rr1_Overhead +15"
+        ],
+        [
+          63,
+          "Conga_22_HitN_1_50_rr1_Overhead +23"
+        ],
+        [
+          64,
+          "Tumba_24_HitN_1_40_rr1_Overhead +31"
+        ],
+        [
+          65,
+          "timb13_vl1_rr1 +19"
+        ],
+        [
+          66,
+          "timb14_vl1_rr1 +15"
+        ],
+        [
+          67,
+          "Agogo_High_v1_rr1_Overhead +23"
+        ],
+        [
+          68,
+          "Agogo_Low_v1_rr1_Overhead +15"
+        ],
+        [
+          69,
+          "Cabasa1_Rub_v1_rr1_Overhead +15"
+        ],
+        [
+          70,
+          "LShaker_Shake1U_rr1_Overhead +6"
+        ],
+        [
+          71,
+          "Close_BallWhistle_Short-001 +5"
+        ],
+        [
+          72,
+          "Close_BallWhistle_Long-001 +1"
+        ],
+        [
+          73,
+          "Guiro_Med_rr1_Overhead +7"
+        ],
+        [
+          74,
+          "Guiro_Fast_rr1_Overhead +7"
+        ],
+        [
+          75,
+          "Claves1_Hit_v1_rr1_Overhead +23"
+        ],
+        [
+          76,
+          "woodblock_hi_vl1_rr1 +23"
+        ],
+        [
+          77,
+          "woodblock_lo_vl1_rr1 +23"
+        ],
+        [
+          78,
+          "Long_p7_Main_vl1_rr1 +4"
+        ],
+        [
+          79,
+          "Long_p2_Main_vl1_rr1 +6"
+        ],
+        [
+          80,
+          "Triangle1_HitM_v1_rr1_Overhead +7"
+        ],
+        [
+          81,
+          "Triangle1_Hit_v1_rr1_Overhead +15"
+        ],
+        [
+          82,
+          "LShaker_Shake1D_rr1_Overhead +6"
+        ],
+        [
+          83,
+          "Sleighbells_Hit_rr1_Overhead +7"
+        ],
+        [
+          84,
+          "BellTree_Stroke_rr1_Overhead +10"
+        ],
+        [
+          85,
+          "oh_snare_stickshot2_vl1 +27"
+        ],
+        [
+          86,
+          "oh_snare_muted_vl1 +27"
+        ],
+        [
+          87,
+          "oh_snare_halfopen_vl1 +27"
+        ],
+        [
+          88,
+          "oh_snare_crossstick_vl1 +25"
+        ],
+        [
+          89,
+          "oh_ltom_muted_vl1 +15"
+        ],
+        [
+          90,
+          "oh_hh_half_vl1_rr1 +16"
+        ],
+        [
+          91,
+          "oh_ltom_halfopen_vl1 +15"
+        ],
+        [
+          92,
+          "oh_hh_splash_rr1 +3"
+        ],
+        [
+          93,
+          "oh_snare_buzz_vl1 +23"
+        ],
+        [
+          94,
+          "oh_hh_34_vl1_rr1 +16"
+        ],
+        [
+          95,
+          "oh_snare_flam_vl1 +23"
+        ],
+        [
+          96,
+          "oh_snare_roll_vl1 +9"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "drum_kit_one_shot_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 175,
+      "sfz_sample_bytes": 376382468,
+      "sfz_sample_files": 999,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 4: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/06-mid-mic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/06-mid-mic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/06-mid-mic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/06-mid-mic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "mid_kick_snoff_vl1_rr1 +31"
+        ],
+        [
+          36,
+          "mid_kick_snon_vl1_rr1 +31"
+        ],
+        [
+          37,
+          "mid_snare_stickshot1_vl1 +17"
+        ],
+        [
+          38,
+          "mid_snare_center_vl1 +47"
+        ],
+        [
+          39,
+          "mid_snare_offcenter_vl1 +47"
+        ],
+        [
+          40,
+          "mid_snare_rimshot_vl1 +23"
+        ],
+        [
+          41,
+          "mid_ltom_center_vl1 +15"
+        ],
+        [
+          42,
+          "mid_hh_closed_vl1_rr1 +16"
+        ],
+        [
+          43,
+          "mid_ltom_offcenter_vl1 +11"
+        ],
+        [
+          44,
+          "mid_hh_pedal_vl1_rr1 +12"
+        ],
+        [
+          45,
+          "mid_ltom_rimshot_vl1 +9"
+        ],
+        [
+          46,
+          "mid_hh_open_vl1_rr1 +11"
+        ],
+        [
+          47,
+          "mid_ltom_crossstick_vl1 +9"
+        ],
+        [
+          48,
+          "mid_htom_center_vl1 +15"
+        ],
+        [
+          49,
+          "mid_crash_crash_vl1_rr1 +11"
+        ],
+        [
+          50,
+          "mid_htom_offcenter_vl1 +15"
+        ],
+        [
+          51,
+          "mid_ride_ride_vl1_rr1 +11"
+        ],
+        [
+          53,
+          "mid_ride_bell_vl1_rr1 +8"
+        ],
+        [
+          54,
+          "Tamb1_Shake_rr1_Mid +9"
+        ],
+        [
+          55,
+          "mid_flatride_crash_vl1 +3"
+        ],
+        [
+          56,
+          "Cowbell1_Normal_v1_rr1_Mid +20"
+        ],
+        [
+          57,
+          "mid_crash_sizzle_vl1_rr1 +11"
+        ],
+        [
+          58,
+          "Vibraslap1_1_Hit_1_70_rr1_Mid +15"
+        ],
+        [
+          59,
+          "mid_flatride_ride_vl1_rr1 +11"
+        ],
+        [
+          60,
+          "BongoH_Hit1_v1_rr1_Mid +23"
+        ],
+        [
+          61,
+          "BongoL_Hit1_v1_rr1_Mid +23"
+        ],
+        [
+          62,
+          "Conga_17_HitHM1_1_70_rr1_Mid +15"
+        ],
+        [
+          63,
+          "Conga_22_HitN_1_50_rr1_Mid +23"
+        ],
+        [
+          64,
+          "Tumba_24_HitN_1_40_rr1_Mid +31"
+        ],
+        [
+          67,
+          "Agogo_High_v1_rr1_Mid +23"
+        ],
+        [
+          68,
+          "Agogo_Low_v1_rr1_Mid +15"
+        ],
+        [
+          69,
+          "Cabasa1_Rub_v1_rr1_Mid +15"
+        ],
+        [
+          70,
+          "LShaker_Shake1U_rr1_Mid +6"
+        ],
+        [
+          71,
+          "Close_BallWhistle_Short-001 +5"
+        ],
+        [
+          72,
+          "Close_BallWhistle_Long-001 +1"
+        ],
+        [
+          73,
+          "Guiro_Med_rr1_Mid +7"
+        ],
+        [
+          74,
+          "Guiro_Fast_rr1_Mid +7"
+        ],
+        [
+          75,
+          "Claves1_Hit_v1_rr1_Mid +23"
+        ],
+        [
+          80,
+          "Triangle1_HitM_v1_rr1_Mid +7"
+        ],
+        [
+          81,
+          "Triangle1_Hit_v1_rr1_Mid +15"
+        ],
+        [
+          82,
+          "LShaker_Shake1D_rr1_Mid +6"
+        ],
+        [
+          83,
+          "Sleighbells_Hit_rr1_Mid +7"
+        ],
+        [
+          84,
+          "BellTree_Stroke_rr1_Mid +10"
+        ],
+        [
+          85,
+          "mid_snare_stickshot2_vl1 +27"
+        ],
+        [
+          86,
+          "mid_snare_muted_vl1 +27"
+        ],
+        [
+          87,
+          "mid_snare_halfopen_vl1 +27"
+        ],
+        [
+          88,
+          "mid_snare_crossstick_vl1 +25"
+        ],
+        [
+          89,
+          "mid_ltom_muted_vl1 +15"
+        ],
+        [
+          90,
+          "mid_hh_half_vl1_rr1 +16"
+        ],
+        [
+          91,
+          "mid_ltom_halfopen_vl1 +15"
+        ],
+        [
+          92,
+          "mid_hh_splash_rr1 +3"
+        ],
+        [
+          93,
+          "mid_snare_buzz_vl1 +23"
+        ],
+        [
+          94,
+          "mid_hh_34_vl1_rr1 +16"
+        ],
+        [
+          95,
+          "mid_snare_flam_vl1 +23"
+        ],
+        [
+          96,
+          "mid_snare_roll_vl1 +9"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "drum_kit_one_shot_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 122,
+      "sfz_sample_bytes": 352025742,
+      "sfz_sample_files": 903,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 4: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/07-room-mic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/07-room-mic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/07-room-mic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/07-room-mic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "room_kick_snoff_vl1_rr1 +31"
+        ],
+        [
+          36,
+          "room_kick_snon_vl1_rr1 +31"
+        ],
+        [
+          37,
+          "room_snare_stickshot1_vl1 +17"
+        ],
+        [
+          38,
+          "room_snare_center_vl1 +47"
+        ],
+        [
+          39,
+          "room_snare_offcenter_vl1 +47"
+        ],
+        [
+          40,
+          "room_snare_rimshot_vl1 +23"
+        ],
+        [
+          41,
+          "room_ltom_center_vl1 +15"
+        ],
+        [
+          42,
+          "room_hh_closed_vl1_rr1 +16"
+        ],
+        [
+          43,
+          "room_ltom_offcenter_vl1 +11"
+        ],
+        [
+          44,
+          "room_hh_pedal_vl1_rr1 +12"
+        ],
+        [
+          45,
+          "room_ltom_rimshot_vl1 +9"
+        ],
+        [
+          46,
+          "room_hh_open_vl1_rr1 +11"
+        ],
+        [
+          47,
+          "room_ltom_crossstick_vl1 +9"
+        ],
+        [
+          48,
+          "room_htom_center_vl1 +15"
+        ],
+        [
+          49,
+          "room_crash_crash_vl1_rr1 +11"
+        ],
+        [
+          50,
+          "room_htom_offcenter_vl1 +15"
+        ],
+        [
+          51,
+          "room_ride_ride_vl1_rr1 +11"
+        ],
+        [
+          53,
+          "room_ride_bell_vl1_rr1 +8"
+        ],
+        [
+          54,
+          "Tamb1_Shake_rr1_Far +9"
+        ],
+        [
+          55,
+          "room_flatride_crash_vl1 +3"
+        ],
+        [
+          56,
+          "Cowbell1_Normal_v1_rr1_Far +20"
+        ],
+        [
+          57,
+          "room_crash_sizzle_vl1_rr1 +11"
+        ],
+        [
+          58,
+          "Vibraslap1_1_Hit_1_70_rr1_Far +15"
+        ],
+        [
+          59,
+          "room_flatride_ride_vl1_rr1 +11"
+        ],
+        [
+          60,
+          "BongoH_Hit1_v1_rr1_Far +23"
+        ],
+        [
+          61,
+          "BongoL_Hit1_v1_rr1_Far +23"
+        ],
+        [
+          62,
+          "Conga_17_HitHM1_1_70_rr1_Far +15"
+        ],
+        [
+          63,
+          "Conga_22_HitN_1_50_rr1_Far +23"
+        ],
+        [
+          64,
+          "Tumba_24_HitN_1_40_rr1_Far +31"
+        ],
+        [
+          67,
+          "Agogo_High_v1_rr1_Far +23"
+        ],
+        [
+          68,
+          "Agogo_Low_v1_rr1_Far +15"
+        ],
+        [
+          69,
+          "Cabasa1_Rub_v1_rr1_Far +15"
+        ],
+        [
+          70,
+          "LShaker_Shake1U_rr1_Far +6"
+        ],
+        [
+          71,
+          "Close_BallWhistle_Short-001 +5"
+        ],
+        [
+          72,
+          "Close_BallWhistle_Long-001 +1"
+        ],
+        [
+          73,
+          "Guiro_Med_rr1_Far +7"
+        ],
+        [
+          74,
+          "Guiro_Fast_rr1_Far +7"
+        ],
+        [
+          75,
+          "Claves1_Hit_v1_rr1_Far +23"
+        ],
+        [
+          80,
+          "Triangle1_HitM_v1_rr1_Far +7"
+        ],
+        [
+          81,
+          "Triangle1_Hit_v1_rr1_Far +15"
+        ],
+        [
+          82,
+          "LShaker_Shake1D_rr1_Far +6"
+        ],
+        [
+          83,
+          "Sleighbells_Hit_rr1_Far +7"
+        ],
+        [
+          84,
+          "BellTree_Stroke_rr1_Far +10"
+        ],
+        [
+          85,
+          "room_snare_stickshot2_vl1 +27"
+        ],
+        [
+          86,
+          "room_snare_muted_vl1 +27"
+        ],
+        [
+          87,
+          "room_snare_halfopen_vl1 +27"
+        ],
+        [
+          88,
+          "room_snare_crossstick_vl1 +25"
+        ],
+        [
+          89,
+          "room_ltom_muted_vl1 +15"
+        ],
+        [
+          90,
+          "room_hh_half_vl1_rr1 +16"
+        ],
+        [
+          91,
+          "room_ltom_halfopen_vl1 +15"
+        ],
+        [
+          92,
+          "room_hh_splash_rr1 +3"
+        ],
+        [
+          93,
+          "room_snare_buzz_vl1 +23"
+        ],
+        [
+          94,
+          "room_hh_34_vl1_rr1 +16"
+        ],
+        [
+          95,
+          "room_snare_flam_vl1 +23"
+        ],
+        [
+          96,
+          "room_snare_roll_vl1 +9"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "drum_kit_one_shot_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 116,
+      "sfz_sample_bytes": 351900876,
+      "sfz_sample_files": 903,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 4: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/08-vintage-mic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/08-vintage-mic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/08-vintage-mic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/08-vintage-mic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "lofi_kick_snoff_vl1_rr1 +31"
+        ],
+        [
+          36,
+          "lofi_kick_snon_vl1_rr1 +31"
+        ],
+        [
+          37,
+          "lofi_snare_stickshot1_vl1 +17"
+        ],
+        [
+          38,
+          "lofi_snare_center_vl1 +47"
+        ],
+        [
+          39,
+          "lofi_snare_offcenter_vl1 +47"
+        ],
+        [
+          40,
+          "lofi_snare_rimshot_vl1 +23"
+        ],
+        [
+          41,
+          "lofi_ltom_center_vl1 +15"
+        ],
+        [
+          42,
+          "lofi_hh_closed_vl1_rr1 +16"
+        ],
+        [
+          43,
+          "lofi_ltom_offcenter_vl1 +11"
+        ],
+        [
+          44,
+          "lofi_hh_pedal_vl1_rr1 +12"
+        ],
+        [
+          45,
+          "lofi_ltom_rimshot_vl1 +9"
+        ],
+        [
+          46,
+          "lofi_hh_open_vl1_rr1 +11"
+        ],
+        [
+          47,
+          "lofi_ltom_crossstick_vl1 +9"
+        ],
+        [
+          48,
+          "lofi_htom_center_vl1 +15"
+        ],
+        [
+          49,
+          "lofi_crash_crash_vl1_rr1 +11"
+        ],
+        [
+          50,
+          "lofi_htom_offcenter_vl1 +15"
+        ],
+        [
+          51,
+          "lofi_ride_ride_vl1_rr1 +11"
+        ],
+        [
+          53,
+          "lofi_ride_bell_vl1_rr1 +8"
+        ],
+        [
+          55,
+          "lofi_flatride_crash_vl1 +3"
+        ],
+        [
+          57,
+          "lofi_crash_sizzle_vl1_rr1 +11"
+        ],
+        [
+          59,
+          "lofi_flatride_ride_vl1_rr1 +11"
+        ],
+        [
+          85,
+          "lofi_snare_stickshot2_vl1 +27"
+        ],
+        [
+          86,
+          "lofi_snare_muted_vl1 +27"
+        ],
+        [
+          87,
+          "lofi_snare_halfopen_vl1 +27"
+        ],
+        [
+          88,
+          "lofi_snare_crossstick_vl1 +25"
+        ],
+        [
+          89,
+          "lofi_ltom_muted_vl1 +15"
+        ],
+        [
+          90,
+          "lofi_hh_half_vl1_rr1 +16"
+        ],
+        [
+          91,
+          "lofi_ltom_halfopen_vl1 +15"
+        ],
+        [
+          92,
+          "lofi_hh_splash_rr1 +3"
+        ],
+        [
+          93,
+          "lofi_snare_buzz_vl1 +23"
+        ],
+        [
+          94,
+          "lofi_hh_34_vl1_rr1 +16"
+        ],
+        [
+          95,
+          "lofi_snare_flam_vl1 +23"
+        ],
+        [
+          96,
+          "lofi_snare_roll_vl1 +9"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        55,
+        57,
+        59,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "drum_kit_one_shot_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        55,
+        57,
+        59,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 100,
+      "sfz_sample_bytes": 136328608,
+      "sfz_sample_files": 575,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 4: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/keymaps/default/keymap.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/default/keymap.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/keymaps/default/keymap.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/default/keymap.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 47,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/keymaps/default/keymap_basic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/default/keymap_basic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/keymaps/default/keymap_basic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/default/keymap_basic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/keymaps/hihat_on_pedal/keymap.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal/keymap.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal/keymap.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal/keymap.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/keymaps/hihat_on_pedal/keymap_basic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal/keymap_basic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal/keymap_basic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal/keymap_basic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/keymaps/hihat_on_pedal_alt/keymap.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal_alt/keymap.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal_alt/keymap.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal_alt/keymap.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/keymaps/hihat_on_pedal_alt/keymap_basic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal_alt/keymap_basic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal_alt/keymap_basic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/hihat_on_pedal_alt/keymap_basic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/keymaps/perc_down/keymap.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/perc_down/keymap.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/keymaps/perc_down/keymap.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/perc_down/keymap.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 23,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/keymaps/perc_down/keymap_basic.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/perc_down/keymap_basic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/keymaps/perc_down/keymap_basic.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/keymaps/perc_down/keymap_basic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 23,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/virtuosity_drums_v0.925/programs/mappings/closemic_epic_perc.sfz",
+        "reference": {
+          "display": "sfz/Virtuosity_Drums_v0.925/Programs/mappings/closemic_epic_perc.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Virtuosity_Drums_v0.925/Programs/mappings/closemic_epic_perc.sfz",
+          "path_rest": "sfz/Virtuosity_Drums_v0.925/Programs/mappings/closemic_epic_perc.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 7: unresolved SFZ macro or directive",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    }
+  ]
+}

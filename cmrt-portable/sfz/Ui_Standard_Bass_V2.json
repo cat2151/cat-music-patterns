@@ -1,0 +1,116 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "Ui_Standard_Bass_V2",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_bass_v2/standard_bass_v2_ksop/#standard_bass_v2_ksop.sfz",
+        "reference": {
+          "display": "sfz/Ui_Standard_Bass_V2/Standard_Bass_V2_KSOP/#Standard_Bass_V2_KSOP.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_Standard_Bass_V2/Standard_Bass_V2_KSOP/#Standard_Bass_V2_KSOP.sfz",
+          "path_rest": "sfz/Ui_Standard_Bass_V2/Standard_Bass_V2_KSOP/#Standard_Bass_V2_KSOP.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 348,
+      "sfz_sample_bytes": 146088419,
+      "sfz_sample_files": 940,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (74 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_bass_v2/standard_bass_v2_slap/#standard_bass_v2_slap.sfz",
+        "reference": {
+          "display": "sfz/Ui_Standard_Bass_V2/Standard_Bass_V2_Slap/#Standard_Bass_V2_Slap.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_Standard_Bass_V2/Standard_Bass_V2_Slap/#Standard_Bass_V2_Slap.sfz",
+          "path_rest": "sfz/Ui_Standard_Bass_V2/Standard_Bass_V2_Slap/#Standard_Bass_V2_Slap.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 77,
+      "sfz_sample_bytes": 71933660,
+      "sfz_sample_files": 408,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (12 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_bass_v2/standard_bass_v2_vsop/#standard_bass_v2_vsop.sfz",
+        "reference": {
+          "display": "sfz/Ui_Standard_Bass_V2/Standard_Bass_V2_VSOP/#Standard_Bass_V2_VSOP.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_Standard_Bass_V2/Standard_Bass_V2_VSOP/#Standard_Bass_V2_VSOP.sfz",
+          "path_rest": "sfz/Ui_Standard_Bass_V2/Standard_Bass_V2_VSOP/#Standard_Bass_V2_VSOP.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 312,
+      "sfz_sample_bytes": 144853000,
+      "sfz_sample_files": 933,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (74 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    }
+  ]
+}

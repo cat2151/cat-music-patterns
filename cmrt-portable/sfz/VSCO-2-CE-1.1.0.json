@@ -1,0 +1,2901 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "VSCO-2-CE-1.1.0",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/bassoonstac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/BassoonStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/BassoonStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/BassoonStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 5715996,
+      "sfz_sample_files": 46,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/bassoonsus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/BassoonSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/BassoonSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/BassoonSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 35210204,
+      "sfz_sample_files": 25,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/bassoonvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/BassoonVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/BassoonVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/BassoonVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 28429228,
+      "sfz_sample_files": 21,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/celloens-ks.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/CelloEns-KS.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/CelloEns-KS.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/CelloEns-KS.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 31,
+      "sfz_sample_bytes": 186079566,
+      "sfz_sample_files": 156,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/celloenspizz.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/CelloEnsPizz.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/CelloEnsPizz.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/CelloEnsPizz.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 34849130,
+      "sfz_sample_files": 52,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/celloensspic.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/CelloEnsSpic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/CelloEnsSpic.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/CelloEnsSpic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 26160320,
+      "sfz_sample_files": 52,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/celloenssusvib-quiet.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/CelloEnsSusVib-Quiet.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/CelloEnsSusVib-Quiet.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/CelloEnsSusVib-Quiet.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 31961836,
+      "sfz_sample_files": 14,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/celloenssusvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/CelloEnsSusVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/CelloEnsSusVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/CelloEnsSusVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 72584478,
+      "sfz_sample_files": 27,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/celloenstrem.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/CelloEnsTrem.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/CelloEnsTrem.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/CelloEnsTrem.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 52485638,
+      "sfz_sample_files": 25,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/clarinet-ks.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Clarinet-KS.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Clarinet-KS.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Clarinet-KS.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 45,
+      "sfz_sample_bytes": 66052016,
+      "sfz_sample_files": 97,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/clarinetstac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ClarinetStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ClarinetStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ClarinetStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 6704188,
+      "sfz_sample_files": 64,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/clarinetsus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ClarinetSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ClarinetSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ClarinetSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 59347828,
+      "sfz_sample_files": 33,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/contrabass-ks.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Contrabass-KS.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Contrabass-KS.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Contrabass-KS.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "sfz_sample_bytes": 155825556,
+      "sfz_sample_files": 152,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/contrabasspizz.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ContrabassPizz.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ContrabassPizz.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ContrabassPizz.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 20800256,
+      "sfz_sample_files": 40,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/contrabassspic.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ContrabassSpic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ContrabassSpic.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ContrabassSpic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 12966552,
+      "sfz_sample_files": 42,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/contrabasssusnv.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ContrabassSusNV.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ContrabassSusNV.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ContrabassSusNV.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 52793500,
+      "sfz_sample_files": 28,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/contrabasssusvb-quiet.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ContrabassSusVB-Quiet.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ContrabassSusVB-Quiet.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ContrabassSusVB-Quiet.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 21864676,
+      "sfz_sample_files": 13,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/contrabasssusvb.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ContrabassSusVB.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ContrabassSusVB.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ContrabassSusVB.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 47957640,
+      "sfz_sample_files": 26,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/contrabasstrem.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ContrabassTrem.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ContrabassTrem.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ContrabassTrem.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 21307608,
+      "sfz_sample_files": 16,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/fhornmute.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/FHornMute.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/FHornMute.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/FHornMute.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 47,
+      "sfz_sample_bytes": 20280260,
+      "sfz_sample_files": 17,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/fhornstac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/FHornStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/FHornStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/FHornStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 13192748,
+      "sfz_sample_files": 54,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/fhornsus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/FHornSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/FHornSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/FHornSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 50632480,
+      "sfz_sample_files": 29,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/flute-ks.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Flute-KS.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Flute-KS.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Flute-KS.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 120476610,
+      "sfz_sample_files": 94,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/fluteexpvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/FluteExpVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/FluteExpVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/FluteExpVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 36158184,
+      "sfz_sample_files": 14,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/flutestac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/FluteStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/FluteStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/FluteStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 26,
+      "sfz_sample_bytes": 10150482,
+      "sfz_sample_files": 48,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/flutesusnv.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/FluteSusNV.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/FluteSusNV.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/FluteSusNV.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 49000614,
+      "sfz_sample_files": 19,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/flutesusvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/FluteSusVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/FluteSusVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/FluteSusVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 25167330,
+      "sfz_sample_files": 13,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/glockenspiel.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Glockenspiel.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Glockenspiel.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Glockenspiel.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 6376184,
+      "sfz_sample_files": 6,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/gm-styleperc.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/GM-StylePerc.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/GM-StylePerc.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/GM-StylePerc.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          32,
+          "bassdrum_rub1_v1"
+        ],
+        [
+          33,
+          "bassdrum_rub2_v1"
+        ],
+        [
+          34,
+          "bassdrum_rub3_v1"
+        ],
+        [
+          35,
+          "bassdrum_rub4_v1"
+        ],
+        [
+          36,
+          "BDrumNewhit_v1_rr1_Sum +13"
+        ],
+        [
+          37,
+          "Snare2-taps_v1_rr1_Sum +7"
+        ],
+        [
+          38,
+          "Snare2-HitSN_v1_rr1_Sum +9"
+        ],
+        [
+          39,
+          "Snare2-rollSN_v1_rr1_Sum +2"
+        ],
+        [
+          40,
+          "Snare2-HitNS_v1_rr1_Sum +7"
+        ],
+        [
+          41,
+          "Snare2-rollNS_v1_rr1_Sum +2"
+        ],
+        [
+          42,
+          "gongscrape_pp +1"
+        ],
+        [
+          46,
+          "gongHit_p +3"
+        ],
+        [
+          47,
+          "susCymb1-cresc-Short_v1"
+        ],
+        [
+          48,
+          "susCymb1-cresc-Median_v1"
+        ],
+        [
+          49,
+          "cymbal-crash1_pp_rr1 +7"
+        ],
+        [
+          50,
+          "susCymb1-cresc-Long_v1"
+        ],
+        [
+          51,
+          "susCymb1-hit_pp_rr1 +7"
+        ],
+        [
+          53,
+          "Tamb1-Shake_v1_rr1_Sum +1"
+        ],
+        [
+          54,
+          "Tamb1-Hit_v1_rr1_Sum +3"
+        ],
+        [
+          55,
+          "Tamb1-Roll_v1_rr1_Sum +2"
+        ],
+        [
+          56,
+          "Cowbell1_Hit_v1_rr1_Sum +7"
+        ],
+        [
+          59,
+          "susCymb1-hitstick_pp_rr1 +7"
+        ],
+        [
+          60,
+          "Quinto-Tap1_v1_rr1_Sum +1"
+        ],
+        [
+          61,
+          "Quinto-HitN_v1_rr1_Sum +5"
+        ],
+        [
+          62,
+          "Conga-Tap1_v1_rr1_Sum +1"
+        ],
+        [
+          63,
+          "Conga-HitN_v1_rr1_Sum +5"
+        ],
+        [
+          64,
+          "Tumba-Tap1_v1_rr1_Sum +1"
+        ],
+        [
+          65,
+          "Tumba-HitN_v1_rr1_Sum +5"
+        ],
+        [
+          67,
+          "Anvil_Hit1_v1_Sum +2"
+        ],
+        [
+          68,
+          "BrakeDrum1_Hammer_v1_Sum +2"
+        ],
+        [
+          69,
+          "Ratchet1-Crank_v1_rr1_Sum +1"
+        ],
+        [
+          70,
+          "Ratchet1-Fast_v1_rr1_Sum"
+        ],
+        [
+          71,
+          "Ratchet1-Slow_v1_rr1_Sum"
+        ],
+        [
+          72,
+          "Guiro-Hit_v1_rr1_Sum +1"
+        ],
+        [
+          75,
+          "Claves1_Hit_v1_rr1_Sum +5"
+        ],
+        [
+          76,
+          "LogDrumHi_MedM_v1_rr1_Sum +5"
+        ],
+        [
+          77,
+          "LogDrumLo_MedM_v1_rr1_Sum +5"
+        ],
+        [
+          78,
+          "Triangle3-HitFM_v1_rr1_Sum +3"
+        ],
+        [
+          79,
+          "Triangle3-Hit_v1_rr1_Sum +3"
+        ],
+        [
+          80,
+          "Triangle6-HitFM_v1_rr1_Sum +3"
+        ],
+        [
+          81,
+          "Triangle6-Hit_v1_rr1_Sum +3"
+        ],
+        [
+          82,
+          "Sleighbells_Hit_v1_rr1_Mid +1"
+        ],
+        [
+          83,
+          "BellTree_Stroke1_v1_Sum"
+        ],
+        [
+          84,
+          "BellTree_Stroke2_v1_Sum"
+        ],
+        [
+          85,
+          "BellTree_Stroke3_v1_Sum"
+        ],
+        [
+          86,
+          "BellTree_Stroke4_v1_Sum"
+        ],
+        [
+          88,
+          "alien1_pp +1"
+        ],
+        [
+          94,
+          "vibraring_v1_rr1 +1"
+        ],
+        [
+          101,
+          "susCymb1-bow-1"
+        ],
+        [
+          102,
+          "susCymb1-bow-2"
+        ],
+        [
+          103,
+          "susCymb1-bow-3"
+        ],
+        [
+          104,
+          "susCymb1-bow-4"
+        ]
+      ],
+      "drum_kit_notes": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        88,
+        94,
+        101,
+        102,
+        103,
+        104
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 29,
+      "sfz_sample_bytes": 154678582,
+      "sfz_sample_files": 184,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/harp.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Harp.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Harp.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Harp.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 35312492,
+      "sfz_sample_files": 23,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/marimba.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Marimba.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Marimba.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Marimba.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 11774066,
+      "sfz_sample_files": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/oboestac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/OboeStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/OboeStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/OboeStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 7079972,
+      "sfz_sample_files": 51,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/oboesusnv.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/OboeSusNV.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/OboeSusNV.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/OboeSusNV.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 34857760,
+      "sfz_sample_files": 18,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/oboesusvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/OboeSusVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/OboeSusVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/OboeSusVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 24022748,
+      "sfz_sample_files": 18,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/organloud.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/OrganLoud.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/OrganLoud.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/OrganLoud.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 45490690,
+      "sfz_sample_files": 21,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/organloudpedal.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/OrganLoudPedal.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/OrganLoudPedal.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/OrganLoudPedal.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 24870078,
+      "sfz_sample_files": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/organquiet.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/OrganQuiet.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/OrganQuiet.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/OrganQuiet.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 44867298,
+      "sfz_sample_files": 21,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/organquietpedal.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/OrganQuietPedal.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/OrganQuietPedal.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/OrganQuietPedal.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 23291046,
+      "sfz_sample_files": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/piccolostac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/PiccoloStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/PiccoloStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/PiccoloStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 610066,
+      "sfz_sample_files": 5,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/piccolosus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/PiccoloSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/PiccoloSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/PiccoloSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 11866078,
+      "sfz_sample_files": 5,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/sviolin-ks.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/SViolin-KS.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/SViolin-KS.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/SViolin-KS.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 135467164,
+      "sfz_sample_files": 161,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/sviolinpizz.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/SViolinPizz.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/SViolinPizz.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/SViolinPizz.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 29,
+      "sfz_sample_bytes": 13717932,
+      "sfz_sample_files": 44,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/sviolinspic.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/SViolinSpic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/SViolinSpic.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/SViolinSpic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 13434440,
+      "sfz_sample_files": 60,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/sviolintrem.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/SViolinTrem.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/SViolinTrem.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/SViolinTrem.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 33959580,
+      "sfz_sample_files": 27,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/sviolinvib-quiet.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/SViolinVib-Quiet.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/SViolinVib-Quiet.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/SViolinVib-Quiet.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 38957330,
+      "sfz_sample_files": 15,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/sviolinvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/SViolinVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/SViolinVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/SViolinVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 74355212,
+      "sfz_sample_files": 30,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/timpani.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Timpani.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Timpani.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Timpani.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 36024552,
+      "sfz_sample_files": 28,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/timpanirolls.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TimpaniRolls.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TimpaniRolls.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TimpaniRolls.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 39202196,
+      "sfz_sample_files": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/trombonestac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TromboneStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TromboneStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TromboneStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 13122072,
+      "sfz_sample_files": 55,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/trombonesus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TromboneSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TromboneSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TromboneSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 60140376,
+      "sfz_sample_files": 31,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/trombonevib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TromboneVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TromboneVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TromboneVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 12033908,
+      "sfz_sample_files": 12,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/trumpetharmonmutesus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TrumpetHarmonMuteSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TrumpetHarmonMuteSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TrumpetHarmonMuteSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 26,
+      "sfz_sample_bytes": 18496720,
+      "sfz_sample_files": 16,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/trumpetstac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TrumpetStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TrumpetStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TrumpetStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 14634652,
+      "sfz_sample_files": 66,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/trumpetstraightmutesus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TrumpetStraightMuteSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TrumpetStraightMuteSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TrumpetStraightMuteSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 42,
+      "sfz_sample_bytes": 24448420,
+      "sfz_sample_files": 16,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/trumpetsus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TrumpetSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TrumpetSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TrumpetSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 40543376,
+      "sfz_sample_files": 20,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/trumpetsusvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TrumpetSusVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TrumpetSusVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TrumpetSusVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 21590948,
+      "sfz_sample_files": 22,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/tuba-ks.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Tuba-KS.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Tuba-KS.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Tuba-KS.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 40575744,
+      "sfz_sample_files": 87,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/tubastac.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TubaStac.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TubaStac.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TubaStac.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 29,
+      "sfz_sample_bytes": 9336092,
+      "sfz_sample_files": 64,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/tubasus.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TubaSus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TubaSus.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TubaSus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 31239652,
+      "sfz_sample_files": 23,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/tubularbells.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/TubularBells.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/TubularBells.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/TubularBells.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 16027084,
+      "sfz_sample_files": 4,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/uprightpiano.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/UprightPiano.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/UprightPiano.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/UprightPiano.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 26,
+      "sfz_sample_bytes": 253636638,
+      "sfz_sample_files": 69,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violaens-ks.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolaEns-KS.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolaEns-KS.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolaEns-KS.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 143126342,
+      "sfz_sample_files": 144,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violaenspizz.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolaEnsPizz.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolaEnsPizz.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolaEnsPizz.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 15044210,
+      "sfz_sample_files": 46,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violaensspic.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolaEnsSpic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolaEnsSpic.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolaEnsSpic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 10078728,
+      "sfz_sample_files": 48,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violaenssusvib-quiet.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolaEnsSusVib-Quiet.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolaEnsSusVib-Quiet.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolaEnsSusVib-Quiet.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 31321790,
+      "sfz_sample_files": 13,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violaenssusvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolaEnsSusVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolaEnsSusVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolaEnsSusVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 71702776,
+      "sfz_sample_files": 26,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violaenstrem.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolaEnsTrem.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolaEnsTrem.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolaEnsTrem.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 44,
+      "sfz_sample_bytes": 46300628,
+      "sfz_sample_files": 24,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violinens-ks.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolinEns-KS.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolinEns-KS.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolinEns-KS.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 99434300,
+      "sfz_sample_files": 131,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violinenspizz.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolinEnsPizz.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolinEnsPizz.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolinEnsPizz.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 9013828,
+      "sfz_sample_files": 44,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violinensspic.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolinEnsSpic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolinEnsSpic.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolinEnsSpic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 9265696,
+      "sfz_sample_files": 44,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violinenssusvib-quiet.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolinEnsSusVib-Quiet.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolinEnsSusVib-Quiet.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolinEnsSusVib-Quiet.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 23055436,
+      "sfz_sample_files": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violinenssusvib.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolinEnsSusVib.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolinEnsSusVib.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolinEnsSusVib.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 42,
+      "sfz_sample_bytes": 45962344,
+      "sfz_sample_files": 22,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/violinenstrem.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/ViolinEnsTrem.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/ViolinEnsTrem.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/ViolinEnsTrem.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 50,
+      "sfz_sample_bytes": 35192432,
+      "sfz_sample_files": 21,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/vsupright1.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/VSUpright1.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/VSUpright1.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/VSUpright1.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 155073798,
+      "sfz_sample_files": 79,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/vsco-2-ce-1.1.0/xylophone.sfz",
+        "reference": {
+          "display": "sfz/VSCO-2-CE-1.1.0/Xylophone.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "VSCO-2-CE-1.1.0/Xylophone.sfz",
+          "path_rest": "sfz/VSCO-2-CE-1.1.0/Xylophone.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 4539030,
+      "sfz_sample_files": 8,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1648 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "MelloSFZotron",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/8choir.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/8Choir.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/8Choir.sfz",
+          "path_rest": "sfz/MelloSFZotron/8Choir.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 14203566,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 9625.53,
+              "pitch_span_cents": 1276.95,
+              "rate_hz": 2.1,
+              "raw_pitch_span_cents": 1213.13,
+              "sine_r2": 0.218,
+              "sine_span_cents": 464.83
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/bassoon.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Bassoon.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Bassoon.sfz",
+          "path_rest": "sfz/MelloSFZotron/Bassoon.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 13573940,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 8465.25,
+              "pitch_span_cents": 9.37,
+              "rate_hz": 3.15,
+              "raw_pitch_span_cents": 11.72,
+              "sine_r2": 0.335,
+              "sine_span_cents": 4.97
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/cello.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Cello.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Cello.sfz",
+          "path_rest": "sfz/MelloSFZotron/Cello.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 12519093,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 8416.39,
+              "pitch_span_cents": 9.15,
+              "rate_hz": 3.65,
+              "raw_pitch_span_cents": 13.19,
+              "sine_r2": 0.242,
+              "sine_span_cents": 3.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/church_organ.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Church_Organ.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Church_Organ.sfz",
+          "path_rest": "sfz/MelloSFZotron/Church_Organ.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 13581079,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7244.06,
+              "pitch_span_cents": 10.65,
+              "rate_hz": 2.7,
+              "raw_pitch_span_cents": 10.62,
+              "sine_r2": 0.414,
+              "sine_span_cents": 6.03
+            },
+            {
+              "median_pitch_cents": 9643.07,
+              "pitch_span_cents": 6.26,
+              "rate_hz": 2.65,
+              "raw_pitch_span_cents": 6.61,
+              "sine_r2": 0.409,
+              "sine_span_cents": 3.31
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/church_pipe_organ.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Church_Pipe_Organ.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Church_Pipe_Organ.sfz",
+          "path_rest": "sfz/MelloSFZotron/Church_Pipe_Organ.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 12716051,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 8422.36,
+              "pitch_span_cents": 7.21,
+              "rate_hz": 5.35,
+              "raw_pitch_span_cents": 6.82,
+              "sine_r2": 0.314,
+              "sine_span_cents": 3.7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/combined_choir.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Combined_Choir.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Combined_Choir.sfz",
+          "path_rest": "sfz/MelloSFZotron/Combined_Choir.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 12721559,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 9642.91,
+              "pitch_span_cents": 1510.62,
+              "rate_hz": 3.35,
+              "raw_pitch_span_cents": 1220.86,
+              "sine_r2": 0.272,
+              "sine_span_cents": 670.33
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/gc3_brass.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/GC3_Brass.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/GC3_Brass.sfz",
+          "path_rest": "sfz/MelloSFZotron/GC3_Brass.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 13335382,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7232.97,
+              "pitch_span_cents": 17.86,
+              "rate_hz": 2.55,
+              "raw_pitch_span_cents": 22.83,
+              "sine_r2": 0.152,
+              "sine_span_cents": 6.18
+            },
+            {
+              "median_pitch_cents": 9633.41,
+              "pitch_span_cents": 12.43,
+              "rate_hz": 3.15,
+              "raw_pitch_span_cents": 12.24,
+              "sine_r2": 0.557,
+              "sine_span_cents": 8.44
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/italian_accordion.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Italian_Accordion.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Italian_Accordion.sfz",
+          "path_rest": "sfz/MelloSFZotron/Italian_Accordion.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 14559087,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7237.46,
+              "pitch_span_cents": 7.45,
+              "rate_hz": 3.3,
+              "raw_pitch_span_cents": 9.23,
+              "sine_r2": 0.129,
+              "sine_span_cents": 2.33
+            },
+            {
+              "median_pitch_cents": 9638.94,
+              "pitch_span_cents": 4.64,
+              "rate_hz": 2.05,
+              "raw_pitch_span_cents": 4.71,
+              "sine_r2": 0.302,
+              "sine_span_cents": 2.2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/m300a.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/M300A.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/M300A.sfz",
+          "path_rest": "sfz/MelloSFZotron/M300A.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 13804051,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8440.81,
+              "pitch_span_cents": 17.49,
+              "rate_hz": 2.9,
+              "raw_pitch_span_cents": 17.51,
+              "sine_r2": 0.778,
+              "sine_span_cents": 13.12
+            },
+            {
+              "median_pitch_cents": 10841.08,
+              "pitch_span_cents": 10.64,
+              "rate_hz": 6.1,
+              "raw_pitch_span_cents": 10.68,
+              "sine_r2": 0.366,
+              "sine_span_cents": 5.92
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/m300b.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/M300B.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/M300B.sfz",
+          "path_rest": "sfz/MelloSFZotron/M300B.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 12353156,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8450.01,
+              "pitch_span_cents": 23.28,
+              "rate_hz": 2.7,
+              "raw_pitch_span_cents": 24.67,
+              "sine_r2": 0.693,
+              "sine_span_cents": 16.51
+            },
+            {
+              "median_pitch_cents": 10848.7,
+              "pitch_span_cents": 13.12,
+              "rate_hz": 5.8,
+              "raw_pitch_span_cents": 13.62,
+              "sine_r2": 0.273,
+              "sine_span_cents": 5.7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/mellotron_ccswitch.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Mellotron_CCswitch.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Mellotron_CCswitch.sfz",
+          "path_rest": "sfz/MelloSFZotron/Mellotron_CCswitch.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 56,
+      "sfz_sample_bytes": 302443413,
+      "sfz_sample_files": 805,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 7: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 8416.39,
+              "pitch_span_cents": 9.15,
+              "rate_hz": 3.65,
+              "raw_pitch_span_cents": 13.19,
+              "sine_r2": 0.242,
+              "sine_span_cents": 3.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/mellotron_keyswitch.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Mellotron_Keyswitch.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Mellotron_Keyswitch.sfz",
+          "path_rest": "sfz/MelloSFZotron/Mellotron_Keyswitch.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 77,
+      "sfz_sample_bytes": 302443413,
+      "sfz_sample_files": 805,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 7: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 8416.39,
+              "pitch_span_cents": 9.15,
+              "rate_hz": 3.65,
+              "raw_pitch_span_cents": 13.19,
+              "sine_r2": 0.242,
+              "sine_span_cents": 3.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/mixed_brass_b.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Mixed_Brass_B.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Mixed_Brass_B.sfz",
+          "path_rest": "sfz/MelloSFZotron/Mixed_Brass_B.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 66,
+      "sfz_sample_bytes": 14203884,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7252.61,
+              "pitch_span_cents": 12.4,
+              "rate_hz": 3.0,
+              "raw_pitch_span_cents": 15.7,
+              "sine_r2": 0.312,
+              "sine_span_cents": 6.6
+            },
+            {
+              "median_pitch_cents": 9646.71,
+              "pitch_span_cents": 9.55,
+              "rate_hz": 3.0,
+              "raw_pitch_span_cents": 13.44,
+              "sine_r2": 0.198,
+              "sine_span_cents": 3.4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/mkii_combined_brass.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/MkII_Combined_Brass.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/MkII_Combined_Brass.sfz",
+          "path_rest": "sfz/MelloSFZotron/MkII_Combined_Brass.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 12811602,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7213.78,
+              "pitch_span_cents": 16.5,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 16.56,
+              "sine_r2": 0.174,
+              "sine_span_cents": 5.92
+            },
+            {
+              "median_pitch_cents": 9614.01,
+              "pitch_span_cents": 9.0,
+              "rate_hz": 3.55,
+              "raw_pitch_span_cents": 10.06,
+              "sine_r2": 0.333,
+              "sine_span_cents": 4.88
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/mkii_flute.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/MkII_Flute.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/MkII_Flute.sfz",
+          "path_rest": "sfz/MelloSFZotron/MkII_Flute.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 11862887,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8448.3,
+              "pitch_span_cents": 131.59,
+              "rate_hz": 2.4,
+              "raw_pitch_span_cents": 17.51,
+              "sine_r2": 0.052,
+              "sine_span_cents": 109.33
+            },
+            {
+              "median_pitch_cents": 10846.95,
+              "pitch_span_cents": 8.74,
+              "rate_hz": 6.1,
+              "raw_pitch_span_cents": 8.53,
+              "sine_r2": 0.435,
+              "sine_span_cents": 5.2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/mkii_violins.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/MkII_Violins.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/MkII_Violins.sfz",
+          "path_rest": "sfz/MelloSFZotron/MkII_Violins.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 12640918,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8426.29,
+              "pitch_span_cents": 26.44,
+              "rate_hz": 2.8,
+              "raw_pitch_span_cents": 25.85,
+              "sine_r2": 0.24,
+              "sine_span_cents": 10.57
+            },
+            {
+              "median_pitch_cents": 10830.09,
+              "pitch_span_cents": 15.0,
+              "rate_hz": 2.75,
+              "raw_pitch_span_cents": 19.99,
+              "sine_r2": 0.444,
+              "sine_span_cents": 8.66
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/orchestra.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Orchestra.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Orchestra.sfz",
+          "path_rest": "sfz/MelloSFZotron/Orchestra.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 13732073,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 8424.81,
+              "pitch_span_cents": 9.34,
+              "rate_hz": 3.65,
+              "raw_pitch_span_cents": 9.43,
+              "sine_r2": 0.623,
+              "sine_span_cents": 6.61
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/string_section.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/String_Section.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/String_Section.sfz",
+          "path_rest": "sfz/MelloSFZotron/String_Section.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 14150003,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            {
+              "median_pitch_cents": 8443.27,
+              "pitch_span_cents": 14.96,
+              "rate_hz": 2.9,
+              "raw_pitch_span_cents": 17.93,
+              "sine_r2": 0.181,
+              "sine_span_cents": 5.64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/tenor_alto_sax.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Tenor_Alto_Sax.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Tenor_Alto_Sax.sfz",
+          "path_rest": "sfz/MelloSFZotron/Tenor_Alto_Sax.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 27,
+      "sfz_sample_bytes": 14179408,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7227.3,
+              "pitch_span_cents": 21.85,
+              "rate_hz": 2.55,
+              "raw_pitch_span_cents": 21.64,
+              "sine_r2": 0.531,
+              "sine_span_cents": 13.65
+            },
+            {
+              "median_pitch_cents": 9624.53,
+              "pitch_span_cents": 7.36,
+              "rate_hz": 2.1,
+              "raw_pitch_span_cents": 9.91,
+              "sine_r2": 0.232,
+              "sine_span_cents": 3.07
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/tenor_sax.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Tenor_Sax.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Tenor_Sax.sfz",
+          "path_rest": "sfz/MelloSFZotron/Tenor_Sax.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 13250816,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7242.11,
+              "pitch_span_cents": 28.42,
+              "rate_hz": 2.4,
+              "raw_pitch_span_cents": 28.16,
+              "sine_r2": 0.572,
+              "sine_span_cents": 19.37
+            },
+            {
+              "median_pitch_cents": 9634.27,
+              "pitch_span_cents": 10.86,
+              "rate_hz": 9.7,
+              "raw_pitch_span_cents": 13.72,
+              "sine_r2": 0.395,
+              "sine_span_cents": 6.01
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/trombone.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Trombone.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Trombone.sfz",
+          "path_rest": "sfz/MelloSFZotron/Trombone.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 12072172,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7236.27,
+              "pitch_span_cents": 26.36,
+              "rate_hz": 2.65,
+              "raw_pitch_span_cents": 29.29,
+              "sine_r2": 0.516,
+              "sine_span_cents": 16.92
+            },
+            {
+              "median_pitch_cents": 9628.53,
+              "pitch_span_cents": 14.87,
+              "rate_hz": 2.45,
+              "raw_pitch_span_cents": 19.31,
+              "sine_r2": 0.377,
+              "sine_span_cents": 8.36
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/trombone_trumpet.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Trombone_Trumpet.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Trombone_Trumpet.sfz",
+          "path_rest": "sfz/MelloSFZotron/Trombone_Trumpet.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 14144469,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 7246.38,
+              "pitch_span_cents": 347.62,
+              "rate_hz": 7.65,
+              "raw_pitch_span_cents": 89.15,
+              "sine_r2": 0.058,
+              "sine_span_cents": 165.39
+            },
+            {
+              "median_pitch_cents": 9647.51,
+              "pitch_span_cents": 7.33,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 7.41,
+              "sine_r2": 0.211,
+              "sine_span_cents": 3.84
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/trumpet.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Trumpet.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Trumpet.sfz",
+          "path_rest": "sfz/MelloSFZotron/Trumpet.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 12795992,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8424.16,
+              "pitch_span_cents": 20.69,
+              "rate_hz": 2.45,
+              "raw_pitch_span_cents": 26.0,
+              "sine_r2": 0.481,
+              "sine_span_cents": 12.28
+            },
+            {
+              "median_pitch_cents": 10827.02,
+              "pitch_span_cents": 11.1,
+              "rate_hz": 2.4,
+              "raw_pitch_span_cents": 9.8,
+              "sine_r2": 0.315,
+              "sine_span_cents": 5.55
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/vibes.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Vibes.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Vibes.sfz",
+          "path_rest": "sfz/MelloSFZotron/Vibes.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 9792090,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8454.05,
+              "pitch_span_cents": 39.66,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 46.93,
+              "sine_r2": 0.287,
+              "sine_span_cents": 19.53
+            },
+            {
+              "median_pitch_cents": 10846.17,
+              "pitch_span_cents": 28.91,
+              "rate_hz": 6.95,
+              "raw_pitch_span_cents": 31.54,
+              "sine_r2": 0.786,
+              "sine_span_cents": 24.75
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/mellosfzotron/woodwind_2.sfz",
+        "reference": {
+          "display": "sfz/MelloSFZotron/Woodwind_2.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "MelloSFZotron/Woodwind_2.sfz",
+          "path_rest": "sfz/MelloSFZotron/Woodwind_2.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 13440135,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 9: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8439.33,
+              "pitch_span_cents": 21.05,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 20.55,
+              "sine_r2": 0.463,
+              "sine_span_cents": 10.79
+            },
+            {
+              "median_pitch_cents": 10834.86,
+              "pitch_span_cents": 8.56,
+              "rate_hz": 6.0,
+              "raw_pitch_span_cents": 12.35,
+              "sine_r2": 0.361,
+              "sine_span_cents": 4.9
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

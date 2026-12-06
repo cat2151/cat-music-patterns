@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Six Sines",
+    "plugin_id": "org.baconpaul.six-sines"
+  },
+  "origin": "manually-installed",
+  "patches": []
+}

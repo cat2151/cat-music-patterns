@@ -1,0 +1,1465 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Surge XT Effects",
+    "plugin_id": "org.surge-synth-team.surge-xt-fx"
+  },
+  "origin": "bundled",
+  "presets": [
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Bright Ambience.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Bright Ambience"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Chamber.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Chamber"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Galactic.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Galactic"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Infinity.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Infinity"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/MatrixVerb.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/MatrixVerb"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Melt.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Melt"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Nonlinear Space.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Nonlinear Space"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Pocket Verbs.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Pocket Verbs"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Star Child.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Star Child"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Ambience/Verbity.srgfx",
+      "display": "Surge XT Effects: Airwindows/Ambience/Verbity"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Clipping/AD Clip.srgfx",
+      "display": "Surge XT Effects: Airwindows/Clipping/AD Clip"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Clipping/One Corner Clip.srgfx",
+      "display": "Surge XT Effects: Airwindows/Clipping/One Corner Clip"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Clipping/Slew 1.srgfx",
+      "display": "Surge XT Effects: Airwindows/Clipping/Slew 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Clipping/Slew 2.srgfx",
+      "display": "Surge XT Effects: Airwindows/Clipping/Slew 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Block Party.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Block Party"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Butter Comp.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Butter Comp"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Compresaturator.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Compresaturator"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Drum Slam.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Drum Slam"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Logical.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Logical"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Point.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Point"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Pop.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Pop"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Pressure.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Pressure"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Pye Wacket.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Pye Wacket"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Surge.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Surge"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Dynamics/Vari-Mu.srgfx",
+      "display": "Surge XT Effects: Airwindows/Dynamics/Vari-Mu"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/Air.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/Air"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/Cabs.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/Cabs"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/Capacitor.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/Capacitor"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/De-Bess.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/De-Bess"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/Dub Center.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/Dub Center"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/Dub Sub.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/Dub Sub"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/Hombre.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/Hombre"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/MackEQ.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/MackEQ"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/Pafnuty.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/Pafnuty"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/YBandpass.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/YBandpass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/YHighpass.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/YHighpass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/YLowpass.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/YLowpass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/YNotch.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/YNotch"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/ZBandpass.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/ZBandpass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/ZHighpass.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/ZHighpass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/ZLowpass.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/ZLowpass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Filter/ZNotch.srgfx",
+      "display": "Surge XT Effects: Airwindows/Filter/ZNotch"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Lo-Fi/Bit Glitter.srgfx",
+      "display": "Surge XT Effects: Airwindows/Lo-Fi/Bit Glitter"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Lo-Fi/Crunchy Groove Wear.srgfx",
+      "display": "Surge XT Effects: Airwindows/Lo-Fi/Crunchy Groove Wear"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Lo-Fi/DeRez.srgfx",
+      "display": "Surge XT Effects: Airwindows/Lo-Fi/DeRez"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Lo-Fi/Deck Wrecka.srgfx",
+      "display": "Surge XT Effects: Airwindows/Lo-Fi/Deck Wrecka"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Lo-Fi/Groove Wear.srgfx",
+      "display": "Surge XT Effects: Airwindows/Lo-Fi/Groove Wear"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Lo-Fi/To Vinyl.srgfx",
+      "display": "Surge XT Effects: Airwindows/Lo-Fi/To Vinyl"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Noise/Dust Bunny.srgfx",
+      "display": "Surge XT Effects: Airwindows/Noise/Dust Bunny"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Noise/Noise.srgfx",
+      "display": "Surge XT Effects: Airwindows/Noise/Noise"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Noise/Tape Dust.srgfx",
+      "display": "Surge XT Effects: Airwindows/Noise/Tape Dust"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Noise/Voice Of The Starship.srgfx",
+      "display": "Surge XT Effects: Airwindows/Noise/Voice Of The Starship"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Pitch/Glitch Shifter.srgfx",
+      "display": "Surge XT Effects: Airwindows/Pitch/Glitch Shifter"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Apicolypse.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Apicolypse"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Bass Drive.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Bass Drive"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Buss Colors.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Buss Colors"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Cojones.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Cojones"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Density.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Density"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Drive.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Drive"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Fire Amp.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Fire Amp"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Focus.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Focus"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Fracture.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Fracture"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Hard Vacuum.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Hard Vacuum"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Loud.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Loud"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Mackity.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Mackity"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Mojo.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Mojo"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/NC-17.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/NC-17"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Power Sag.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Power Sag"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Single-Ended Triode.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Single-Ended Triode"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Spiral.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Spiral"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Saturation And More/Unbox.srgfx",
+      "display": "Surge XT Effects: Airwindows/Saturation And More/Unbox"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Stereo/Triple Spread.srgfx",
+      "display": "Surge XT Effects: Airwindows/Stereo/Triple Spread"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Tape/Chrome Oxide.srgfx",
+      "display": "Surge XT Effects: Airwindows/Tape/Chrome Oxide"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Tape/Iron Oxide.srgfx",
+      "display": "Surge XT Effects: Airwindows/Tape/Iron Oxide"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Airwindows/Tape/To Tape.srgfx",
+      "display": "Surge XT Effects: Airwindows/Tape/To Tape"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Bonsai/Burnt.srgfx",
+      "display": "Surge XT Effects: Bonsai/Burnt"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Bonsai/Deep Bass.srgfx",
+      "display": "Surge XT Effects: Bonsai/Deep Bass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Bonsai/Excessive Bass.srgfx",
+      "display": "Surge XT Effects: Bonsai/Excessive Bass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Bonsai/Soft.srgfx",
+      "display": "Surge XT Effects: Bonsai/Soft"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Bonsai/Subtle.srgfx",
+      "display": "Surge XT Effects: Bonsai/Subtle"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Bonsai/Subtler.srgfx",
+      "display": "Surge XT Effects: Bonsai/Subtler"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "CHOW/Anomaly.srgfx",
+      "display": "Surge XT Effects: CHOW/Anomaly"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Ambient.srgfx",
+      "display": "Surge XT Effects: Chorus/Ambient"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Analog Warmth.srgfx",
+      "display": "Surge XT Effects: Chorus/Analog Warmth"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Deep.srgfx",
+      "display": "Surge XT Effects: Chorus/Deep"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Faster.srgfx",
+      "display": "Surge XT Effects: Chorus/Faster"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Fat.srgfx",
+      "display": "Surge XT Effects: Chorus/Fat"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Fullness.srgfx",
+      "display": "Surge XT Effects: Chorus/Fullness"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Like A Pad.srgfx",
+      "display": "Surge XT Effects: Chorus/Like A Pad"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Reverb.srgfx",
+      "display": "Surge XT Effects: Chorus/Reverb"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Short.srgfx",
+      "display": "Surge XT Effects: Chorus/Short"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Soft.srgfx",
+      "display": "Surge XT Effects: Chorus/Soft"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Spread & Phase.srgfx",
+      "display": "Surge XT Effects: Chorus/Spread & Phase"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Supersaw.srgfx",
+      "display": "Surge XT Effects: Chorus/Supersaw"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Sweet.srgfx",
+      "display": "Surge XT Effects: Chorus/Sweet"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Chorus/Unison.srgfx",
+      "display": "Surge XT Effects: Chorus/Unison"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Combulator/Add Harshness (Send).srgfx",
+      "display": "Surge XT Effects: Combulator/Add Harshness (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Combulator/E Minor World.srgfx",
+      "display": "Surge XT Effects: Combulator/E Minor World"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Combulator/Little Sparkle (Send).srgfx",
+      "display": "Surge XT Effects: Combulator/Little Sparkle (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Combulator/Nice Sand.srgfx",
+      "display": "Surge XT Effects: Combulator/Nice Sand"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Combulator/Sparkle.srgfx",
+      "display": "Surge XT Effects: Combulator/Sparkle"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Conditioner/Limiter 1.srgfx",
+      "display": "Surge XT Effects: Conditioner/Limiter 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Conditioner/Limiter 2.srgfx",
+      "display": "Surge XT Effects: Conditioner/Limiter 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Conditioner/Peak Suppressor.srgfx",
+      "display": "Surge XT Effects: Conditioner/Peak Suppressor"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Conditioner/Sit Tight.srgfx",
+      "display": "Surge XT Effects: Conditioner/Sit Tight"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Analog Echo.srgfx",
+      "display": "Surge XT Effects: Delay/Analog Echo"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Basic 1-1.srgfx",
+      "display": "Surge XT Effects: Delay/Basic 1-1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Basic 1-16.srgfx",
+      "display": "Surge XT Effects: Delay/Basic 1-16"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Basic 1-2.srgfx",
+      "display": "Surge XT Effects: Delay/Basic 1-2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Basic 1-32.srgfx",
+      "display": "Surge XT Effects: Delay/Basic 1-32"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Basic 1-4.srgfx",
+      "display": "Surge XT Effects: Delay/Basic 1-4"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Basic 1-64.srgfx",
+      "display": "Surge XT Effects: Delay/Basic 1-64"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Basic 1-8.srgfx",
+      "display": "Surge XT Effects: Delay/Basic 1-8"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Chorus Wider.srgfx",
+      "display": "Surge XT Effects: Delay/Chorus Wider"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Chorus.srgfx",
+      "display": "Surge XT Effects: Delay/Chorus"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Cool Tabs.srgfx",
+      "display": "Surge XT Effects: Delay/Cool Tabs"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Crazy Verb.srgfx",
+      "display": "Surge XT Effects: Delay/Crazy Verb"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Dimension.srgfx",
+      "display": "Surge XT Effects: Delay/Dimension"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Dreamy.srgfx",
+      "display": "Surge XT Effects: Delay/Dreamy"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Fat Delay.srgfx",
+      "display": "Surge XT Effects: Delay/Fat Delay"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Feet In The Air.srgfx",
+      "display": "Surge XT Effects: Delay/Feet In The Air"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Follower.srgfx",
+      "display": "Surge XT Effects: Delay/Follower"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Let's Play Together.srgfx",
+      "display": "Surge XT Effects: Delay/Let's Play Together"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Medium Hall.srgfx",
+      "display": "Surge XT Effects: Delay/Medium Hall"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Ping-Pong 1-16.srgfx",
+      "display": "Surge XT Effects: Delay/Ping-Pong 1-16"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Ping-Pong 1-4.srgfx",
+      "display": "Surge XT Effects: Delay/Ping-Pong 1-4"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Ping-Pong 1-8.srgfx",
+      "display": "Surge XT Effects: Delay/Ping-Pong 1-8"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Repeat.srgfx",
+      "display": "Surge XT Effects: Delay/Repeat"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Rhythmic 1.srgfx",
+      "display": "Surge XT Effects: Delay/Rhythmic 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Rhythmic 2.srgfx",
+      "display": "Surge XT Effects: Delay/Rhythmic 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Rhythmic 3.srgfx",
+      "display": "Surge XT Effects: Delay/Rhythmic 3"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Vintage Digital Smooth.srgfx",
+      "display": "Surge XT Effects: Delay/Vintage Digital Smooth"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Wide 1-4.srgfx",
+      "display": "Surge XT Effects: Delay/Wide 1-4"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Delay/Wide 1-8.srgfx",
+      "display": "Surge XT Effects: Delay/Wide 1-8"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Bright 1.srgfx",
+      "display": "Surge XT Effects: Distortion/Bright 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Bright 2.srgfx",
+      "display": "Surge XT Effects: Distortion/Bright 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Crunchy.srgfx",
+      "display": "Surge XT Effects: Distortion/Crunchy"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Deep 1.srgfx",
+      "display": "Surge XT Effects: Distortion/Deep 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Deep 2.srgfx",
+      "display": "Surge XT Effects: Distortion/Deep 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Full Range.srgfx",
+      "display": "Surge XT Effects: Distortion/Full Range"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Kind.srgfx",
+      "display": "Surge XT Effects: Distortion/Kind"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Low End.srgfx",
+      "display": "Surge XT Effects: Distortion/Low End"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Overdrive.srgfx",
+      "display": "Surge XT Effects: Distortion/Overdrive"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Round.srgfx",
+      "display": "Surge XT Effects: Distortion/Round"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Subtle.srgfx",
+      "display": "Surge XT Effects: Distortion/Subtle"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Warm 1.srgfx",
+      "display": "Surge XT Effects: Distortion/Warm 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Warm 2.srgfx",
+      "display": "Surge XT Effects: Distortion/Warm 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Warm 3.srgfx",
+      "display": "Surge XT Effects: Distortion/Warm 3"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Warm 4.srgfx",
+      "display": "Surge XT Effects: Distortion/Warm 4"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Distortion/Warm 5.srgfx",
+      "display": "Surge XT Effects: Distortion/Warm 5"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Air.srgfx",
+      "display": "Surge XT Effects: EQ/Air"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Bottom.srgfx",
+      "display": "Surge XT Effects: EQ/Bottom"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Bright.srgfx",
+      "display": "Surge XT Effects: EQ/Bright"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Brilliance.srgfx",
+      "display": "Surge XT Effects: EQ/Brilliance"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Clarity.srgfx",
+      "display": "Surge XT Effects: EQ/Clarity"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Crisp.srgfx",
+      "display": "Surge XT Effects: EQ/Crisp"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Dark.srgfx",
+      "display": "Surge XT Effects: EQ/Dark"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Edge.srgfx",
+      "display": "Surge XT Effects: EQ/Edge"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Kick EQ.srgfx",
+      "display": "Surge XT Effects: EQ/Kick EQ"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Mid Cut.srgfx",
+      "display": "Surge XT Effects: EQ/Mid Cut"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Muddy.srgfx",
+      "display": "Surge XT Effects: EQ/Muddy"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Presence.srgfx",
+      "display": "Surge XT Effects: EQ/Presence"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Punch.srgfx",
+      "display": "Surge XT Effects: EQ/Punch"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Sibilance.srgfx",
+      "display": "Surge XT Effects: EQ/Sibilance"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Smiley Curve.srgfx",
+      "display": "Surge XT Effects: EQ/Smiley Curve"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "EQ/Warm.srgfx",
+      "display": "Surge XT Effects: EQ/Warm"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Ensemble/Glassy Highs.srgfx",
+      "display": "Surge XT Effects: Ensemble/Glassy Highs"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Ensemble/Kind Person.srgfx",
+      "display": "Surge XT Effects: Ensemble/Kind Person"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Ensemble/Monster Dirt.srgfx",
+      "display": "Surge XT Effects: Ensemble/Monster Dirt"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Exciter/A Touch Of Sizzle.srgfx",
+      "display": "Surge XT Effects: Exciter/A Touch Of Sizzle"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Exciter/Aggressive.srgfx",
+      "display": "Surge XT Effects: Exciter/Aggressive"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Exciter/Master Shinichi.srgfx",
+      "display": "Surge XT Effects: Exciter/Master Shinichi"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Exciter/Punchy.srgfx",
+      "display": "Surge XT Effects: Exciter/Punchy"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Exciter/Soft Exciter.srgfx",
+      "display": "Surge XT Effects: Exciter/Soft Exciter"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Exciter/Widely Excited.srgfx",
+      "display": "Surge XT Effects: Exciter/Widely Excited"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Flanger/Big Chorus.srgfx",
+      "display": "Surge XT Effects: Flanger/Big Chorus"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Flanger/Fast.srgfx",
+      "display": "Surge XT Effects: Flanger/Fast"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Flanger/Fat One.srgfx",
+      "display": "Surge XT Effects: Flanger/Fat One"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Flanger/Fatter.srgfx",
+      "display": "Surge XT Effects: Flanger/Fatter"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Flanger/Slow Move.srgfx",
+      "display": "Surge XT Effects: Flanger/Slow Move"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Flanger/Warm.srgfx",
+      "display": "Surge XT Effects: Flanger/Warm"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Flanger/Wide.srgfx",
+      "display": "Surge XT Effects: Flanger/Wide"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Freq Shift/Building Robot Monkeys.srgfx",
+      "display": "Surge XT Effects: Freq Shift/Building Robot Monkeys"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Freq Shift/Chorusy.srgfx",
+      "display": "Surge XT Effects: Freq Shift/Chorusy"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Freq Shift/Falling Down.srgfx",
+      "display": "Surge XT Effects: Freq Shift/Falling Down"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Freq Shift/Future Will Be Like This.srgfx",
+      "display": "Surge XT Effects: Freq Shift/Future Will Be Like This"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Freq Shift/Pulsating.srgfx",
+      "display": "Surge XT Effects: Freq Shift/Pulsating"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Graphic EQ/Full Bass.srgfx",
+      "display": "Surge XT Effects: Graphic EQ/Full Bass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Graphic EQ/Full Treble.srgfx",
+      "display": "Surge XT Effects: Graphic EQ/Full Treble"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Graphic EQ/Guitar Cab Cassette.srgfx",
+      "display": "Surge XT Effects: Graphic EQ/Guitar Cab Cassette"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Graphic EQ/Master.srgfx",
+      "display": "Surge XT Effects: Graphic EQ/Master"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Graphic EQ/Mids With 12k.srgfx",
+      "display": "Surge XT Effects: Graphic EQ/Mids With 12k"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Graphic EQ/Rock.srgfx",
+      "display": "Surge XT Effects: Graphic EQ/Rock"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Graphic EQ/Smiley Curve.srgfx",
+      "display": "Surge XT Effects: Graphic EQ/Smiley Curve"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Graphic EQ/Techno.srgfx",
+      "display": "Surge XT Effects: Graphic EQ/Techno"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Mid-Side Tool/M-S Decode (-6 dB).srgfx",
+      "display": "Surge XT Effects: Mid-Side Tool/M-S Decode (-6 dB)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Mid-Side Tool/M-S Decode.srgfx",
+      "display": "Surge XT Effects: Mid-Side Tool/M-S Decode"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Mid-Side Tool/M-S EQ.srgfx",
+      "display": "Surge XT Effects: Mid-Side Tool/M-S EQ"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Mid-Side Tool/M-S Encode.srgfx",
+      "display": "Surge XT Effects: Mid-Side Tool/M-S Encode"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Mid-Side Tool/Tight Bass.srgfx",
+      "display": "Surge XT Effects: Mid-Side Tool/Tight Bass"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Neuron/Disruption.srgfx",
+      "display": "Surge XT Effects: Neuron/Disruption"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Neuron/This Cassette.srgfx",
+      "display": "Surge XT Effects: Neuron/This Cassette"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Nimbus/Creepy Combo (Send).srgfx",
+      "display": "Surge XT Effects: Nimbus/Creepy Combo (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Nimbus/IDK About This (Send).srgfx",
+      "display": "Surge XT Effects: Nimbus/IDK About This (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Nimbus/Subliminal Fluff (Send).srgfx",
+      "display": "Surge XT Effects: Nimbus/Subliminal Fluff (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Aliens.srgfx",
+      "display": "Surge XT Effects: Phaser/Aliens"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Decent.srgfx",
+      "display": "Surge XT Effects: Phaser/Decent"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Max Stereo.srgfx",
+      "display": "Surge XT Effects: Phaser/Max Stereo"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Narrow And Sweet.srgfx",
+      "display": "Surge XT Effects: Phaser/Narrow And Sweet"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Soft Spread.srgfx",
+      "display": "Surge XT Effects: Phaser/Soft Spread"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Stereo Phaser.srgfx",
+      "display": "Surge XT Effects: Phaser/Stereo Phaser"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Stereo Wide.srgfx",
+      "display": "Surge XT Effects: Phaser/Stereo Wide"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Sweetspot.srgfx",
+      "display": "Surge XT Effects: Phaser/Sweetspot"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Phaser/Talky.srgfx",
+      "display": "Surge XT Effects: Phaser/Talky"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Resonator/Bazz.srgfx",
+      "display": "Surge XT Effects: Resonator/Bazz"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Resonator/Hammer.srgfx",
+      "display": "Surge XT Effects: Resonator/Hammer"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Resonator/Hi-Res.srgfx",
+      "display": "Surge XT Effects: Resonator/Hi-Res"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Resonator/Kriskros.srgfx",
+      "display": "Surge XT Effects: Resonator/Kriskros"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Resonator/Older Record.srgfx",
+      "display": "Surge XT Effects: Resonator/Older Record"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Resonator/XCrush.srgfx",
+      "display": "Surge XT Effects: Resonator/XCrush"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Cathedral 1.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Cathedral 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Cathedral 2.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Cathedral 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Concert Hall.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Concert Hall"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Hall 1.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Hall 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Hall 2.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Hall 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Hall 3.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Hall 3"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Hall 4.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Hall 4"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Large Hall.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Large Hall"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Long 1.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Long 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Long 2.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Long 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Opera House.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Opera House"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Room.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Room"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Short Sustain Ambience.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Short Sustain Ambience"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Standard.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Standard"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 1/Warm Hall.srgfx",
+      "display": "Surge XT Effects: Reverb 1/Warm Hall"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Amazing Big Hall (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Amazing Big Hall (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Ambience.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Ambience"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Anybody Canyon.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Anybody Canyon"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Back Room.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Back Room"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Blurred Echo.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Blurred Echo"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Brick Chamber (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Brick Chamber (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Cathedral 1.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Cathedral 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Cathedral 2.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Cathedral 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Cave (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Cave (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Concert Hall (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Concert Hall (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Dark Plate (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Dark Plate (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Deep Ambience.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Deep Ambience"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Deep And Long.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Deep And Long"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Deep Space.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Deep Space"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Dense Hall (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Dense Hall (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Diffuse Delay.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Diffuse Delay"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Echo Plate (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Echo Plate (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Endless.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Endless"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Epic Hall.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Epic Hall"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Fat Chamber (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Fat Chamber (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Floor (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Floor (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Gated Room (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Gated Room (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Gated Room.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Gated Room"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Ghostly Chamber.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Ghostly Chamber"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Grain Delay.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Grain Delay"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Ice House (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Ice House (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Large Church (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Large Church (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Large Deep Hall (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Large Deep Hall (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Now That's Enough (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Now That's Enough (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Piano Hall (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Piano Hall (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Reflect Church (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Reflect Church (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Repro Plate (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Repro Plate (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Retro (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Retro (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Silver Plate (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Silver Plate (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Sky.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Sky"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Small Hall (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Small Hall (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Sun Plate B (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Sun Plate B (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Warm Hall.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Warm Hall"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Waving.srgfx",
+      "display": "Surge XT Effects: Reverb 2/Waving"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Reverb 2/Wider Shot (Send).srgfx",
+      "display": "Surge XT Effects: Reverb 2/Wider Shot (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Ring Mod/Crusher.srgfx",
+      "display": "Surge XT Effects: Ring Mod/Crusher"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Ring Mod/Poisonous.srgfx",
+      "display": "Surge XT Effects: Ring Mod/Poisonous"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Rotary/Chorusy (Send).srgfx",
+      "display": "Surge XT Effects: Rotary/Chorusy (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Rotary/Fast.srgfx",
+      "display": "Surge XT Effects: Rotary/Fast"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Rotary/Flutter.srgfx",
+      "display": "Surge XT Effects: Rotary/Flutter"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Rotary/Rotor Chorus.srgfx",
+      "display": "Surge XT Effects: Rotary/Rotor Chorus"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Rotary/Slow.srgfx",
+      "display": "Surge XT Effects: Rotary/Slow"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Rotary/Turn The Rotor.srgfx",
+      "display": "Surge XT Effects: Rotary/Turn The Rotor"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Tape/Analog.srgfx",
+      "display": "Surge XT Effects: Tape/Analog"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Tape/Buried Message.srgfx",
+      "display": "Surge XT Effects: Tape/Buried Message"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Tape/Fattening (Send).srgfx",
+      "display": "Surge XT Effects: Tape/Fattening (Send)"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Tape/Hi-Fi.srgfx",
+      "display": "Surge XT Effects: Tape/Hi-Fi"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Tape/Muffled Warmth 1.srgfx",
+      "display": "Surge XT Effects: Tape/Muffled Warmth 1"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Tape/Muffled Warmth 2.srgfx",
+      "display": "Surge XT Effects: Tape/Muffled Warmth 2"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Treemonster/Creepypasta.srgfx",
+      "display": "Surge XT Effects: Treemonster/Creepypasta"
+    },
+    {
+      "json_key": "Surge XT Effects preset",
+      "value": "Treemonster/In The Back.srgfx",
+      "display": "Surge XT Effects: Treemonster/In The Back"
+    }
+  ]
+}

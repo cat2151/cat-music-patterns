@@ -1,0 +1,4612 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "Free Sounds",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/analog industries/cr-909/main.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Analog Industries/CR-909/main.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Analog Industries/CR-909/main.sfz",
+          "path_rest": "Free Sounds/Programs/Analog Industries/CR-909/main.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          36,
+          "909ft_t0_a0_d0 +49"
+        ],
+        [
+          37,
+          "909rs"
+        ],
+        [
+          38,
+          "909sn_t0_t0_s0 +63"
+        ],
+        [
+          39,
+          "909hc"
+        ],
+        [
+          42,
+          "909chh_d0 +4"
+        ],
+        [
+          43,
+          "909lt_t0_d0 +23"
+        ],
+        [
+          45,
+          "909mt_t0_d0 +23"
+        ],
+        [
+          46,
+          "909ohh_d0 +4"
+        ],
+        [
+          49,
+          "909cc_t0 +4"
+        ],
+        [
+          50,
+          "909ht_t0_d0 +23"
+        ],
+        [
+          51,
+          "909rc_t0 +4"
+        ]
+      ],
+      "drum_kit_notes": [
+        36,
+        37,
+        38,
+        39,
+        42,
+        43,
+        45,
+        46,
+        49,
+        50,
+        51
+      ],
+      "drum_kit_one_shot_notes": [
+        36,
+        37,
+        38,
+        39,
+        42,
+        43,
+        45,
+        46,
+        49,
+        50,
+        51
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 208,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (12 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/1st3 fast.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/1st3 Fast.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/1st3 Fast.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/1st3 Fast.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 19,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/1st3 slow.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/1st3 Slow.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/1st3 Slow.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/1st3 Slow.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 7,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/blizzer.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Blizzer.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Blizzer.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Blizzer.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 2,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/brazzy hits.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Brazzy Hits.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Brazzy Hits.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Brazzy Hits.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 5,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/clav 1.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Clav 1.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Clav 1.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Clav 1.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 8,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/clay tones.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Clay Tones.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Clay Tones.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Clay Tones.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/engine pass by.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Engine Pass By.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Engine Pass By.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Engine Pass By.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 2,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/ethereal.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Ethereal.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Ethereal.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Ethereal.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 2,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/huge brass.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Huge Brass.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Huge Brass.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Huge Brass.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 26,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/mass strings.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Mass Strings.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Mass Strings.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Mass Strings.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 33,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/mind game.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Mind Game.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Mind Game.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Mind Game.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          0,
+          "Kick 2"
+        ],
+        [
+          1,
+          "Kick 2"
+        ],
+        [
+          2,
+          "Kick 2"
+        ],
+        [
+          3,
+          "Kick 2"
+        ],
+        [
+          4,
+          "Kick 2"
+        ],
+        [
+          5,
+          "Kick 2"
+        ],
+        [
+          6,
+          "Kick 2"
+        ],
+        [
+          7,
+          "Kick 2"
+        ],
+        [
+          8,
+          "Kick 2"
+        ],
+        [
+          9,
+          "Kick 2"
+        ],
+        [
+          10,
+          "Kick 2"
+        ],
+        [
+          11,
+          "Kick 2"
+        ],
+        [
+          12,
+          "Kick 2"
+        ],
+        [
+          13,
+          "Kick 2"
+        ],
+        [
+          14,
+          "Kick 2"
+        ],
+        [
+          15,
+          "Kick 2"
+        ],
+        [
+          16,
+          "Kick 2"
+        ],
+        [
+          17,
+          "Kick 2"
+        ],
+        [
+          18,
+          "Kick 2"
+        ],
+        [
+          19,
+          "Kick 2"
+        ],
+        [
+          20,
+          "Kick 2"
+        ],
+        [
+          21,
+          "Kick 2"
+        ],
+        [
+          22,
+          "Kick 2"
+        ],
+        [
+          23,
+          "Kick 2"
+        ],
+        [
+          24,
+          "Kick 2"
+        ],
+        [
+          25,
+          "Kick 2"
+        ],
+        [
+          26,
+          "Kick 2"
+        ],
+        [
+          27,
+          "Kick 2"
+        ],
+        [
+          28,
+          "Kick 2"
+        ],
+        [
+          29,
+          "Kick 2"
+        ],
+        [
+          30,
+          "Kick 2"
+        ],
+        [
+          31,
+          "Kick 2"
+        ],
+        [
+          32,
+          "Kick 2"
+        ],
+        [
+          33,
+          "Kick 2"
+        ],
+        [
+          34,
+          "Kick 2"
+        ],
+        [
+          35,
+          "Kick 2"
+        ],
+        [
+          36,
+          "Kick 2"
+        ],
+        [
+          37,
+          "Rim Shot"
+        ],
+        [
+          38,
+          "Snare 1"
+        ],
+        [
+          39,
+          "Clap 1"
+        ],
+        [
+          40,
+          "Snare 1"
+        ],
+        [
+          41,
+          "Lo Tom"
+        ],
+        [
+          42,
+          "Clsd Hat"
+        ],
+        [
+          43,
+          "Mid Tom"
+        ],
+        [
+          44,
+          "Open Hat"
+        ],
+        [
+          45,
+          "High Tom"
+        ],
+        [
+          46,
+          "Cymbal L1"
+        ],
+        [
+          47,
+          "Low Conga"
+        ],
+        [
+          48,
+          "Kick It"
+        ],
+        [
+          49,
+          "El Hit"
+        ],
+        [
+          50,
+          "Tuff Snare"
+        ],
+        [
+          51,
+          "Tip Hat"
+        ],
+        [
+          52,
+          "Nother Rev Snare"
+        ],
+        [
+          53,
+          "Boxy Snare"
+        ],
+        [
+          54,
+          "Tip Hat Brt Rev"
+        ],
+        [
+          55,
+          "Boxy Snare Rev"
+        ],
+        [
+          56,
+          "Foot Hat"
+        ],
+        [
+          57,
+          "Power Kick"
+        ],
+        [
+          58,
+          "Foot Hat Rev"
+        ],
+        [
+          59,
+          "Power Kick Rev"
+        ],
+        [
+          60,
+          "Lutefisk EKick"
+        ],
+        [
+          61,
+          "Another Rim"
+        ],
+        [
+          62,
+          "Perco Snare"
+        ],
+        [
+          63,
+          "Wack"
+        ],
+        [
+          64,
+          "Aud Synth 8 C4"
+        ],
+        [
+          65,
+          "Aud Synth 8 C4"
+        ],
+        [
+          66,
+          "Aud Synth 8 C4"
+        ],
+        [
+          67,
+          "Aud Synth 8 C4"
+        ],
+        [
+          68,
+          "Aud Synth 8 C4"
+        ],
+        [
+          69,
+          "Aud Synth 8 C4"
+        ],
+        [
+          70,
+          "Aud Synth 8 C4"
+        ],
+        [
+          71,
+          "Aud Synth 8 C4"
+        ],
+        [
+          72,
+          "Aud Synth 8 C4"
+        ],
+        [
+          73,
+          "Aud Synth 8 C4"
+        ],
+        [
+          74,
+          "Aud Synth 8 C4"
+        ],
+        [
+          75,
+          "Aud Synth 8 C4"
+        ],
+        [
+          76,
+          "Aud Synth 8 C4"
+        ],
+        [
+          77,
+          "Aud Synth 8 C4"
+        ],
+        [
+          78,
+          "Aud Synth 8 C4"
+        ],
+        [
+          79,
+          "Aud Synth 8 C4"
+        ],
+        [
+          80,
+          "Aud Synth 8 C4"
+        ],
+        [
+          81,
+          "Aud Synth 8 C4"
+        ],
+        [
+          82,
+          "Aud Synth 8 C4"
+        ],
+        [
+          83,
+          "Aud Synth 8 C4"
+        ],
+        [
+          84,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          85,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          86,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          87,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          88,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          89,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          90,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          91,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          92,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          93,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          94,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          95,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          96,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          97,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          98,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          99,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          100,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          101,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          102,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          103,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          104,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          105,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          106,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          107,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          108,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          109,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          110,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          111,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          112,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          113,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          114,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          115,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          116,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          117,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          118,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          119,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          120,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          121,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          122,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          123,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          124,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          125,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          126,
+          "1 Shot Dis 3 G3"
+        ],
+        [
+          127,
+          "1 Shot Dis 3 G3"
+        ]
+      ],
+      "drum_kit_notes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 29,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/mo 88.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/MO 88.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/MO 88.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/MO 88.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 5,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/soot case.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Soot Case.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Soot Case.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Soot Case.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 7,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/dsf/wah getarrs.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/DSF/Wah Getarrs.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/DSF/Wah Getarrs.sfz",
+          "path_rest": "Free Sounds/Programs/DSF/Wah Getarrs.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          0,
+          "Wah Lick 83"
+        ],
+        [
+          1,
+          "Wah Lick 83"
+        ],
+        [
+          2,
+          "Wah Lick 83"
+        ],
+        [
+          3,
+          "Wah Lick 83"
+        ],
+        [
+          4,
+          "Wah Lick 83"
+        ],
+        [
+          5,
+          "Wah Lick 83"
+        ],
+        [
+          6,
+          "Wah Lick 83"
+        ],
+        [
+          7,
+          "Wah Lick 83"
+        ],
+        [
+          8,
+          "Wah Lick 83"
+        ],
+        [
+          9,
+          "Wah Lick 83"
+        ],
+        [
+          10,
+          "Wah Lick 83"
+        ],
+        [
+          11,
+          "Wah Lick 83"
+        ],
+        [
+          12,
+          "Wah Lick 83"
+        ],
+        [
+          13,
+          "Wah Lick 83"
+        ],
+        [
+          14,
+          "Wah Lick 83"
+        ],
+        [
+          15,
+          "Wah Lick 83"
+        ],
+        [
+          16,
+          "Wah Lick 83"
+        ],
+        [
+          17,
+          "Wah Lick 83"
+        ],
+        [
+          18,
+          "Wah Lick 83"
+        ],
+        [
+          19,
+          "Wah Lick 83"
+        ],
+        [
+          20,
+          "Wah Lick 83"
+        ],
+        [
+          21,
+          "Wah Lick 83"
+        ],
+        [
+          22,
+          "Wah Lick 83"
+        ],
+        [
+          23,
+          "Wah Lick 83"
+        ],
+        [
+          24,
+          "Wah Lick 83"
+        ],
+        [
+          25,
+          "Wah Lick 83"
+        ],
+        [
+          26,
+          "Wah Lick 83"
+        ],
+        [
+          27,
+          "Wah Lick 83"
+        ],
+        [
+          28,
+          "Wah Lick 83"
+        ],
+        [
+          29,
+          "Wah Lick 83"
+        ],
+        [
+          30,
+          "Wah Lick 83"
+        ],
+        [
+          31,
+          "Wah Lick 83"
+        ],
+        [
+          32,
+          "Wah Lick 83"
+        ],
+        [
+          33,
+          "Wah Lick 83"
+        ],
+        [
+          34,
+          "Wah Lick 83"
+        ],
+        [
+          35,
+          "Wah Lick 83"
+        ],
+        [
+          36,
+          "Wah Lick 83"
+        ],
+        [
+          37,
+          "Cry Baby Lik B"
+        ],
+        [
+          38,
+          "5 Part Chucka Gtr 83"
+        ],
+        [
+          39,
+          "83 Chuck Gtr Up"
+        ],
+        [
+          40,
+          "Guitar Riff Up"
+        ],
+        [
+          41,
+          "Oinky 83 F#2 Up"
+        ],
+        [
+          42,
+          "Wah Scale 1"
+        ],
+        [
+          43,
+          "Wah Scale 2"
+        ],
+        [
+          44,
+          "Wah Scale 3"
+        ],
+        [
+          45,
+          "Wah Scale 4"
+        ],
+        [
+          46,
+          "Wah Scale 5"
+        ],
+        [
+          47,
+          "Wah Scale 6"
+        ],
+        [
+          48,
+          "Wah Scale 7"
+        ],
+        [
+          49,
+          "Cry Baby Lik"
+        ],
+        [
+          50,
+          "Cool Wah Run 113"
+        ],
+        [
+          51,
+          "Wah Gtr 113 Up"
+        ],
+        [
+          52,
+          "Gtr Wacka Funk Up 113"
+        ],
+        [
+          53,
+          "Quick Hitta"
+        ],
+        [
+          54,
+          "Attitude Wah"
+        ],
+        [
+          55,
+          "Chicken Picked 117"
+        ],
+        [
+          56,
+          "Chickjacked"
+        ],
+        [
+          57,
+          "Chuckarun Gtr Up"
+        ],
+        [
+          58,
+          "Wah Fluke"
+        ],
+        [
+          59,
+          "Jimmy Wah 2"
+        ],
+        [
+          60,
+          "Likka Chord Up"
+        ],
+        [
+          61,
+          "Lil' Chukka Up"
+        ],
+        [
+          62,
+          "Squawky"
+        ],
+        [
+          63,
+          "Lil' Wah Run Up"
+        ],
+        [
+          64,
+          "Dirty Wah"
+        ],
+        [
+          65,
+          "Sweet Eep Up"
+        ],
+        [
+          66,
+          "96 Wha 1"
+        ],
+        [
+          67,
+          "96 Wha 2"
+        ],
+        [
+          68,
+          "96 Wha 3"
+        ],
+        [
+          69,
+          "Wah Loopnot"
+        ],
+        [
+          70,
+          "Wah Not# Trem 1"
+        ],
+        [
+          71,
+          "Wah A#1"
+        ],
+        [
+          72,
+          "Wah C2"
+        ],
+        [
+          73,
+          "Wah C#2"
+        ],
+        [
+          74,
+          "Wah D#2"
+        ],
+        [
+          75,
+          "Wah F2"
+        ],
+        [
+          76,
+          "Wah G2"
+        ],
+        [
+          77,
+          "Wah G#2"
+        ],
+        [
+          78,
+          "Wah Surprise Up"
+        ],
+        [
+          79,
+          "Wah Slide Up"
+        ],
+        [
+          80,
+          "Wahs For Filts 1"
+        ],
+        [
+          81,
+          "Wahs For Filts 2"
+        ],
+        [
+          82,
+          "Wahs For Filts 2"
+        ],
+        [
+          83,
+          "Wahs For Filts 2"
+        ],
+        [
+          84,
+          "Wah Lick 83"
+        ],
+        [
+          85,
+          "Cry Baby Lik B"
+        ],
+        [
+          86,
+          "5 Part Chucka Gtr 83"
+        ],
+        [
+          87,
+          "83 Chuck Gtr Up"
+        ],
+        [
+          88,
+          "Guitar Riff Up"
+        ],
+        [
+          89,
+          "Oinky 83 F#2 Up"
+        ],
+        [
+          90,
+          "Wah Scale 1"
+        ],
+        [
+          91,
+          "Wah Scale 2"
+        ],
+        [
+          92,
+          "Wah Scale 3"
+        ],
+        [
+          93,
+          "Wah Scale 4"
+        ],
+        [
+          94,
+          "Wah Scale 5"
+        ],
+        [
+          95,
+          "Wah Scale 6"
+        ],
+        [
+          96,
+          "Wah Scale 6"
+        ],
+        [
+          97,
+          "Wah Scale 6"
+        ],
+        [
+          98,
+          "Wah Scale 6"
+        ],
+        [
+          99,
+          "Wah Scale 6"
+        ],
+        [
+          100,
+          "Wah Scale 6"
+        ],
+        [
+          101,
+          "Wah Scale 6"
+        ],
+        [
+          102,
+          "Wah Scale 6"
+        ],
+        [
+          103,
+          "Wah Scale 6"
+        ],
+        [
+          104,
+          "Wah Scale 6"
+        ],
+        [
+          105,
+          "Wah Scale 6"
+        ],
+        [
+          106,
+          "Wah Scale 6"
+        ],
+        [
+          107,
+          "Wah Scale 6"
+        ],
+        [
+          108,
+          "Wah Scale 6"
+        ],
+        [
+          109,
+          "Wah Scale 6"
+        ],
+        [
+          110,
+          "Wah Scale 6"
+        ],
+        [
+          111,
+          "Wah Scale 6"
+        ],
+        [
+          112,
+          "Wah Scale 6"
+        ],
+        [
+          113,
+          "Wah Scale 6"
+        ],
+        [
+          114,
+          "Wah Scale 6"
+        ],
+        [
+          115,
+          "Wah Scale 6"
+        ],
+        [
+          116,
+          "Wah Scale 6"
+        ],
+        [
+          117,
+          "Wah Scale 6"
+        ],
+        [
+          118,
+          "Wah Scale 6"
+        ],
+        [
+          119,
+          "Wah Scale 6"
+        ],
+        [
+          120,
+          "Wah Scale 6"
+        ],
+        [
+          121,
+          "Wah Scale 6"
+        ],
+        [
+          122,
+          "Wah Scale 6"
+        ],
+        [
+          123,
+          "Wah Scale 6"
+        ],
+        [
+          124,
+          "Wah Scale 6"
+        ],
+        [
+          125,
+          "Wah Scale 6"
+        ],
+        [
+          126,
+          "Wah Scale 6"
+        ],
+        [
+          127,
+          "Wah Scale 6"
+        ]
+      ],
+      "drum_kit_notes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 46,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/basic african percussion.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Basic African Percussion.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Basic African Percussion.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Basic African Percussion.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          36,
+          "201 AfrLogDrm"
+        ],
+        [
+          37,
+          "205 AfrLogDrm"
+        ],
+        [
+          38,
+          "202 DM-APE 02"
+        ],
+        [
+          39,
+          "208 DM-APE 08"
+        ],
+        [
+          40,
+          "209 DM-ASH 09"
+        ],
+        [
+          41,
+          "214 DM-ASH 14"
+        ],
+        [
+          42,
+          "217 DM-ASH 17"
+        ],
+        [
+          43,
+          "203 DM-BOU 03"
+        ],
+        [
+          44,
+          "219 DM-BOU 19"
+        ],
+        [
+          45,
+          "228 DM-BOU 28"
+        ],
+        [
+          46,
+          "2-DJEMBE SLAP MED"
+        ],
+        [
+          47,
+          "3-DJEMBE EDGE HARD"
+        ],
+        [
+          48,
+          "3-DJEMBE MUTE-POP HARD"
+        ],
+        [
+          49,
+          "238 DM-TAL 38"
+        ],
+        [
+          50,
+          "242 DM-TAL 42"
+        ],
+        [
+          51,
+          "252 DM-TAL 52"
+        ],
+        [
+          52,
+          "202 DM-DOU 02"
+        ],
+        [
+          53,
+          "206 DM-DOU 06"
+        ],
+        [
+          54,
+          "206 DM-KAG 06"
+        ],
+        [
+          55,
+          "209 DM-KAG 09"
+        ],
+        [
+          56,
+          "LrgKpanlogoFHndSlp04"
+        ],
+        [
+          57,
+          "LrgKpanlogoFH04"
+        ],
+        [
+          58,
+          "MedKpanlogoFHndSlp01"
+        ],
+        [
+          59,
+          "MedKpanlogoCBs02"
+        ],
+        [
+          60,
+          "202 DM-KPA 02"
+        ],
+        [
+          61,
+          "208 DM-KPA 08"
+        ],
+        [
+          62,
+          "202 DM-FON 02"
+        ],
+        [
+          63,
+          "209 DM-FON 09"
+        ],
+        [
+          64,
+          "201 DM-IBO 01"
+        ],
+        [
+          65,
+          "202 DM-IBO 02"
+        ],
+        [
+          66,
+          "211 DM-IBO 11"
+        ],
+        [
+          67,
+          "202 DM-KEN 02"
+        ],
+        [
+          68,
+          "209 DM-KEN 09"
+        ],
+        [
+          69,
+          "215 DM-KEN 15"
+        ],
+        [
+          70,
+          "209 DM-SLI 09"
+        ],
+        [
+          71,
+          "227 DM-SLI 27"
+        ],
+        [
+          72,
+          "233 DM-SLI 33"
+        ],
+        [
+          73,
+          "202 DM-MRD 02"
+        ],
+        [
+          74,
+          "205 DM-MRD 05"
+        ],
+        [
+          75,
+          "207 DM-MRD 07"
+        ],
+        [
+          76,
+          "202 DM-SAK 02"
+        ],
+        [
+          77,
+          "204 DM-SAK 04"
+        ],
+        [
+          78,
+          "206 DM-SAK 06"
+        ],
+        [
+          79,
+          "205 DM-SAN 05"
+        ],
+        [
+          80,
+          "210 DM-SAN 10"
+        ],
+        [
+          81,
+          "217 DM-SAN 17"
+        ],
+        [
+          82,
+          "201 AfrTknDrm"
+        ],
+        [
+          83,
+          "202 AfrTknDrm"
+        ],
+        [
+          84,
+          "203 AfrTknDrm"
+        ],
+        [
+          85,
+          "201 DM-SIS 01"
+        ],
+        [
+          86,
+          "212 DM-SIS 12"
+        ],
+        [
+          87,
+          "221 DM-SIS 21"
+        ],
+        [
+          88,
+          "229 DM-SIS 29"
+        ],
+        [
+          89,
+          "235 DM-SIS 35"
+        ],
+        [
+          90,
+          "242 DM-SIS 42"
+        ],
+        [
+          91,
+          "201 DM-TEL 01"
+        ],
+        [
+          92,
+          "205 DM-TEL 05"
+        ],
+        [
+          93,
+          "211 DM-TEL 11"
+        ],
+        [
+          94,
+          "221 DM-TEL 21"
+        ],
+        [
+          95,
+          "204 TonTngAfr"
+        ],
+        [
+          96,
+          "205 TonTngAfr"
+        ],
+        [
+          97,
+          "207 TonTngAfr"
+        ],
+        [
+          98,
+          "208 TonTngAfr"
+        ],
+        [
+          99,
+          "201 DM-ADO 01"
+        ],
+        [
+          100,
+          "206 DM-ADO 06"
+        ],
+        [
+          101,
+          "201 DM-DAW 01"
+        ],
+        [
+          102,
+          "206 DM-DAW 06"
+        ],
+        [
+          103,
+          "201 DM-ATO 01"
+        ],
+        [
+          104,
+          "211 DM-ATO 11"
+        ],
+        [
+          105,
+          "203 DM-AXA 03"
+        ],
+        [
+          106,
+          "208 DM-AXA 08"
+        ],
+        [
+          107,
+          "gank-low-open 03"
+        ],
+        [
+          108,
+          "gank-high-open 03"
+        ]
+      ],
+      "drum_kit_notes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 73,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 57: unresolved SFZ macro or directive",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/basic orch percussion.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Basic Orch Percussion.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Basic Orch Percussion.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Basic Orch Percussion.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          35,
+          "Bsdrm1p +3"
+        ],
+        [
+          36,
+          "Bsdrm1p +3"
+        ],
+        [
+          37,
+          "Bsdrmrollmf"
+        ],
+        [
+          38,
+          "Tymphdmalhit1D#2"
+        ],
+        [
+          39,
+          "Tymphdmalhit1D#2"
+        ],
+        [
+          40,
+          "Tymphdmalhit1F2"
+        ],
+        [
+          41,
+          "Tymphdmalhit1F2"
+        ],
+        [
+          42,
+          "Tymphdmalhit1G2"
+        ],
+        [
+          43,
+          "Tymphdmalhit1G2"
+        ],
+        [
+          44,
+          "Tymphdmalhit1A2"
+        ],
+        [
+          45,
+          "Tymphdmalhit1A2"
+        ],
+        [
+          46,
+          "Tymphdmalhit1B2"
+        ],
+        [
+          47,
+          "Tymphdmalhit1B2"
+        ],
+        [
+          48,
+          "Tymphdmalhit1C#3"
+        ],
+        [
+          49,
+          "Tymphdmalhit1C#3"
+        ],
+        [
+          50,
+          "Tymphdmalhit1D#3"
+        ],
+        [
+          51,
+          "Tymphdmalhit1D#3"
+        ],
+        [
+          52,
+          "Tymphdmalhit1F3"
+        ],
+        [
+          53,
+          "Tymphdmalhit1F3"
+        ],
+        [
+          54,
+          "Tymphdmalhit1G3"
+        ],
+        [
+          55,
+          "Tymphdmalhit1G3"
+        ],
+        [
+          56,
+          "sdlmf16"
+        ],
+        [
+          57,
+          "sdrmf16"
+        ],
+        [
+          58,
+          "sdsrollp0216"
+        ],
+        [
+          59,
+          "sdsrf16"
+        ],
+        [
+          60,
+          "sdslf16"
+        ],
+        [
+          61,
+          "sdsrolf16"
+        ],
+        [
+          62,
+          "Tymphdmalhit1D2"
+        ],
+        [
+          63,
+          "Tymphdmalhit1D2"
+        ],
+        [
+          64,
+          "Tymphdmalhit1E2"
+        ],
+        [
+          65,
+          "Tymphdmalhit1E2"
+        ],
+        [
+          66,
+          "Tymphdmalhit1F#2"
+        ],
+        [
+          67,
+          "Tymphdmalhit1F#2"
+        ],
+        [
+          68,
+          "Tymphdmalhit1G#2"
+        ],
+        [
+          69,
+          "Tymphdmalhit1G#2"
+        ],
+        [
+          70,
+          "Tymphdmalhit1A#2"
+        ],
+        [
+          71,
+          "Tymphdmalhit1A#2"
+        ],
+        [
+          72,
+          "Tymphdmalhit1C3"
+        ],
+        [
+          73,
+          "Tymphdmalhit1C3"
+        ],
+        [
+          74,
+          "Tymphdmalhit1D3"
+        ],
+        [
+          75,
+          "Tymphdmalhit1D3"
+        ],
+        [
+          76,
+          "Tymphdmalhit1E3"
+        ],
+        [
+          77,
+          "Tymphdmalhit1E3"
+        ],
+        [
+          78,
+          "Tymphdmalhit1F#3"
+        ],
+        [
+          79,
+          "Tymphdmalhit1F#3"
+        ],
+        [
+          80,
+          "Large Gong"
+        ],
+        [
+          81,
+          "Medium Gong"
+        ],
+        [
+          82,
+          "TamTam p +2"
+        ],
+        [
+          83,
+          "gong p16 +2"
+        ],
+        [
+          84,
+          "ptips16 +2"
+        ],
+        [
+          85,
+          "Orch Cymbal"
+        ],
+        [
+          86,
+          "ptif16"
+        ],
+        [
+          87,
+          "cf16 +1"
+        ],
+        [
+          88,
+          "cfs16 +1"
+        ],
+        [
+          89,
+          "cpwm16"
+        ],
+        [
+          90,
+          "cmfwm16"
+        ],
+        [
+          91,
+          "cmfwms16"
+        ],
+        [
+          92,
+          "crolf16"
+        ],
+        [
+          93,
+          "crolf16"
+        ],
+        [
+          94,
+          "crolcres0116a"
+        ],
+        [
+          95,
+          "Triangle short"
+        ],
+        [
+          96,
+          "Triangle long"
+        ]
+      ],
+      "drum_kit_notes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 53,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 10: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/glockenspiel.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Glockenspiel.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Glockenspiel.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Glockenspiel.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 42,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 28,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 61: unresolved SFZ macro or directive",
+          "trials": [
+            {
+              "median_pitch_cents": 12040.04,
+              "pitch_span_cents": 0.46,
+              "rate_hz": 8.0,
+              "raw_pitch_span_cents": 0.5,
+              "sine_r2": 0.049,
+              "sine_span_cents": 0.33
+            },
+            {
+              "median_pitch_cents": 12040.04,
+              "pitch_span_cents": 0.46,
+              "rate_hz": 8.0,
+              "raw_pitch_span_cents": 0.5,
+              "sine_r2": 0.049,
+              "sine_span_cents": 0.33
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/harpsichord.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Harpsichord.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Harpsichord.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Harpsichord.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 26,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 14: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 10835.52,
+              "pitch_span_cents": 1096.58,
+              "rate_hz": 2.35,
+              "raw_pitch_span_cents": 1202.69,
+              "sine_r2": 0.095,
+              "sine_span_cents": 337.96
+            },
+            {
+              "median_pitch_cents": 10835.52,
+              "pitch_span_cents": 1096.58,
+              "rate_hz": 2.35,
+              "raw_pitch_span_cents": 1202.69,
+              "sine_r2": 0.095,
+              "sine_span_cents": 337.96
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/jazz piano lite.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Jazz Piano Lite.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Jazz Piano Lite.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Jazz Piano Lite.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 44,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 60,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 66: unresolved SFZ macro or directive",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.75,
+              "pitch_span_cents": 3.48,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 3.5,
+              "sine_r2": 0.119,
+              "sine_span_cents": 1.05
+            },
+            {
+              "median_pitch_cents": 9640.75,
+              "pitch_span_cents": 3.48,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 3.5,
+              "sine_r2": 0.119,
+              "sine_span_cents": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/jazzfrettedbass lite.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/JazzFrettedBass Lite.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/JazzFrettedBass Lite.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/JazzFrettedBass Lite.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 49,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 70,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 101: unresolved SFZ macro or directive",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.3,
+              "pitch_span_cents": 1.37,
+              "rate_hz": 2.05,
+              "raw_pitch_span_cents": 1.36,
+              "sine_r2": 0.35,
+              "sine_span_cents": 0.76
+            },
+            {
+              "median_pitch_cents": 9638.3,
+              "pitch_span_cents": 1.37,
+              "rate_hz": 2.05,
+              "raw_pitch_span_cents": 1.36,
+              "sine_r2": 0.35,
+              "sine_span_cents": 0.76
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/kalimbas.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Kalimbas.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Kalimbas.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Kalimbas.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 22,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 49: unresolved SFZ macro or directive",
+          "trials": [
+            {
+              "median_pitch_cents": 9645.4,
+              "pitch_span_cents": 1.65,
+              "rate_hz": 8.0,
+              "raw_pitch_span_cents": 1.66,
+              "sine_r2": 0.003,
+              "sine_span_cents": 0.08
+            },
+            {
+              "median_pitch_cents": 9641.71,
+              "pitch_span_cents": 1.65,
+              "rate_hz": 4.35,
+              "raw_pitch_span_cents": 1.66,
+              "sine_r2": 0.004,
+              "sine_span_cents": 0.09
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/koto.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Koto.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Koto.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Koto.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 42,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 15,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 16: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 9632.41,
+              "pitch_span_cents": 3.71,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 7.18,
+              "sine_r2": 0.166,
+              "sine_span_cents": 1.4
+            },
+            {
+              "median_pitch_cents": 9643.46,
+              "pitch_span_cents": 77.89,
+              "rate_hz": 4.0,
+              "raw_pitch_span_cents": 77.94,
+              "sine_r2": 0.985,
+              "sine_span_cents": 78.06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/tambura.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Tambura.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Tambura.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Tambura.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 8,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 17: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8441.25,
+              "pitch_span_cents": 0.76,
+              "rate_hz": 2.4,
+              "raw_pitch_span_cents": 4.19,
+              "sine_r2": 0.358,
+              "sine_span_cents": 0.4
+            },
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/uprightbass 1 lite.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/UprightBass 1 Lite.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/UprightBass 1 Lite.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/UprightBass 1 Lite.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 79,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 103: unresolved SFZ macro or directive",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/garritan/vintage electric piano lite.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Garritan/Vintage Electric Piano Lite.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Garritan/Vintage Electric Piano Lite.sfz",
+          "path_rest": "Free Sounds/Programs/Garritan/Vintage Electric Piano Lite.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 30,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 81: unresolved SFZ macro or directive",
+          "trials": [
+            {
+              "median_pitch_cents": 9639.42,
+              "pitch_span_cents": 0.71,
+              "rate_hz": 4.2,
+              "raw_pitch_span_cents": 1.54,
+              "sine_r2": 0.448,
+              "sine_span_cents": 0.42
+            },
+            {
+              "median_pitch_cents": 9639.42,
+              "pitch_span_cents": 0.71,
+              "rate_hz": 4.2,
+              "raw_pitch_span_cents": 1.54,
+              "sine_r2": 0.448,
+              "sine_span_cents": 0.42
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/mellotron/mkii flute.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Mellotron/MkII Flute.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Mellotron/MkII Flute.sfz",
+          "path_rest": "Free Sounds/Programs/Mellotron/MkII Flute.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/mellotron/mkii_3_violins.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Mellotron/MkII_3_Violins.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Mellotron/MkII_3_Violins.sfz",
+          "path_rest": "Free Sounds/Programs/Mellotron/MkII_3_Violins.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/mellotron/mkii_combined_brass.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Mellotron/MkII_Combined_Brass.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Mellotron/MkII_Combined_Brass.sfz",
+          "path_rest": "Free Sounds/Programs/Mellotron/MkII_Combined_Brass.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/patcharena/crystal_pot random.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/PatchArena/crystal_pot random.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/PatchArena/crystal_pot random.sfz",
+          "path_rest": "Free Sounds/Programs/PatchArena/crystal_pot random.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 40,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/patcharena/crystal_pot.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/PatchArena/crystal_pot.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/PatchArena/crystal_pot.sfz",
+          "path_rest": "Free Sounds/Programs/PatchArena/crystal_pot.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 40,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/patcharena/siel orchestra strings ensemble.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/PatchArena/Siel Orchestra Strings Ensemble.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/PatchArena/Siel Orchestra Strings Ensemble.sfz",
+          "path_rest": "Free Sounds/Programs/PatchArena/Siel Orchestra Strings Ensemble.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 43,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 17,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/plogue/dafunky.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Plogue/Dafunky.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Plogue/Dafunky.sfz",
+          "path_rest": "Free Sounds/Programs/Plogue/Dafunky.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 32,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/plogue/toy box.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Plogue/Toy Box.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Plogue/Toy Box.sfz",
+          "path_rest": "Free Sounds/Programs/Plogue/Toy Box.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 7,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/plogue/toy piano.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Plogue/Toy Piano.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Plogue/Toy Piano.sfz",
+          "path_rest": "Free Sounds/Programs/Plogue/Toy Piano.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 75,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/analog bass 1.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Analog bass 1.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Analog bass 1.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Analog bass 1.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/analog bass 2.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Analog bass 2.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Analog bass 2.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Analog bass 2.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 8: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8433.33,
+              "pitch_span_cents": 5.13,
+              "rate_hz": 3.0,
+              "raw_pitch_span_cents": 5.23,
+              "sine_r2": 0.951,
+              "sine_span_cents": 5.0
+            },
+            {
+              "median_pitch_cents": 8433.68,
+              "pitch_span_cents": 4.37,
+              "rate_hz": 3.0,
+              "raw_pitch_span_cents": 4.34,
+              "sine_r2": 0.959,
+              "sine_span_cents": 4.2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/analog drum kit.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Analog drum kit.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Analog drum kit.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Analog drum kit.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          27,
+          "*triangle"
+        ],
+        [
+          35,
+          "*triangle +1"
+        ],
+        [
+          36,
+          "*sine +1"
+        ],
+        [
+          37,
+          "*triangle"
+        ],
+        [
+          38,
+          "*noise +1"
+        ],
+        [
+          39,
+          "*noise"
+        ],
+        [
+          40,
+          "*noise +1"
+        ],
+        [
+          41,
+          "*sine +1"
+        ],
+        [
+          42,
+          "*noise"
+        ],
+        [
+          43,
+          "*sine +1"
+        ],
+        [
+          44,
+          "*noise"
+        ],
+        [
+          45,
+          "*sine +1"
+        ],
+        [
+          46,
+          "*noise"
+        ],
+        [
+          47,
+          "*sine +1"
+        ],
+        [
+          56,
+          "*triangle"
+        ]
+      ],
+      "drum_kit_notes": [
+        27,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        56
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 8: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/bright pad.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Bright pad.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Bright pad.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Bright pad.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 8: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.87,
+              "pitch_span_cents": 1.22,
+              "rate_hz": 2.05,
+              "raw_pitch_span_cents": 1.44,
+              "sine_r2": 0.196,
+              "sine_span_cents": 0.45
+            },
+            {
+              "median_pitch_cents": 9635.11,
+              "pitch_span_cents": 78.7,
+              "rate_hz": 4.6,
+              "raw_pitch_span_cents": 78.58,
+              "sine_r2": 0.992,
+              "sine_span_cents": 82.01
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/combo organ.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Combo organ.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Combo organ.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Combo organ.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 8: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8438.68,
+              "pitch_span_cents": 36.34,
+              "rate_hz": 7.0,
+              "raw_pitch_span_cents": 36.4,
+              "sine_r2": 0.98,
+              "sine_span_cents": 40.85
+            },
+            {
+              "median_pitch_cents": 8436.23,
+              "pitch_span_cents": 49.12,
+              "rate_hz": 7.0,
+              "raw_pitch_span_cents": 49.18,
+              "sine_r2": 0.506,
+              "sine_span_cents": 35.08
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/drop bass.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Drop bass.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Drop bass.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Drop bass.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 6: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/duck bass.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Duck bass.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Duck bass.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Duck bass.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/europe.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Europe.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Europe.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Europe.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/fat keytar.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Fat keytar.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Fat keytar.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Fat keytar.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/garage organ.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Garage organ.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Garage organ.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Garage organ.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 8: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 8437.63,
+              "pitch_span_cents": 0.13,
+              "rate_hz": 2.4,
+              "raw_pitch_span_cents": 0.08,
+              "sine_r2": 0.077,
+              "sine_span_cents": 0.1
+            },
+            {
+              "median_pitch_cents": 8438.66,
+              "pitch_span_cents": 1.96,
+              "rate_hz": 10.8,
+              "raw_pitch_span_cents": 1.96,
+              "sine_r2": 0.129,
+              "sine_span_cents": 0.56
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/j edgar.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/J Edgar.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/J Edgar.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/J Edgar.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/j-60 (defective).sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/J-60 (Defective).sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/J-60 (Defective).sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/J-60 (Defective).sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/j-60.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/J-60.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/J-60.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/J-60.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/jump.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Jump.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Jump.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Jump.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/jupiter.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Jupiter.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Jupiter.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Jupiter.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/machinegun.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/Machinegun.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/Machinegun.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/Machinegun.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 6: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.07,
+              "pitch_span_cents": 16.24,
+              "rate_hz": 2.15,
+              "raw_pitch_span_cents": 29.53,
+              "sine_r2": 0.071,
+              "sine_span_cents": 4.22
+            },
+            {
+              "median_pitch_cents": 9636.9,
+              "pitch_span_cents": 52.96,
+              "rate_hz": 7.0,
+              "raw_pitch_span_cents": 67.15,
+              "sine_r2": 0.891,
+              "sine_span_cents": 48.63
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/stringz.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/stringz.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/stringz.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/stringz.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/warm pad 1.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/warm pad 1.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/warm pad 1.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/warm pad 1.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 6: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 9636.46,
+              "pitch_span_cents": 3.28,
+              "rate_hz": 2.5,
+              "raw_pitch_span_cents": 4.53,
+              "sine_r2": 0.068,
+              "sine_span_cents": 0.76
+            },
+            {
+              "median_pitch_cents": 9637.04,
+              "pitch_span_cents": 77.07,
+              "rate_hz": 4.6,
+              "raw_pitch_span_cents": 77.78,
+              "sine_r2": 0.996,
+              "sine_span_cents": 79.33
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "free sounds/programs/virtual analog/warm pad 2.sfz",
+        "reference": {
+          "display": "Free Sounds/Programs/Virtual Analog/warm pad 2.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Free Sounds",
+          "category_rest": "Programs/Virtual Analog/warm pad 2.sfz",
+          "path_rest": "Free Sounds/Programs/Virtual Analog/warm pad 2.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 6: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 9632.45,
+              "pitch_span_cents": 19.68,
+              "rate_hz": 4.35,
+              "raw_pitch_span_cents": 27.04,
+              "sine_r2": 0.236,
+              "sine_span_cents": 8.24
+            },
+            {
+              "median_pitch_cents": 9639.28,
+              "pitch_span_cents": 88.42,
+              "rate_hz": 4.6,
+              "raw_pitch_span_cents": 92.18,
+              "sine_r2": 0.913,
+              "sine_span_cents": 80.0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

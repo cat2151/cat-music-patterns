@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Dragonfly Hall Reverb",
+    "plugin_id": "michaelwillis.dragonfly.hall"
+  },
+  "origin": "manually-installed",
+  "presets": []
+}

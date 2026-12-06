@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Zebralette3",
+    "plugin_id": "com.u-he.Zebralette3"
+  },
+  "origin": "manually-installed",
+  "patches": []
+}

@@ -1,0 +1,609 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "SMDrums_Sforzando_1.2",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "sfz/smdrums_sforzando_1.2/programs/crash_bus.sfz",
+        "reference": {
+          "display": "sfz/SMDrums_Sforzando_1.2/Programs/Crash_bus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "SMDrums_Sforzando_1.2/Programs/Crash_bus.sfz",
+          "path_rest": "sfz/SMDrums_Sforzando_1.2/Programs/Crash_bus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          54,
+          "01_Crash_13in_R_edge_RR1 +87"
+        ],
+        [
+          55,
+          "01_Crash_15in_L_edge_RR1 +87"
+        ],
+        [
+          56,
+          "01_Crash_16in_R_edge_RR1 +87"
+        ],
+        [
+          57,
+          "01_Crash_17in_L_edge_RR1 +91"
+        ],
+        [
+          58,
+          "01_China_RR1 +19"
+        ]
+      ],
+      "drum_kit_notes": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "drum_kit_one_shot_notes": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 963911740,
+      "sfz_sample_files": 376,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (7 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/smdrums_sforzando_1.2/programs/hi_hat_bus.sfz",
+        "reference": {
+          "display": "sfz/SMDrums_Sforzando_1.2/Programs/Hi_hat_bus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "SMDrums_Sforzando_1.2/Programs/Hi_hat_bus.sfz",
+          "path_rest": "sfz/SMDrums_Sforzando_1.2/Programs/Hi_hat_bus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          42,
+          "01_Hat_Tight_Cnt_RR1 +293"
+        ],
+        [
+          44,
+          "01_Hat_Loose_Cnt_RR1 +239"
+        ],
+        [
+          46,
+          "01_Hat_Open_RR1 +55"
+        ],
+        [
+          49,
+          "01_Hat_Foot_Open_RR1 +55"
+        ],
+        [
+          50,
+          "01_Hat_Foot_RR1 +247"
+        ],
+        [
+          51,
+          "01_Hat_Clsd_Opn_RR1 +95"
+        ]
+      ],
+      "drum_kit_notes": [
+        42,
+        44,
+        46,
+        49,
+        50,
+        51
+      ],
+      "drum_kit_one_shot_notes": [
+        42,
+        44,
+        46,
+        49,
+        50,
+        51
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 60,
+      "sfz_sample_bytes": 665765208,
+      "sfz_sample_files": 990,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (8 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/smdrums_sforzando_1.2/programs/kick_bus.sfz",
+        "reference": {
+          "display": "sfz/SMDrums_Sforzando_1.2/Programs/Kick_bus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "SMDrums_Sforzando_1.2/Programs/Kick_bus.sfz",
+          "path_rest": "sfz/SMDrums_Sforzando_1.2/Programs/Kick_bus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 63,
+      "sfz_sample_bytes": 116663188,
+      "sfz_sample_files": 256,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (3 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/smdrums_sforzando_1.2/programs/ride_bus.sfz",
+        "reference": {
+          "display": "sfz/SMDrums_Sforzando_1.2/Programs/Ride_bus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "SMDrums_Sforzando_1.2/Programs/Ride_bus.sfz",
+          "path_rest": "sfz/SMDrums_Sforzando_1.2/Programs/Ride_bus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          60,
+          "01_Ride_17in_L_Cnt_Tip_RR1 +99"
+        ],
+        [
+          61,
+          "01_Ride_Bell_17in_L_Tip_RR1 +95"
+        ],
+        [
+          62,
+          "01_Ride_20in_R_Cnt_Tip_RR1 +91"
+        ],
+        [
+          63,
+          "01_Ride_Bell_20in_R_Tip_RR1 +91"
+        ]
+      ],
+      "drum_kit_notes": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "drum_kit_one_shot_notes": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 46,
+      "sfz_sample_bytes": 1154585096,
+      "sfz_sample_files": 380,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (6 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/smdrums_sforzando_1.2/programs/sm_drums_kit.sfz",
+        "reference": {
+          "display": "sfz/SMDrums_Sforzando_1.2/Programs/SM_Drums_kit.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "SMDrums_Sforzando_1.2/Programs/SM_Drums_kit.sfz",
+          "path_rest": "sfz/SMDrums_Sforzando_1.2/Programs/SM_Drums_kit.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          36,
+          "01_Kik_Stereo_RR1 +255"
+        ],
+        [
+          37,
+          "01_SideStick_Stereo_RR1 +231"
+        ],
+        [
+          38,
+          "01_Snr_HyB3_RR1 +63"
+        ],
+        [
+          39,
+          "01_RimShot_Str_HyB1_RR1 +63"
+        ],
+        [
+          40,
+          "01_Snr_HyB2_RR1 +63"
+        ],
+        [
+          41,
+          "01_Snr65NR_Ster_HB_RR1 +63"
+        ],
+        [
+          42,
+          "01_Hat_Tight_Cnt_RR1 +293"
+        ],
+        [
+          43,
+          "01_Tom4_Stereo_RR1 +103"
+        ],
+        [
+          44,
+          "01_Hat_Loose_Cnt_RR1 +239"
+        ],
+        [
+          45,
+          "01_Tom3_Stereo_RR1 +103"
+        ],
+        [
+          46,
+          "01_Hat_Open_RR1 +55"
+        ],
+        [
+          47,
+          "01_Tom2_Stereo_RR1 +119"
+        ],
+        [
+          48,
+          "01_Tom1_Stereo_RR1 +99"
+        ],
+        [
+          49,
+          "01_Hat_Foot_Open_RR1 +55"
+        ],
+        [
+          50,
+          "01_Hat_Foot_RR1 +247"
+        ],
+        [
+          51,
+          "01_Hat_Clsd_Opn_RR1 +95"
+        ],
+        [
+          52,
+          "01_Snare65_NR_Stereo_RR1 +63"
+        ],
+        [
+          53,
+          "01_Snare67_NR_Stereo_RR1 +63"
+        ],
+        [
+          54,
+          "01_Crash_13in_R_edge_RR1 +87"
+        ],
+        [
+          55,
+          "01_Crash_15in_L_edge_RR1 +87"
+        ],
+        [
+          56,
+          "01_Crash_16in_R_edge_RR1 +87"
+        ],
+        [
+          57,
+          "01_Crash_17in_L_edge_RR1 +91"
+        ],
+        [
+          58,
+          "01_China_RR1 +19"
+        ],
+        [
+          60,
+          "01_Ride_17in_L_Cnt_Tip_RR1 +99"
+        ],
+        [
+          61,
+          "01_Ride_Bell_17in_L_Tip_RR1 +95"
+        ],
+        [
+          62,
+          "01_Ride_20in_R_Cnt_Tip_RR1 +91"
+        ],
+        [
+          63,
+          "01_Ride_Bell_20in_R_Tip_RR1 +91"
+        ],
+        [
+          64,
+          "01_Snare65_Reg_Stereo_RR1 +271"
+        ],
+        [
+          65,
+          "01_RimShot_Stereo_RR1 +39"
+        ]
+      ],
+      "drum_kit_notes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "drum_kit_one_shot_notes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 109,
+      "sfz_sample_bytes": 3616502806,
+      "sfz_sample_files": 3358,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (31 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/smdrums_sforzando_1.2/programs/snare_bus.sfz",
+        "reference": {
+          "display": "sfz/SMDrums_Sforzando_1.2/Programs/Snare_bus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "SMDrums_Sforzando_1.2/Programs/Snare_bus.sfz",
+          "path_rest": "sfz/SMDrums_Sforzando_1.2/Programs/Snare_bus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          37,
+          "01_SideStick_Stereo_RR1 +231"
+        ],
+        [
+          38,
+          "01_Snr65NR_Ster_HB_RR1 +63"
+        ],
+        [
+          39,
+          "01_RimShot_Str_HyB1_RR1 +63"
+        ],
+        [
+          40,
+          "01_Snr_HyB2_RR1 +63"
+        ],
+        [
+          41,
+          "01_Snr_HyB3_RR1 +63"
+        ],
+        [
+          52,
+          "01_Snare65_NR_Stereo_RR1 +63"
+        ],
+        [
+          53,
+          "01_Snare67_NR_Stereo_RR1 +63"
+        ],
+        [
+          64,
+          "01_Snare65_Reg_Stereo_RR1 +271"
+        ],
+        [
+          65,
+          "01_RimShot_Stereo_RR1 +39"
+        ]
+      ],
+      "drum_kit_notes": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        52,
+        53,
+        64,
+        65
+      ],
+      "drum_kit_one_shot_notes": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        52,
+        53,
+        64,
+        65
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 116,
+      "sfz_sample_bytes": 323968342,
+      "sfz_sample_files": 928,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (11 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/smdrums_sforzando_1.2/programs/tom_bus.sfz",
+        "reference": {
+          "display": "sfz/SMDrums_Sforzando_1.2/Programs/Tom_bus.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "SMDrums_Sforzando_1.2/Programs/Tom_bus.sfz",
+          "path_rest": "sfz/SMDrums_Sforzando_1.2/Programs/Tom_bus.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 78,
+      "sfz_sample_bytes": 391609232,
+      "sfz_sample_files": 428,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (6 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Dragonfly Room Reverb",
+    "plugin_id": "michaelwillis.dragonfly.room"
+  },
+  "origin": "bundled",
+  "presets": [
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Small Bright Room",
+      "display": "Dragonfly Room Reverb: Small Bright Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Small Clear Room",
+      "display": "Dragonfly Room Reverb: Small Clear Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Small Dark Room",
+      "display": "Dragonfly Room Reverb: Small Dark Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Small Drum Room",
+      "display": "Dragonfly Room Reverb: Small Drum Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Small Vocal Room",
+      "display": "Dragonfly Room Reverb: Small Vocal Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Medium Bright Room",
+      "display": "Dragonfly Room Reverb: Medium Bright Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Medium Clear Room",
+      "display": "Dragonfly Room Reverb: Medium Clear Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Medium Dark Room",
+      "display": "Dragonfly Room Reverb: Medium Dark Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Medium Drum Room",
+      "display": "Dragonfly Room Reverb: Medium Drum Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Medium Vocal Room",
+      "display": "Dragonfly Room Reverb: Medium Vocal Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Large Bright Room",
+      "display": "Dragonfly Room Reverb: Large Bright Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Large Clear Room",
+      "display": "Dragonfly Room Reverb: Large Clear Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Large Dark Room",
+      "display": "Dragonfly Room Reverb: Large Dark Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Large Drum Room",
+      "display": "Dragonfly Room Reverb: Large Drum Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Large Vocal Room",
+      "display": "Dragonfly Room Reverb: Large Vocal Room"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Bright Hall",
+      "display": "Dragonfly Room Reverb: Bright Hall"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Clear Hall",
+      "display": "Dragonfly Room Reverb: Clear Hall"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Dark Hall",
+      "display": "Dragonfly Room Reverb: Dark Hall"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Percussion Hall",
+      "display": "Dragonfly Room Reverb: Percussion Hall"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Vocal Hall",
+      "display": "Dragonfly Room Reverb: Vocal Hall"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Bright Plate",
+      "display": "Dragonfly Room Reverb: Bright Plate"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Dark Plate",
+      "display": "Dragonfly Room Reverb: Dark Plate"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Brick Wall",
+      "display": "Dragonfly Room Reverb: Brick Wall"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Echo Chamber",
+      "display": "Dragonfly Room Reverb: Echo Chamber"
+    },
+    {
+      "json_key": "Dragonfly Room Reverb preset",
+      "value": "Long Tunnel",
+      "display": "Dragonfly Room Reverb: Long Tunnel"
+    }
+  ]
+}

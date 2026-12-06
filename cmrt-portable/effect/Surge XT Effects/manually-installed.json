@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Surge XT Effects",
+    "plugin_id": "org.surge-synth-team.surge-xt-fx"
+  },
+  "origin": "manually-installed",
+  "presets": []
+}

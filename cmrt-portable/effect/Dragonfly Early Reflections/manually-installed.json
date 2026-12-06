@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Dragonfly Early Reflections",
+    "plugin_id": "michaelwillis.dragonfly.early"
+  },
+  "origin": "manually-installed",
+  "presets": []
+}

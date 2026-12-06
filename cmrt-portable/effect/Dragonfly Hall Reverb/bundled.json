@@ -1,0 +1,135 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Dragonfly Hall Reverb",
+    "plugin_id": "michaelwillis.dragonfly.hall"
+  },
+  "origin": "bundled",
+  "presets": [
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Bright Room",
+      "display": "Dragonfly Hall Reverb: Bright Room"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Clear Room",
+      "display": "Dragonfly Hall Reverb: Clear Room"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Dark Room",
+      "display": "Dragonfly Hall Reverb: Dark Room"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Small Chamber",
+      "display": "Dragonfly Hall Reverb: Small Chamber"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Large Chamber",
+      "display": "Dragonfly Hall Reverb: Large Chamber"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Acoustic Studio",
+      "display": "Dragonfly Hall Reverb: Acoustic Studio"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Electric Studio",
+      "display": "Dragonfly Hall Reverb: Electric Studio"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Percussion Studio",
+      "display": "Dragonfly Hall Reverb: Percussion Studio"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Piano Studio",
+      "display": "Dragonfly Hall Reverb: Piano Studio"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Vocal Studio",
+      "display": "Dragonfly Hall Reverb: Vocal Studio"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Small Bright Hall",
+      "display": "Dragonfly Hall Reverb: Small Bright Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Small Clear Hall",
+      "display": "Dragonfly Hall Reverb: Small Clear Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Small Dark Hall",
+      "display": "Dragonfly Hall Reverb: Small Dark Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Small Percussion Hall",
+      "display": "Dragonfly Hall Reverb: Small Percussion Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Small Vocal Hall",
+      "display": "Dragonfly Hall Reverb: Small Vocal Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Medium Bright Hall",
+      "display": "Dragonfly Hall Reverb: Medium Bright Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Medium Clear Hall",
+      "display": "Dragonfly Hall Reverb: Medium Clear Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Medium Dark Hall",
+      "display": "Dragonfly Hall Reverb: Medium Dark Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Medium Percussion Hall",
+      "display": "Dragonfly Hall Reverb: Medium Percussion Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Medium Vocal Hall",
+      "display": "Dragonfly Hall Reverb: Medium Vocal Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Large Bright Hall",
+      "display": "Dragonfly Hall Reverb: Large Bright Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Large Clear Hall",
+      "display": "Dragonfly Hall Reverb: Large Clear Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Large Dark Hall",
+      "display": "Dragonfly Hall Reverb: Large Dark Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Large Vocal Hall",
+      "display": "Dragonfly Hall Reverb: Large Vocal Hall"
+    },
+    {
+      "json_key": "Dragonfly Hall Reverb preset",
+      "value": "Great Hall",
+      "display": "Dragonfly Hall Reverb: Great Hall"
+    }
+  ]
+}

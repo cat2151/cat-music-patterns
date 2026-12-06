@@ -1,0 +1,1270 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Floe",
+    "plugin_id": "com.floe-audio.floe"
+  },
+  "origin": "bundled",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "celtic harp factory presets/harp arpeggios.floe-preset",
+        "reference": {
+          "display": "Celtic Harp Factory Presets/Harp Arpeggios.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Celtic Harp Factory Presets",
+          "category_rest": "Harp Arpeggios.floe-preset",
+          "path_rest": "Celtic Harp Factory Presets/Harp Arpeggios.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 20,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9633.67,
+              "pitch_span_cents": 18.46,
+              "rate_hz": 4.05,
+              "raw_pitch_span_cents": 18.29,
+              "sine_r2": 0.317,
+              "sine_span_cents": 8.69
+            },
+            {
+              "median_pitch_cents": 9633.95,
+              "pitch_span_cents": 20.65,
+              "rate_hz": 4.05,
+              "raw_pitch_span_cents": 22.82,
+              "sine_r2": 0.31,
+              "sine_span_cents": 10.19
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "celtic harp factory presets/harp choirpad.floe-preset",
+        "reference": {
+          "display": "Celtic Harp Factory Presets/Harp Choirpad.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Celtic Harp Factory Presets",
+          "category_rest": "Harp Choirpad.floe-preset",
+          "path_rest": "Celtic Harp Factory Presets/Harp Choirpad.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 17,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9629.77,
+              "pitch_span_cents": 15.18,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 26.93,
+              "sine_r2": 0.452,
+              "sine_span_cents": 9.18
+            },
+            {
+              "median_pitch_cents": 9629.77,
+              "pitch_span_cents": 15.18,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 26.93,
+              "sine_r2": 0.452,
+              "sine_span_cents": 9.18
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "celtic harp factory presets/harp trio.floe-preset",
+        "reference": {
+          "display": "Celtic Harp Factory Presets/Harp Trio.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Celtic Harp Factory Presets",
+          "category_rest": "Harp Trio.floe-preset",
+          "path_rest": "Celtic Harp Factory Presets/Harp Trio.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 15,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9634.05,
+              "pitch_span_cents": 4.7,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 6.4,
+              "sine_r2": 0.376,
+              "sine_span_cents": 2.83
+            },
+            {
+              "median_pitch_cents": 9635.29,
+              "pitch_span_cents": 10.62,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 10.88,
+              "sine_r2": 0.298,
+              "sine_span_cents": 5.3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "celtic harp factory presets/realistic celtic harp.floe-preset",
+        "reference": {
+          "display": "Celtic Harp Factory Presets/Realistic Celtic Harp.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Celtic Harp Factory Presets",
+          "category_rest": "Realistic Celtic Harp.floe-preset",
+          "path_rest": "Celtic Harp Factory Presets/Realistic Celtic Harp.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 13,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9632.75,
+              "pitch_span_cents": 3.61,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 3.82,
+              "sine_r2": 0.063,
+              "sine_span_cents": 0.86
+            },
+            {
+              "median_pitch_cents": 9633.65,
+              "pitch_span_cents": 7.04,
+              "rate_hz": 4.6,
+              "raw_pitch_span_cents": 9.51,
+              "sine_r2": 0.116,
+              "sine_span_cents": 1.86
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "ocarina factory presets/ocarina - polyphonic.floe-preset",
+        "reference": {
+          "display": "Ocarina Factory Presets/Ocarina - Polyphonic.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Ocarina Factory Presets",
+          "category_rest": "Ocarina - Polyphonic.floe-preset",
+          "path_rest": "Ocarina Factory Presets/Ocarina - Polyphonic.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 16,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.76,
+              "pitch_span_cents": 5.46,
+              "rate_hz": 2.35,
+              "raw_pitch_span_cents": 5.05,
+              "sine_r2": 0.246,
+              "sine_span_cents": 2.91
+            },
+            {
+              "median_pitch_cents": 9637.73,
+              "pitch_span_cents": 3.46,
+              "rate_hz": 2.4,
+              "raw_pitch_span_cents": 3.48,
+              "sine_r2": 0.171,
+              "sine_span_cents": 1.47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "ocarina factory presets/ocarina machine.floe-preset",
+        "reference": {
+          "display": "Ocarina Factory Presets/Ocarina Machine.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Ocarina Factory Presets",
+          "category_rest": "Ocarina Machine.floe-preset",
+          "path_rest": "Ocarina Factory Presets/Ocarina Machine.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 15,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9627.31,
+              "pitch_span_cents": 14.76,
+              "rate_hz": 3.9,
+              "raw_pitch_span_cents": 15.11,
+              "sine_r2": 0.389,
+              "sine_span_cents": 7.99
+            },
+            {
+              "median_pitch_cents": 9627.92,
+              "pitch_span_cents": 14.57,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 14.71,
+              "sine_r2": 0.209,
+              "sine_span_cents": 5.47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "ocarina factory presets/ocarina mist.floe-preset",
+        "reference": {
+          "display": "Ocarina Factory Presets/Ocarina Mist.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Ocarina Factory Presets",
+          "category_rest": "Ocarina Mist.floe-preset",
+          "path_rest": "Ocarina Factory Presets/Ocarina Mist.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 16,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 8440.7,
+              "pitch_span_cents": 1055.54,
+              "rate_hz": 2.25,
+              "raw_pitch_span_cents": 1209.45,
+              "sine_r2": 0.055,
+              "sine_span_cents": 229.66
+            },
+            {
+              "median_pitch_cents": 8440.06,
+              "pitch_span_cents": 1052.01,
+              "rate_hz": 2.35,
+              "raw_pitch_span_cents": 1205.21,
+              "sine_r2": 0.058,
+              "sine_span_cents": 234.68
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "ocarina factory presets/real ocarina.floe-preset",
+        "reference": {
+          "display": "Ocarina Factory Presets/Real Ocarina.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Ocarina Factory Presets",
+          "category_rest": "Real Ocarina.floe-preset",
+          "path_rest": "Ocarina Factory Presets/Real Ocarina.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 15,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.76,
+              "pitch_span_cents": 5.46,
+              "rate_hz": 2.35,
+              "raw_pitch_span_cents": 5.05,
+              "sine_r2": 0.246,
+              "sine_span_cents": 2.91
+            },
+            {
+              "median_pitch_cents": 9637.73,
+              "pitch_span_cents": 3.46,
+              "rate_hz": 2.4,
+              "raw_pitch_span_cents": 3.48,
+              "sine_r2": 0.171,
+              "sine_span_cents": 1.47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "taiko drums factory presets/basic taiko drums.floe-preset",
+        "reference": {
+          "display": "Taiko Drums Factory Presets/Basic Taiko Drums.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Taiko Drums Factory Presets",
+          "category_rest": "Basic Taiko Drums.floe-preset",
+          "path_rest": "Taiko Drums Factory Presets/Basic Taiko Drums.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          36,
+          "Taiko Drum 1"
+        ],
+        [
+          37,
+          "Taiko Drum 1"
+        ],
+        [
+          38,
+          "Taiko Drum 2"
+        ],
+        [
+          39,
+          "Taiko Drum 2"
+        ],
+        [
+          41,
+          "Taiko Drum 1-high"
+        ],
+        [
+          42,
+          "Taiko Drum 1-high"
+        ],
+        [
+          43,
+          "Taiko Drum 2-high"
+        ],
+        [
+          44,
+          "Taiko Drum 2-high"
+        ],
+        [
+          45,
+          "Taiko Drum 3"
+        ],
+        [
+          46,
+          "Taiko Drum 3"
+        ],
+        [
+          48,
+          "Taiko Drum 4"
+        ],
+        [
+          49,
+          "Taiko Drum 4"
+        ],
+        [
+          50,
+          "Taiko Drum 5"
+        ],
+        [
+          51,
+          "Taiko Drum 5"
+        ],
+        [
+          53,
+          "Taiko Drum 6"
+        ],
+        [
+          54,
+          "Taiko Drum 6"
+        ],
+        [
+          55,
+          "Taiko Hit"
+        ],
+        [
+          56,
+          "Taiko Hit"
+        ],
+        [
+          57,
+          "Taiko Crash"
+        ],
+        [
+          58,
+          "Taiko Crash"
+        ],
+        [
+          60,
+          "Taiko Drum 7"
+        ],
+        [
+          61,
+          "Taiko Drum 7"
+        ],
+        [
+          62,
+          "Taiko Drum 8"
+        ],
+        [
+          63,
+          "Taiko Drum 8"
+        ],
+        [
+          65,
+          "Taiko Drum 7+8"
+        ],
+        [
+          66,
+          "Taiko Drum 7+8"
+        ],
+        [
+          67,
+          "Taiko Drum Sticks"
+        ],
+        [
+          68,
+          "Taiko Drum Sticks"
+        ],
+        [
+          69,
+          "Taiko Lt Sticks"
+        ],
+        [
+          70,
+          "Taiko Lt Sticks"
+        ]
+      ],
+      "drum_kit_notes": [
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 38,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "taiko drums factory presets/taiko beat 2.floe-preset",
+        "reference": {
+          "display": "Taiko Drums Factory Presets/Taiko Beat 2.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Taiko Drums Factory Presets",
+          "category_rest": "Taiko Beat 2.floe-preset",
+          "path_rest": "Taiko Drums Factory Presets/Taiko Beat 2.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          36,
+          "Taiko Drum 1"
+        ],
+        [
+          37,
+          "Taiko Drum 1"
+        ],
+        [
+          38,
+          "Taiko Drum 2"
+        ],
+        [
+          39,
+          "Taiko Drum 2"
+        ],
+        [
+          41,
+          "Taiko Drum 1-high"
+        ],
+        [
+          42,
+          "Taiko Drum 1-high"
+        ],
+        [
+          43,
+          "Taiko Drum 2-high"
+        ],
+        [
+          44,
+          "Taiko Drum 2-high"
+        ],
+        [
+          45,
+          "Taiko Drum 3"
+        ],
+        [
+          46,
+          "Taiko Drum 3"
+        ],
+        [
+          48,
+          "Taiko Drum 4"
+        ],
+        [
+          49,
+          "Taiko Drum 4"
+        ],
+        [
+          50,
+          "Taiko Drum 5"
+        ],
+        [
+          51,
+          "Taiko Drum 5"
+        ],
+        [
+          53,
+          "Taiko Drum 6"
+        ],
+        [
+          54,
+          "Taiko Drum 6"
+        ],
+        [
+          55,
+          "Taiko Hit"
+        ],
+        [
+          56,
+          "Taiko Hit"
+        ],
+        [
+          57,
+          "Taiko Crash"
+        ],
+        [
+          58,
+          "Taiko Crash"
+        ],
+        [
+          60,
+          "Taiko Drum 7"
+        ],
+        [
+          61,
+          "Taiko Drum 7"
+        ],
+        [
+          62,
+          "Taiko Drum 8"
+        ],
+        [
+          63,
+          "Taiko Drum 8"
+        ],
+        [
+          65,
+          "Taiko Drum 7+8"
+        ],
+        [
+          66,
+          "Taiko Drum 7+8"
+        ],
+        [
+          67,
+          "Taiko Drum Sticks"
+        ],
+        [
+          68,
+          "Taiko Drum Sticks"
+        ],
+        [
+          69,
+          "Taiko Lt Sticks"
+        ],
+        [
+          70,
+          "Taiko Lt Sticks"
+        ]
+      ],
+      "drum_kit_notes": [
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "taiko drums factory presets/taiko beat.floe-preset",
+        "reference": {
+          "display": "Taiko Drums Factory Presets/Taiko Beat.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Taiko Drums Factory Presets",
+          "category_rest": "Taiko Beat.floe-preset",
+          "path_rest": "Taiko Drums Factory Presets/Taiko Beat.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          36,
+          "Taiko Drum 1"
+        ],
+        [
+          37,
+          "Taiko Drum 1"
+        ],
+        [
+          38,
+          "Taiko Drum 2"
+        ],
+        [
+          39,
+          "Taiko Drum 2"
+        ],
+        [
+          41,
+          "Taiko Drum 1-high"
+        ],
+        [
+          42,
+          "Taiko Drum 1-high"
+        ],
+        [
+          43,
+          "Taiko Drum 2-high"
+        ],
+        [
+          44,
+          "Taiko Drum 2-high"
+        ],
+        [
+          45,
+          "Taiko Drum 3"
+        ],
+        [
+          46,
+          "Taiko Drum 3"
+        ],
+        [
+          48,
+          "Taiko Drum 4"
+        ],
+        [
+          49,
+          "Taiko Drum 4"
+        ],
+        [
+          50,
+          "Taiko Drum 5"
+        ],
+        [
+          51,
+          "Taiko Drum 5"
+        ],
+        [
+          53,
+          "Taiko Drum 6"
+        ],
+        [
+          54,
+          "Taiko Drum 6"
+        ],
+        [
+          55,
+          "Taiko Hit"
+        ],
+        [
+          56,
+          "Taiko Hit"
+        ],
+        [
+          57,
+          "Taiko Crash"
+        ],
+        [
+          58,
+          "Taiko Crash"
+        ],
+        [
+          60,
+          "Taiko Drum 7"
+        ],
+        [
+          61,
+          "Taiko Drum 7"
+        ],
+        [
+          62,
+          "Taiko Drum 8"
+        ],
+        [
+          63,
+          "Taiko Drum 8"
+        ],
+        [
+          65,
+          "Taiko Drum 7+8"
+        ],
+        [
+          66,
+          "Taiko Drum 7+8"
+        ],
+        [
+          67,
+          "Taiko Drum Sticks"
+        ],
+        [
+          68,
+          "Taiko Drum Sticks"
+        ],
+        [
+          69,
+          "Taiko Lt Sticks"
+        ],
+        [
+          70,
+          "Taiko Lt Sticks"
+        ]
+      ],
+      "drum_kit_notes": [
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "xylophone factory presets/realistic xylophone.floe-preset",
+        "reference": {
+          "display": "Xylophone Factory Presets/Realistic Xylophone.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Xylophone Factory Presets",
+          "category_rest": "Realistic Xylophone.floe-preset",
+          "path_rest": "Xylophone Factory Presets/Realistic Xylophone.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 20,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "xylophone factory presets/sequenced bars.floe-preset",
+        "reference": {
+          "display": "Xylophone Factory Presets/Sequenced Bars.floe-preset",
+          "plugin": "id:com.floe-audio.floe"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "Xylophone Factory Presets",
+          "category_rest": "Sequenced Bars.floe-preset",
+          "path_rest": "Xylophone Factory Presets/Sequenced Bars.floe-preset",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 20,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.0.2",
+          "routing_unresolved": "com.floe-audio.floe 2.0.2: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 12247.24,
+              "pitch_span_cents": 1698.76,
+              "rate_hz": 3.3,
+              "raw_pitch_span_cents": 1680.53,
+              "sine_r2": 0.112,
+              "sine_span_cents": 446.23
+            },
+            null
+          ]
+        }
+      }
+    }
+  ]
+}

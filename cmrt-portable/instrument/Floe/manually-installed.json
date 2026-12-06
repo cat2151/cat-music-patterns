@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Floe",
+    "plugin_id": "com.floe-audio.floe"
+  },
+  "origin": "manually-installed",
+  "patches": []
+}

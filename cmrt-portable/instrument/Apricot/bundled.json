@@ -1,0 +1,5341 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Apricot",
+    "plugin_id": "nakst.Apricot"
+  },
+  "origin": "bundled",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar dirty square fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR Dirty Square FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR Dirty Square FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR Dirty Square FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 1785,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar everlasting 1.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR Everlasting 1.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR Everlasting 1.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR Everlasting 1.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar everlasting 2.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR Everlasting 2.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR Everlasting 2.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR Everlasting 2.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar hard hitter.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR Hard Hitter.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR Hard Hitter.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR Hard Hitter.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar infected.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR Infected.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR Infected.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR Infected.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar my promise.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR My Promise.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR My Promise.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR My Promise.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9623.77,
+              "pitch_span_cents": 589.63,
+              "rate_hz": 3.75,
+              "raw_pitch_span_cents": 485.45,
+              "sine_r2": 0.088,
+              "sine_span_cents": 219.82
+            },
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar retro line.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR Retro Line.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR Retro Line.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR Retro Line.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar spacing out.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR Spacing Out.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR Spacing Out.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR Spacing Out.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory arps/ar synapse.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Arps/AR Synapse.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Arps",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Arps/AR Synapse.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Arps/AR Synapse.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba acid groove fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Acid Groove FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Acid Groove FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Acid Groove FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.35,
+              "pitch_span_cents": 0.67,
+              "rate_hz": 3.6,
+              "raw_pitch_span_cents": 0.75,
+              "sine_r2": 0.159,
+              "sine_span_cents": 0.41
+            },
+            {
+              "median_pitch_cents": 9638.35,
+              "pitch_span_cents": 0.67,
+              "rate_hz": 3.6,
+              "raw_pitch_span_cents": 0.75,
+              "sine_r2": 0.159,
+              "sine_span_cents": 0.41
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba full up.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Full Up.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Full Up.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Full Up.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 7239.12,
+              "pitch_span_cents": 1242.63,
+              "rate_hz": 3.0,
+              "raw_pitch_span_cents": 1208.64,
+              "sine_r2": 0.084,
+              "sine_span_cents": 444.74
+            },
+            {
+              "median_pitch_cents": 7239.12,
+              "pitch_span_cents": 1242.63,
+              "rate_hz": 3.0,
+              "raw_pitch_span_cents": 1208.64,
+              "sine_r2": 0.084,
+              "sine_span_cents": 444.74
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba interstate.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Interstate.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Interstate.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Interstate.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba offbeat fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Offbeat FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Offbeat FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Offbeat FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.93,
+              "pitch_span_cents": 18.45,
+              "rate_hz": 3.0,
+              "raw_pitch_span_cents": 21.95,
+              "sine_r2": 0.356,
+              "sine_span_cents": 8.58
+            },
+            {
+              "median_pitch_cents": 9637.93,
+              "pitch_span_cents": 18.45,
+              "rate_hz": 3.0,
+              "raw_pitch_span_cents": 21.95,
+              "sine_r2": 0.356,
+              "sine_span_cents": 8.58
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba quicksand.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Quicksand.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Quicksand.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Quicksand.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 8471.66,
+              "pitch_span_cents": 16.36,
+              "rate_hz": 2.15,
+              "raw_pitch_span_cents": 16.25,
+              "sine_r2": 0.082,
+              "sine_span_cents": 4.23
+            },
+            {
+              "median_pitch_cents": 8473.15,
+              "pitch_span_cents": 19.04,
+              "rate_hz": 2.35,
+              "raw_pitch_span_cents": 19.12,
+              "sine_r2": 0.103,
+              "sine_span_cents": 5.86
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba see the world fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA See the World FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA See the World FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA See the World FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9643.04,
+              "pitch_span_cents": 0.61,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 0.61,
+              "sine_r2": 0.165,
+              "sine_span_cents": 0.22
+            },
+            {
+              "median_pitch_cents": 9643.04,
+              "pitch_span_cents": 0.61,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 0.61,
+              "sine_r2": 0.165,
+              "sine_span_cents": 0.22
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba super square.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Super Square.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Super Square.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Super Square.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 7238.32,
+              "pitch_span_cents": 18.32,
+              "rate_hz": 6.15,
+              "raw_pitch_span_cents": 18.64,
+              "sine_r2": 0.331,
+              "sine_span_cents": 8.85
+            },
+            {
+              "median_pitch_cents": 7238.46,
+              "pitch_span_cents": 10.07,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 10.2,
+              "sine_r2": 0.559,
+              "sine_span_cents": 6.47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba sweet tooth.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Sweet Tooth.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Sweet Tooth.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Sweet Tooth.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 8435.65,
+              "pitch_span_cents": 16.21,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 22.22,
+              "sine_r2": 0.133,
+              "sine_span_cents": 4.87
+            },
+            {
+              "median_pitch_cents": 8435.65,
+              "pitch_span_cents": 16.21,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 22.22,
+              "sine_r2": 0.133,
+              "sine_span_cents": 4.87
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba tell the truth.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Tell The Truth.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Tell The Truth.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Tell The Truth.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 7238.52,
+              "pitch_span_cents": 6.98,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 8.35,
+              "sine_r2": 0.144,
+              "sine_span_cents": 2.13
+            },
+            {
+              "median_pitch_cents": 7238.48,
+              "pitch_span_cents": 7.46,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 9.28,
+              "sine_r2": 0.156,
+              "sine_span_cents": 2.41
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba the kicker.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA The Kicker.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA The Kicker.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA The Kicker.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba vintage fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Vintage FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Vintage FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Vintage FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 8448.43,
+              "pitch_span_cents": 4.22,
+              "rate_hz": 4.1,
+              "raw_pitch_span_cents": 4.3,
+              "sine_r2": 0.661,
+              "sine_span_cents": 3.16
+            },
+            {
+              "median_pitch_cents": 8448.43,
+              "pitch_span_cents": 4.22,
+              "rate_hz": 4.1,
+              "raw_pitch_span_cents": 4.3,
+              "sine_r2": 0.661,
+              "sine_span_cents": 3.16
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory basses/ba warm and fuzzy fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Basses/BA Warm and Fuzzy FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Basses",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Basses/BA Warm and Fuzzy FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Basses/BA Warm and Fuzzy FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 8438.98,
+              "pitch_span_cents": 3.21,
+              "rate_hz": 4.1,
+              "raw_pitch_span_cents": 3.36,
+              "sine_r2": 0.645,
+              "sine_span_cents": 2.31
+            },
+            {
+              "median_pitch_cents": 8438.98,
+              "pitch_span_cents": 3.21,
+              "rate_hz": 4.1,
+              "raw_pitch_span_cents": 3.36,
+              "sine_r2": 0.645,
+              "sine_span_cents": 2.31
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory drums/dr analog clap fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Drums/DR Analog Clap FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Drums",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Drums/DR Analog Clap FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Drums/DR Analog Clap FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory drums/dr arena clap fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Drums/DR Arena Clap FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Drums",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Drums/DR Arena Clap FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Drums/DR Arena Clap FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory drums/dr bassdrum.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Drums/DR Bassdrum.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Drums",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Drums/DR Bassdrum.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Drums/DR Bassdrum.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory drums/dr closed hat fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Drums/DR Closed Hat FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Drums",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Drums/DR Closed Hat FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Drums/DR Closed Hat FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory drums/dr open hat fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Drums/DR Open Hat FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Drums",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Drums/DR Open Hat FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Drums/DR Open Hat FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx brutal screech fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Brutal Screech FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Brutal Screech FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Brutal Screech FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx bumpy slide.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Bumpy Slide.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Bumpy Slide.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Bumpy Slide.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx devious.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Devious.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Devious.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Devious.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx double helix.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Double Helix.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Double Helix.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Double Helix.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx enter the code.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Enter the Code.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Enter the Code.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Enter the Code.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx lasers!.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Lasers!.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Lasers!.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Lasers!.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx moon landing.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Moon Landing.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Moon Landing.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Moon Landing.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 7238.46,
+              "pitch_span_cents": 1317.97,
+              "rate_hz": 2.7,
+              "raw_pitch_span_cents": 1204.75,
+              "sine_r2": 0.178,
+              "sine_span_cents": 465.59
+            },
+            {
+              "median_pitch_cents": 7238.46,
+              "pitch_span_cents": 1317.97,
+              "rate_hz": 2.7,
+              "raw_pitch_span_cents": 1204.75,
+              "sine_r2": 0.178,
+              "sine_span_cents": 465.59
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx not quite chiptune.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Not Quite Chiptune.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Not Quite Chiptune.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Not Quite Chiptune.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 12036.34,
+              "pitch_span_cents": 6.9,
+              "rate_hz": 6.2,
+              "raw_pitch_span_cents": 6.98,
+              "sine_r2": 0.151,
+              "sine_span_cents": 2.53
+            },
+            {
+              "median_pitch_cents": 12036.34,
+              "pitch_span_cents": 6.9,
+              "rate_hz": 6.2,
+              "raw_pitch_span_cents": 6.98,
+              "sine_r2": 0.151,
+              "sine_span_cents": 2.53
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx sub drop fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Sub Drop FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Sub Drop FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Sub Drop FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 8424.91,
+              "pitch_span_cents": 242.44,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 2865.98,
+              "sine_r2": 0.058,
+              "sine_span_cents": 56.39
+            },
+            {
+              "median_pitch_cents": 8424.91,
+              "pitch_span_cents": 242.44,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 2865.98,
+              "sine_r2": 0.058,
+              "sine_span_cents": 56.39
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx telecom screech fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Telecom Screech FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Telecom Screech FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Telecom Screech FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory effects/fx up and up.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Effects/FX Up and Up.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Effects",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Effects/FX Up and Up.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Effects/FX Up and Up.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ch angel chords fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/CH Angel Chords FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/CH Angel Chords FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/CH Angel Chords FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ch atmospheric burnout fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/CH Atmospheric Burnout FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/CH Atmospheric Burnout FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/CH Atmospheric Burnout FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ch dude storm fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/CH Dude Storm FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/CH Dude Storm FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/CH Dude Storm FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ch past the mundane fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/CH Past the Mundane FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/CH Past the Mundane FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/CH Past the Mundane FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ch squad heavy fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/CH Squad Heavy FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/CH Squad Heavy FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/CH Squad Heavy FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld alpha wolf fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Alpha Wolf FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Alpha Wolf FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Alpha Wolf FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld anthem fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Anthem FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Anthem FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Anthem FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld ascending.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Ascending.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Ascending.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Ascending.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9653.11,
+              "pitch_span_cents": 1.55,
+              "rate_hz": 3.6,
+              "raw_pitch_span_cents": 1.67,
+              "sine_r2": 0.093,
+              "sine_span_cents": 0.4
+            },
+            {
+              "median_pitch_cents": 9653.11,
+              "pitch_span_cents": 1.55,
+              "rate_hz": 3.6,
+              "raw_pitch_span_cents": 1.67,
+              "sine_r2": 0.093,
+              "sine_span_cents": 0.4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld bit of brass.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Bit of Brass.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Bit of Brass.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Bit of Brass.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9639.91,
+              "pitch_span_cents": 1.03,
+              "rate_hz": 2.3,
+              "raw_pitch_span_cents": 1.14,
+              "sine_r2": 0.099,
+              "sine_span_cents": 0.3
+            },
+            {
+              "median_pitch_cents": 9649.92,
+              "pitch_span_cents": 3.59,
+              "rate_hz": 2.15,
+              "raw_pitch_span_cents": 4.06,
+              "sine_r2": 0.111,
+              "sine_span_cents": 1.03
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld cannibal fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Cannibal FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Cannibal FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Cannibal FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.08,
+              "pitch_span_cents": 214.98,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 14.53,
+              "sine_r2": 0.106,
+              "sine_span_cents": 233.14
+            },
+            {
+              "median_pitch_cents": 9638.08,
+              "pitch_span_cents": 214.98,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 14.53,
+              "sine_r2": 0.106,
+              "sine_span_cents": 233.14
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld cathedral organ fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Cathedral Organ FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Cathedral Organ FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Cathedral Organ FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.67,
+              "pitch_span_cents": 0.47,
+              "rate_hz": 2.7,
+              "raw_pitch_span_cents": 0.47,
+              "sine_r2": 0.319,
+              "sine_span_cents": 0.22
+            },
+            {
+              "median_pitch_cents": 9638.67,
+              "pitch_span_cents": 0.47,
+              "rate_hz": 2.7,
+              "raw_pitch_span_cents": 0.47,
+              "sine_r2": 0.319,
+              "sine_span_cents": 0.22
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld chapel organ fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Chapel Organ FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Chapel Organ FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Chapel Organ FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.59,
+              "pitch_span_cents": 1.36,
+              "rate_hz": 3.2,
+              "raw_pitch_span_cents": 1.35,
+              "sine_r2": 0.104,
+              "sine_span_cents": 0.38
+            },
+            {
+              "median_pitch_cents": 9638.59,
+              "pitch_span_cents": 1.36,
+              "rate_hz": 3.2,
+              "raw_pitch_span_cents": 1.35,
+              "sine_r2": 0.104,
+              "sine_span_cents": 0.38
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld communicate fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Communicate FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Communicate FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Communicate FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 10838.14,
+              "pitch_span_cents": 5.92,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 6.04,
+              "sine_r2": 0.371,
+              "sine_span_cents": 3.0
+            },
+            {
+              "median_pitch_cents": 10838.14,
+              "pitch_span_cents": 5.92,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 6.04,
+              "sine_r2": 0.371,
+              "sine_span_cents": 3.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld constant.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Constant.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Constant.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Constant.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.5,
+              "pitch_span_cents": 6.81,
+              "rate_hz": 2.45,
+              "raw_pitch_span_cents": 6.73,
+              "sine_r2": 0.344,
+              "sine_span_cents": 3.51
+            },
+            {
+              "median_pitch_cents": 9638.43,
+              "pitch_span_cents": 6.69,
+              "rate_hz": 2.45,
+              "raw_pitch_span_cents": 7.36,
+              "sine_r2": 0.317,
+              "sine_span_cents": 3.68
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld d-storted fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD D-storted FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD D-storted FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD D-storted FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.12,
+              "pitch_span_cents": 6.06,
+              "rate_hz": 2.8,
+              "raw_pitch_span_cents": 6.74,
+              "sine_r2": 0.445,
+              "sine_span_cents": 3.55
+            },
+            {
+              "median_pitch_cents": 9640.12,
+              "pitch_span_cents": 6.06,
+              "rate_hz": 2.8,
+              "raw_pitch_span_cents": 6.74,
+              "sine_r2": 0.445,
+              "sine_span_cents": 3.55
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld desert storm fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Desert Storm FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Desert Storm FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Desert Storm FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 7740.49,
+              "pitch_span_cents": 1997.75,
+              "rate_hz": 3.15,
+              "raw_pitch_span_cents": 1904.04,
+              "sine_r2": 0.307,
+              "sine_span_cents": 1238.88
+            },
+            {
+              "median_pitch_cents": 7740.49,
+              "pitch_span_cents": 1997.75,
+              "rate_hz": 3.15,
+              "raw_pitch_span_cents": 1904.04,
+              "sine_r2": 0.307,
+              "sine_span_cents": 1238.88
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld elevate yourself fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Elevate Yourself FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Elevate Yourself FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Elevate Yourself FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld gospel.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Gospel.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Gospel.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Gospel.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9642.56,
+              "pitch_span_cents": 8.47,
+              "rate_hz": 3.4,
+              "raw_pitch_span_cents": 8.32,
+              "sine_r2": 0.144,
+              "sine_span_cents": 2.8
+            },
+            {
+              "median_pitch_cents": 9642.56,
+              "pitch_span_cents": 8.47,
+              "rate_hz": 3.4,
+              "raw_pitch_span_cents": 8.32,
+              "sine_r2": 0.144,
+              "sine_span_cents": 2.8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld gritsaw fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Gritsaw FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Gritsaw FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Gritsaw FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 1024,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9662.0,
+              "pitch_span_cents": 76.92,
+              "rate_hz": 5.05,
+              "raw_pitch_span_cents": 76.05,
+              "sine_r2": 0.444,
+              "sine_span_cents": 49.86
+            },
+            {
+              "median_pitch_cents": 9662.0,
+              "pitch_span_cents": 76.92,
+              "rate_hz": 5.05,
+              "raw_pitch_span_cents": 76.05,
+              "sine_r2": 0.444,
+              "sine_span_cents": 49.86
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld here inside.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Here Inside.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Here Inside.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Here Inside.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld jp support fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD JP Support FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD JP Support FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD JP Support FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld mega cheese.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Mega Cheese.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Mega Cheese.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Mega Cheese.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9675.79,
+              "pitch_span_cents": 19.49,
+              "rate_hz": 5.8,
+              "raw_pitch_span_cents": 19.46,
+              "sine_r2": 0.123,
+              "sine_span_cents": 6.26
+            },
+            {
+              "median_pitch_cents": 9675.79,
+              "pitch_span_cents": 19.49,
+              "rate_hz": 5.8,
+              "raw_pitch_span_cents": 19.46,
+              "sine_r2": 0.123,
+              "sine_span_cents": 6.26
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld move around.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Move Around.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Move Around.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Move Around.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9639.34,
+              "pitch_span_cents": 3.12,
+              "rate_hz": 3.15,
+              "raw_pitch_span_cents": 8.0,
+              "sine_r2": 0.266,
+              "sine_span_cents": 1.51
+            },
+            {
+              "median_pitch_cents": 9639.34,
+              "pitch_span_cents": 3.12,
+              "rate_hz": 3.15,
+              "raw_pitch_span_cents": 8.0,
+              "sine_r2": 0.266,
+              "sine_span_cents": 1.51
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld my way fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD My Way FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD My Way FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD My Way FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld no regret.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD No Regret.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD No Regret.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD No Regret.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 8437.96,
+              "pitch_span_cents": 14.68,
+              "rate_hz": 4.1,
+              "raw_pitch_span_cents": 14.6,
+              "sine_r2": 0.984,
+              "sine_span_cents": 14.7
+            },
+            {
+              "median_pitch_cents": 8437.96,
+              "pitch_span_cents": 14.68,
+              "rate_hz": 4.1,
+              "raw_pitch_span_cents": 14.6,
+              "sine_r2": 0.984,
+              "sine_span_cents": 14.7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld olympian.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Olympian.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Olympian.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Olympian.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld past the physical fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Past the Physical FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Past the Physical FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Past the Physical FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld perplexion.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Perplexion.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Perplexion.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Perplexion.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9645.17,
+              "pitch_span_cents": 5.71,
+              "rate_hz": 2.8,
+              "raw_pitch_span_cents": 5.72,
+              "sine_r2": 0.177,
+              "sine_span_cents": 1.92
+            },
+            {
+              "median_pitch_cents": 9645.17,
+              "pitch_span_cents": 5.71,
+              "rate_hz": 2.8,
+              "raw_pitch_span_cents": 5.72,
+              "sine_r2": 0.177,
+              "sine_span_cents": 1.92
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld program 1 fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Program 1 FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Program 1 FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Program 1 FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.32,
+              "pitch_span_cents": 103.65,
+              "rate_hz": 2.8,
+              "raw_pitch_span_cents": 0.23,
+              "sine_r2": 0.091,
+              "sine_span_cents": 211.15
+            },
+            {
+              "median_pitch_cents": 9640.32,
+              "pitch_span_cents": 103.65,
+              "rate_hz": 2.8,
+              "raw_pitch_span_cents": 0.23,
+              "sine_r2": 0.091,
+              "sine_span_cents": 211.15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld promenade.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Promenade.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Promenade.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Promenade.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.0,
+              "pitch_span_cents": 0.63,
+              "rate_hz": 2.3,
+              "raw_pitch_span_cents": 0.65,
+              "sine_r2": 0.069,
+              "sine_span_cents": 0.14
+            },
+            {
+              "median_pitch_cents": 9638.0,
+              "pitch_span_cents": 0.63,
+              "rate_hz": 2.3,
+              "raw_pitch_span_cents": 0.65,
+              "sine_r2": 0.069,
+              "sine_span_cents": 0.14
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld superdirty square fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Superdirty Square FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Superdirty Square FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Superdirty Square FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld top of the sea fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Top of the Sea FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Top of the Sea FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Top of the Sea FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld typical pulse.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Typical Pulse.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Typical Pulse.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Typical Pulse.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.55,
+              "pitch_span_cents": 0.56,
+              "rate_hz": 6.25,
+              "raw_pitch_span_cents": 1.33,
+              "sine_r2": 0.104,
+              "sine_span_cents": 0.17
+            },
+            {
+              "median_pitch_cents": 9637.55,
+              "pitch_span_cents": 0.56,
+              "rate_hz": 6.25,
+              "raw_pitch_span_cents": 1.33,
+              "sine_r2": 0.104,
+              "sine_span_cents": 0.17
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld ultra.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Ultra.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Ultra.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Ultra.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9642.83,
+              "pitch_span_cents": 1.77,
+              "rate_hz": 5.1,
+              "raw_pitch_span_cents": 1.79,
+              "sine_r2": 0.108,
+              "sine_span_cents": 0.55
+            },
+            {
+              "median_pitch_cents": 9642.83,
+              "pitch_span_cents": 1.77,
+              "rate_hz": 5.1,
+              "raw_pitch_span_cents": 1.79,
+              "sine_r2": 0.108,
+              "sine_span_cents": 0.55
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory leads/ld wild style fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Leads/LD Wild Style FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Leads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Leads/LD Wild Style FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Leads/LD Wild Style FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd breathly hauntings fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Breathly Hauntings FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Breathly Hauntings FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Breathly Hauntings FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd did we make it.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Did We Make It.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Did We Make It.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Did We Make It.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.81,
+              "pitch_span_cents": 1045.98,
+              "rate_hz": 2.3,
+              "raw_pitch_span_cents": 1201.66,
+              "sine_r2": 0.059,
+              "sine_span_cents": 233.85
+            },
+            {
+              "median_pitch_cents": 9638.81,
+              "pitch_span_cents": 1045.98,
+              "rate_hz": 2.3,
+              "raw_pitch_span_cents": 1201.66,
+              "sine_r2": 0.059,
+              "sine_span_cents": 233.85
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd elder's wisdom.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Elder's Wisdom.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Elder's Wisdom.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Elder's Wisdom.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9635.72,
+              "pitch_span_cents": 15.06,
+              "rate_hz": 3.5,
+              "raw_pitch_span_cents": 7.37,
+              "sine_r2": 0.013,
+              "sine_span_cents": 29.29
+            },
+            {
+              "median_pitch_cents": 9635.72,
+              "pitch_span_cents": 15.06,
+              "rate_hz": 3.5,
+              "raw_pitch_span_cents": 7.37,
+              "sine_r2": 0.013,
+              "sine_span_cents": 29.29
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd end of the line.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD End of the Line.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD End of the Line.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD End of the Line.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9645.9,
+              "pitch_span_cents": 5.84,
+              "rate_hz": 5.0,
+              "raw_pitch_span_cents": 7.79,
+              "sine_r2": 0.073,
+              "sine_span_cents": 1.45
+            },
+            {
+              "median_pitch_cents": 9645.9,
+              "pitch_span_cents": 5.84,
+              "rate_hz": 5.0,
+              "raw_pitch_span_cents": 7.79,
+              "sine_r2": 0.073,
+              "sine_span_cents": 1.45
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd ethreal strings fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Ethreal Strings FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Ethreal Strings FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Ethreal Strings FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9639.4,
+              "pitch_span_cents": 319.19,
+              "rate_hz": 3.2,
+              "raw_pitch_span_cents": 67.0,
+              "sine_r2": 0.094,
+              "sine_span_cents": 215.97
+            },
+            {
+              "median_pitch_cents": 9639.4,
+              "pitch_span_cents": 319.19,
+              "rate_hz": 3.2,
+              "raw_pitch_span_cents": 67.0,
+              "sine_r2": 0.094,
+              "sine_span_cents": 215.97
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd hyperpad fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Hyperpad FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Hyperpad FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Hyperpad FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd in her sight.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD In Her Sight.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD In Her Sight.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD In Her Sight.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.23,
+              "pitch_span_cents": 5.56,
+              "rate_hz": 4.0,
+              "raw_pitch_span_cents": 5.42,
+              "sine_r2": 0.101,
+              "sine_span_cents": 1.61
+            },
+            {
+              "median_pitch_cents": 9637.23,
+              "pitch_span_cents": 5.56,
+              "rate_hz": 4.0,
+              "raw_pitch_span_cents": 5.42,
+              "sine_r2": 0.101,
+              "sine_span_cents": 1.61
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd jupiter.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Jupiter.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Jupiter.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Jupiter.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 8443.97,
+              "pitch_span_cents": 1428.93,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 1202.48,
+              "sine_r2": 0.23,
+              "sine_span_cents": 683.01
+            },
+            {
+              "median_pitch_cents": 8443.97,
+              "pitch_span_cents": 1428.93,
+              "rate_hz": 2.2,
+              "raw_pitch_span_cents": 1202.48,
+              "sine_r2": 0.23,
+              "sine_span_cents": 683.01
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd strings fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Strings FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Strings FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Strings FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.94,
+              "pitch_span_cents": 12.29,
+              "rate_hz": 3.9,
+              "raw_pitch_span_cents": 12.28,
+              "sine_r2": 0.343,
+              "sine_span_cents": 6.32
+            },
+            {
+              "median_pitch_cents": 9638.94,
+              "pitch_span_cents": 12.29,
+              "rate_hz": 3.9,
+              "raw_pitch_span_cents": 12.28,
+              "sine_r2": 0.343,
+              "sine_span_cents": 6.32
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd tape choir fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Tape Choir FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Tape Choir FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Tape Choir FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.18,
+              "pitch_span_cents": 242.14,
+              "rate_hz": 3.3,
+              "raw_pitch_span_cents": 13.91,
+              "sine_r2": 0.101,
+              "sine_span_cents": 213.14
+            },
+            {
+              "median_pitch_cents": 9637.18,
+              "pitch_span_cents": 242.14,
+              "rate_hz": 3.3,
+              "raw_pitch_span_cents": 13.91,
+              "sine_r2": 0.101,
+              "sine_span_cents": 213.14
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd tape strings fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Tape Strings FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Tape Strings FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Tape Strings FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd too many dreams.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Too Many Dreams.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Too Many Dreams.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Too Many Dreams.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9635.47,
+              "pitch_span_cents": 3.7,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 3.68,
+              "sine_r2": 0.213,
+              "sine_span_cents": 1.43
+            },
+            {
+              "median_pitch_cents": 9635.47,
+              "pitch_span_cents": 3.7,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 3.68,
+              "sine_r2": 0.213,
+              "sine_span_cents": 1.43
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory pads/pd truly lunar fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Pads/PD Truly Lunar FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Pads",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Pads/PD Truly Lunar FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Pads/PD Truly Lunar FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.09,
+              "pitch_span_cents": 36.3,
+              "rate_hz": 4.0,
+              "raw_pitch_span_cents": 36.29,
+              "sine_r2": 0.769,
+              "sine_span_cents": 31.99
+            },
+            {
+              "median_pitch_cents": 9640.09,
+              "pitch_span_cents": 36.3,
+              "rate_hz": 4.0,
+              "raw_pitch_span_cents": 36.29,
+              "sine_r2": 0.769,
+              "sine_span_cents": 31.99
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory plucks/pl complete.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Plucks/PL Complete.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Plucks",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Plucks/PL Complete.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Plucks/PL Complete.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.74,
+              "pitch_span_cents": 29.48,
+              "rate_hz": 4.9,
+              "raw_pitch_span_cents": 29.44,
+              "sine_r2": 0.47,
+              "sine_span_cents": 15.76
+            },
+            {
+              "median_pitch_cents": 9640.74,
+              "pitch_span_cents": 29.48,
+              "rate_hz": 4.9,
+              "raw_pitch_span_cents": 29.44,
+              "sine_r2": 0.47,
+              "sine_span_cents": 15.76
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory plucks/pl dirty wood blocks fd.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Plucks/PL Dirty Wood Blocks FD.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Plucks",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Plucks/PL Dirty Wood Blocks FD.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Plucks/PL Dirty Wood Blocks FD.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 9,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 10840.73,
+              "pitch_span_cents": 16.61,
+              "rate_hz": 5.1,
+              "raw_pitch_span_cents": 18.04,
+              "sine_r2": 0.222,
+              "sine_span_cents": 7.71
+            },
+            {
+              "median_pitch_cents": 10840.73,
+              "pitch_span_cents": 16.61,
+              "rate_hz": 5.1,
+              "raw_pitch_span_cents": 18.04,
+              "sine_r2": 0.222,
+              "sine_span_cents": 7.71
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory plucks/pl glistening.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Plucks/PL Glistening.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Plucks",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Plucks/PL Glistening.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Plucks/PL Glistening.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9642.59,
+              "pitch_span_cents": 11.04,
+              "rate_hz": 4.6,
+              "raw_pitch_span_cents": 16.69,
+              "sine_r2": 0.806,
+              "sine_span_cents": 8.45
+            },
+            {
+              "median_pitch_cents": 9642.59,
+              "pitch_span_cents": 11.04,
+              "rate_hz": 4.6,
+              "raw_pitch_span_cents": 16.69,
+              "sine_r2": 0.806,
+              "sine_span_cents": 8.45
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory plucks/pl go again.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Plucks/PL Go Again.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Plucks",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Plucks/PL Go Again.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Plucks/PL Go Again.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "apricot.clap/patches/factory plucks/pl white cloud.synthpatch",
+        "reference": {
+          "display": "Apricot.clap/patches/Factory Plucks/PL White Cloud.synthpatch",
+          "plugin": "id:nakst.Apricot"
+        },
+        "selector_category": "Plucks",
+        "sort": {
+          "category": "Apricot.clap",
+          "category_rest": "patches/Factory Plucks/PL White Cloud.synthpatch",
+          "path_rest": "Apricot.clap/patches/Factory Plucks/PL White Cloud.synthpatch",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "1.1.34",
+          "routing_unresolved": "nakst.Apricot 1.1.34: verified CC1 routing decoder unavailable",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.57,
+              "pitch_span_cents": 13.26,
+              "rate_hz": 3.4,
+              "raw_pitch_span_cents": 9.85,
+              "sine_r2": 0.025,
+              "sine_span_cents": 56.94
+            },
+            {
+              "median_pitch_cents": 9637.57,
+              "pitch_span_cents": 13.26,
+              "rate_hz": 3.4,
+              "raw_pitch_span_cents": 9.85,
+              "sine_r2": 0.025,
+              "sine_span_cents": 56.94
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

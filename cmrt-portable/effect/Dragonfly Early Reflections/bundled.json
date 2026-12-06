@@ -1,0 +1,50 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Dragonfly Early Reflections",
+    "plugin_id": "michaelwillis.dragonfly.early"
+  },
+  "origin": "bundled",
+  "presets": [
+    {
+      "json_key": "Dragonfly Early Reflections preset",
+      "value": "Abrupt Echo",
+      "display": "Dragonfly Early Reflections: Abrupt Echo"
+    },
+    {
+      "json_key": "Dragonfly Early Reflections preset",
+      "value": "Backstage Pass",
+      "display": "Dragonfly Early Reflections: Backstage Pass"
+    },
+    {
+      "json_key": "Dragonfly Early Reflections preset",
+      "value": "Concert Venue",
+      "display": "Dragonfly Early Reflections: Concert Venue"
+    },
+    {
+      "json_key": "Dragonfly Early Reflections preset",
+      "value": "Damaged Goods",
+      "display": "Dragonfly Early Reflections: Damaged Goods"
+    },
+    {
+      "json_key": "Dragonfly Early Reflections preset",
+      "value": "Elevator Pitch",
+      "display": "Dragonfly Early Reflections: Elevator Pitch"
+    },
+    {
+      "json_key": "Dragonfly Early Reflections preset",
+      "value": "Floor Thirteen",
+      "display": "Dragonfly Early Reflections: Floor Thirteen"
+    },
+    {
+      "json_key": "Dragonfly Early Reflections preset",
+      "value": "Garage Band",
+      "display": "Dragonfly Early Reflections: Garage Band"
+    },
+    {
+      "json_key": "Dragonfly Early Reflections preset",
+      "value": "Home Studio",
+      "display": "Dragonfly Early Reflections: Home Studio"
+    }
+  ]
+}

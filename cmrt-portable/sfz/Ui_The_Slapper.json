@@ -1,0 +1,606 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "Ui_The_Slapper",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/ag-slapper/ag-slapper/#ag-slapper.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/AG-Slapper/AG-Slapper/#AG-Slapper.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/AG-Slapper/AG-Slapper/#AG-Slapper.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/AG-Slapper/AG-Slapper/#AG-Slapper.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 128,
+      "sfz_sample_bytes": 284576859,
+      "sfz_sample_files": 1449,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (52 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/ag-slapper/ag-slapper/hidden_noise.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/AG-Slapper/AG-Slapper/Hidden_Noise.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/AG-Slapper/AG-Slapper/Hidden_Noise.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/AG-Slapper/AG-Slapper/Hidden_Noise.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 41,
+      "sfz_sample_bytes": 462627,
+      "sfz_sample_files": 8,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/eg-slapper/eg-slapper/#eg-slapper.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/EG-Slapper/EG-Slapper/#EG-Slapper.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/EG-Slapper/EG-Slapper/#EG-Slapper.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/EG-Slapper/EG-Slapper/#EG-Slapper.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 126,
+      "sfz_sample_bytes": 404799123,
+      "sfz_sample_files": 1449,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (52 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/eg-slapper/eg-slapper/hidden_noise.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/EG-Slapper/EG-Slapper/Hidden_Noise.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/EG-Slapper/EG-Slapper/Hidden_Noise.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/EG-Slapper/EG-Slapper/Hidden_Noise.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 462627,
+      "sfz_sample_files": 8,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/glass-x/chromatic_glass.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Glass-X/Chromatic_Glass.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/Glass-X/Chromatic_Glass.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Glass-X/Chromatic_Glass.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 42,
+      "sfz_sample_bytes": 3417035,
+      "sfz_sample_files": 32,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/glass-x/glass_harp.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Glass-X/Glass_Harp.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/Glass-X/Glass_Harp.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Glass-X/Glass_Harp.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 16916972,
+      "sfz_sample_files": 37,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/harmonics_key/harmonics_key_dry.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Harmonics_Key/Harmonics_Key_Dry.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/Harmonics_Key/Harmonics_Key_Dry.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Harmonics_Key/Harmonics_Key_Dry.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 30,
+      "sfz_sample_bytes": 19913375,
+      "sfz_sample_files": 33,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/harmonics_key/harmonics_key_efx.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Harmonics_Key/Harmonics_Key_EFX.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/Harmonics_Key/Harmonics_Key_EFX.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Harmonics_Key/Harmonics_Key_EFX.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "sfz_sample_bytes": 44680040,
+      "sfz_sample_files": 33,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/metalic/metalic.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Metalic/Metalic.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/Metalic/Metalic.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Metalic/Metalic.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 28,
+      "sfz_sample_bytes": 2707813,
+      "sfz_sample_files": 4,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/oil_lighter/oil_lighter.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Oil_Lighter/Oil_Lighter.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/Oil_Lighter/Oil_Lighter.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Oil_Lighter/Oil_Lighter.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "drum_kit": true,
+      "drum_kit_note_names": [
+        [
+          48,
+          "lighter1_Open1 +3"
+        ],
+        [
+          49,
+          "lighter1_Close1 +3"
+        ],
+        [
+          50,
+          "lighter2_Open1 +3"
+        ],
+        [
+          51,
+          "lighter2_Close1 +3"
+        ],
+        [
+          52,
+          "lighter3_Open1 +3"
+        ],
+        [
+          53,
+          "lighter3_Close1 +3"
+        ],
+        [
+          54,
+          "lighter4_Open1 +3"
+        ],
+        [
+          55,
+          "lighter4_Close1 +3"
+        ],
+        [
+          56,
+          "Fire_Miss1 +3"
+        ],
+        [
+          57,
+          "Fire1 +3"
+        ]
+      ],
+      "drum_kit_notes": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "drum_kit_one_shot_notes": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 39,
+      "sfz_sample_bytes": 6365440,
+      "sfz_sample_files": 40,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/simple_guitar/extra_octadeca_guitar/#extra_octadeca_guitar.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Simple_Guitar/Extra_Octadeca_Guitar/#Extra_Octadeca_Guitar.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/Simple_Guitar/Extra_Octadeca_Guitar/#Extra_Octadeca_Guitar.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Simple_Guitar/Extra_Octadeca_Guitar/#Extra_Octadeca_Guitar.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 53,
+      "sfz_sample_bytes": 102857218,
+      "sfz_sample_files": 256,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (5 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/simple_guitar/simple_guitar/#simple_guitar.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Simple_Guitar/Simple_Guitar/#Simple_Guitar.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/Simple_Guitar/Simple_Guitar/#Simple_Guitar.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/Simple_Guitar/Simple_Guitar/#Simple_Guitar.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 49,
+      "sfz_sample_bytes": 102857218,
+      "sfz_sample_files": 256,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (5 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/クソ音源/クソ音源.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/クソ音源/クソ音源.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/クソ音源/クソ音源.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/クソ音源/クソ音源.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 30,
+      "sfz_sample_bytes": 2071871,
+      "sfz_sample_files": 32,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 3: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_the_slapper/見てね♡/bonus_content/クソ音源/クソ音源_wide.sfz",
+        "reference": {
+          "display": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/クソ音源/クソ音源_Wide.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "Ui_The_Slapper/見てね♡/Bonus_Content/クソ音源/クソ音源_Wide.sfz",
+          "path_rest": "sfz/Ui_The_Slapper/見てね♡/Bonus_Content/クソ音源/クソ音源_Wide.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 40,
+      "sfz_sample_bytes": 2071871,
+      "sfz_sample_files": 32,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 3: SFZ contains a CC1 reference",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    }
+  ]
+}

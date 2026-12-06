@@ -1,0 +1,50 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "TONE3000",
+    "plugin_id": "com.tone3000.plugin"
+  },
+  "origin": "bundled",
+  "presets": [
+    {
+      "json_key": "TONE3000 preset",
+      "value": "Ampeg Bass Drive",
+      "display": "TONE3000: Ampeg Bass Drive"
+    },
+    {
+      "json_key": "TONE3000 preset",
+      "value": "Bogner Fullstack",
+      "display": "TONE3000: Bogner Fullstack"
+    },
+    {
+      "json_key": "TONE3000 preset",
+      "value": "Dumble Spread",
+      "display": "TONE3000: Dumble Spread"
+    },
+    {
+      "json_key": "TONE3000 preset",
+      "value": "Marshall Bluesbreaker",
+      "display": "TONE3000: Marshall Bluesbreaker"
+    },
+    {
+      "json_key": "TONE3000 preset",
+      "value": "Matchless Crunch",
+      "display": "TONE3000: Matchless Crunch"
+    },
+    {
+      "json_key": "TONE3000 preset",
+      "value": "Mesa Pitch Shift",
+      "display": "TONE3000: Mesa Pitch Shift"
+    },
+    {
+      "json_key": "TONE3000 preset",
+      "value": "Stereo Crunch Verb",
+      "display": "TONE3000: Stereo Crunch Verb"
+    },
+    {
+      "json_key": "TONE3000 preset",
+      "value": "Stereo Fuzz",
+      "display": "TONE3000: Stereo Fuzz"
+    }
+  ]
+}

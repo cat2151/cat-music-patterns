@@ -1,0 +1,2406 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "TableWarp2",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/dirty bass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Dirty Bass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Dirty Bass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Dirty Bass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 37,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.41,
+              "pitch_span_cents": 7.47,
+              "rate_hz": 2.5,
+              "raw_pitch_span_cents": 8.83,
+              "sine_r2": 0.509,
+              "sine_span_cents": 4.5
+            },
+            {
+              "median_pitch_cents": 9642.63,
+              "pitch_span_cents": 72.58,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 73.02,
+              "sine_r2": 0.985,
+              "sine_span_cents": 74.49
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/martian bass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Martian Bass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Martian Bass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Martian Bass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9644.25,
+              "pitch_span_cents": 81.39,
+              "rate_hz": 3.65,
+              "raw_pitch_span_cents": 6.6,
+              "sine_r2": 0.065,
+              "sine_span_cents": 148.42
+            },
+            {
+              "median_pitch_cents": 9652.76,
+              "pitch_span_cents": 218.84,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 82.87,
+              "sine_r2": 0.101,
+              "sine_span_cents": 215.28
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/mutant pixie bass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Mutant Pixie Bass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Mutant Pixie Bass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Mutant Pixie Bass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9643.66,
+              "pitch_span_cents": 9.95,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 10.49,
+              "sine_r2": 0.237,
+              "sine_span_cents": 4.46
+            },
+            {
+              "median_pitch_cents": 9654.52,
+              "pitch_span_cents": 73.55,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 72.99,
+              "sine_r2": 0.979,
+              "sine_span_cents": 75.48
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/pulsy octave bass 2.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Pulsy Octave Bass 2.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Pulsy Octave Bass 2.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Pulsy Octave Bass 2.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9647.35,
+              "pitch_span_cents": 1.93,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 2.07,
+              "sine_r2": 0.133,
+              "sine_span_cents": 0.56
+            },
+            {
+              "median_pitch_cents": 9651.33,
+              "pitch_span_cents": 71.33,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 71.31,
+              "sine_r2": 0.994,
+              "sine_span_cents": 72.33
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/pulsy octave bass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Pulsy Octave Bass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Pulsy Octave Bass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Pulsy Octave Bass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 8439.71,
+              "pitch_span_cents": 2.31,
+              "rate_hz": 8.05,
+              "raw_pitch_span_cents": 3.11,
+              "sine_r2": 0.249,
+              "sine_span_cents": 0.99
+            },
+            {
+              "median_pitch_cents": 8440.34,
+              "pitch_span_cents": 90.45,
+              "rate_hz": 5.0,
+              "raw_pitch_span_cents": 90.52,
+              "sine_r2": 0.997,
+              "sine_span_cents": 92.61
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/sommm bass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Sommm Bass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Sommm Bass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Sommm Bass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9639.6,
+              "pitch_span_cents": 7.74,
+              "rate_hz": 2.4,
+              "raw_pitch_span_cents": 8.55,
+              "sine_r2": 0.405,
+              "sine_span_cents": 3.61
+            },
+            {
+              "median_pitch_cents": 9641.6,
+              "pitch_span_cents": 71.74,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 71.3,
+              "sine_r2": 0.985,
+              "sine_span_cents": 72.53
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/spring bass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Spring Bass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Spring Bass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Spring Bass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 31,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.3,
+              "pitch_span_cents": 1.49,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 1.76,
+              "sine_r2": 0.208,
+              "sine_span_cents": 0.67
+            },
+            {
+              "median_pitch_cents": 9660.16,
+              "pitch_span_cents": 77.94,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 78.07,
+              "sine_r2": 0.939,
+              "sine_span_cents": 87.88
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/vocal bass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Vocal Bass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Vocal Bass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Vocal Bass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 31,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9643.34,
+              "pitch_span_cents": 17.92,
+              "rate_hz": 2.5,
+              "raw_pitch_span_cents": 23.0,
+              "sine_r2": 0.361,
+              "sine_span_cents": 8.52
+            },
+            {
+              "median_pitch_cents": 9648.08,
+              "pitch_span_cents": 80.35,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 80.53,
+              "sine_r2": 0.829,
+              "sine_span_cents": 71.3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/xor bass 2.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Xor Bass 2.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Xor Bass 2.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Xor Bass 2.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 31,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9639.15,
+              "pitch_span_cents": 3.65,
+              "rate_hz": 2.6,
+              "raw_pitch_span_cents": 4.49,
+              "sine_r2": 0.509,
+              "sine_span_cents": 2.26
+            },
+            {
+              "median_pitch_cents": 9651.84,
+              "pitch_span_cents": 80.31,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 80.4,
+              "sine_r2": 0.971,
+              "sine_span_cents": 85.26
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/bass/xor bass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Bass/Xor Bass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Bass/Xor Bass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Bass/Xor Bass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9636.64,
+              "pitch_span_cents": 12.69,
+              "rate_hz": 2.55,
+              "raw_pitch_span_cents": 11.72,
+              "sine_r2": 0.932,
+              "sine_span_cents": 12.3
+            },
+            {
+              "median_pitch_cents": 9640.31,
+              "pitch_span_cents": 84.48,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 84.11,
+              "sine_r2": 0.879,
+              "sine_span_cents": 85.26
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/drums/bass drum classic.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Drums/Bass Drum Classic.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Drums/Bass Drum Classic.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Drums/Bass Drum Classic.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/drums/hihat closed.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Drums/Hihat Closed.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Drums/Hihat Closed.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Drums/Hihat Closed.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/drums/snare explosion.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Drums/Snare Explosion.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Drums/Snare Explosion.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Drums/Snare Explosion.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/airy bells.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Airy Bells.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Airy Bells.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Airy Bells.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9634.59,
+              "pitch_span_cents": 6.91,
+              "rate_hz": 2.55,
+              "raw_pitch_span_cents": 7.3,
+              "sine_r2": 0.931,
+              "sine_span_cents": 6.29
+            },
+            {
+              "median_pitch_cents": 9638.25,
+              "pitch_span_cents": 72.44,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 72.85,
+              "sine_r2": 0.988,
+              "sine_span_cents": 73.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/bell keys.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Bell Keys.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Bell Keys.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Bell Keys.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 31,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9636.09,
+              "pitch_span_cents": 9.22,
+              "rate_hz": 2.25,
+              "raw_pitch_span_cents": 9.33,
+              "sine_r2": 0.954,
+              "sine_span_cents": 8.22
+            },
+            {
+              "median_pitch_cents": 9638.31,
+              "pitch_span_cents": 75.12,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 75.12,
+              "sine_r2": 0.991,
+              "sine_span_cents": 78.69
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/classic synth brass.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Classic Synth Brass.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Classic Synth Brass.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Classic Synth Brass.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9649.19,
+              "pitch_span_cents": 18.06,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 17.15,
+              "sine_r2": 0.159,
+              "sine_span_cents": 8.16
+            },
+            {
+              "median_pitch_cents": 9659.68,
+              "pitch_span_cents": 85.0,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 85.34,
+              "sine_r2": 0.938,
+              "sine_span_cents": 82.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/default tablewarp2.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Default Tablewarp2.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Default Tablewarp2.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Default Tablewarp2.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 31,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9644.46,
+              "pitch_span_cents": 1.81,
+              "rate_hz": 2.05,
+              "raw_pitch_span_cents": 1.79,
+              "sine_r2": 0.379,
+              "sine_span_cents": 1.21
+            },
+            {
+              "median_pitch_cents": 9650.59,
+              "pitch_span_cents": 77.72,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 77.05,
+              "sine_r2": 0.773,
+              "sine_span_cents": 68.82
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/fm clavi.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Fm Clavi.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Fm Clavi.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Fm Clavi.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9642.28,
+              "pitch_span_cents": 6.54,
+              "rate_hz": 3.3,
+              "raw_pitch_span_cents": 6.63,
+              "sine_r2": 0.946,
+              "sine_span_cents": 6.17
+            },
+            {
+              "median_pitch_cents": 9653.66,
+              "pitch_span_cents": 123.29,
+              "rate_hz": 5.55,
+              "raw_pitch_span_cents": 84.04,
+              "sine_r2": 0.048,
+              "sine_span_cents": 163.98
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/full organ.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Full Organ.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Full Organ.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Full Organ.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9643.82,
+              "pitch_span_cents": 3.78,
+              "rate_hz": 6.15,
+              "raw_pitch_span_cents": 1.16,
+              "sine_r2": 0.03,
+              "sine_span_cents": 3.53
+            },
+            {
+              "median_pitch_cents": 9673.89,
+              "pitch_span_cents": 95.04,
+              "rate_hz": 6.55,
+              "raw_pitch_span_cents": 94.54,
+              "sine_r2": 0.658,
+              "sine_span_cents": 84.79
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/funny bells.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Funny Bells.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Funny Bells.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Funny Bells.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 31,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.98,
+              "pitch_span_cents": 24.44,
+              "rate_hz": 2.55,
+              "raw_pitch_span_cents": 24.6,
+              "sine_r2": 0.994,
+              "sine_span_cents": 23.77
+            },
+            {
+              "median_pitch_cents": 9639.75,
+              "pitch_span_cents": 82.23,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 81.85,
+              "sine_r2": 0.899,
+              "sine_span_cents": 72.8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/organ grungy.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Organ Grungy.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Organ Grungy.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Organ Grungy.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.33,
+              "pitch_span_cents": 15.72,
+              "rate_hz": 5.95,
+              "raw_pitch_span_cents": 15.47,
+              "sine_r2": 0.979,
+              "sine_span_cents": 14.34
+            },
+            {
+              "median_pitch_cents": 9643.45,
+              "pitch_span_cents": 77.95,
+              "rate_hz": 6.5,
+              "raw_pitch_span_cents": 78.06,
+              "sine_r2": 0.943,
+              "sine_span_cents": 73.02
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/pixel piano.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Pixel Piano.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Pixel Piano.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Pixel Piano.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9641.89,
+              "pitch_span_cents": 1.1,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 2.02,
+              "sine_r2": 0.087,
+              "sine_span_cents": 0.3
+            },
+            {
+              "median_pitch_cents": 9651.06,
+              "pitch_span_cents": 74.19,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 74.01,
+              "sine_r2": 0.989,
+              "sine_span_cents": 76.85
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/puffs of clouds.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Puffs of Clouds.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Puffs of Clouds.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Puffs of Clouds.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9644.26,
+              "pitch_span_cents": 4.87,
+              "rate_hz": 3.8,
+              "raw_pitch_span_cents": 4.94,
+              "sine_r2": 0.595,
+              "sine_span_cents": 3.39
+            },
+            {
+              "median_pitch_cents": 9647.83,
+              "pitch_span_cents": 73.93,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 73.06,
+              "sine_r2": 0.941,
+              "sine_span_cents": 72.28
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/pwm hero lead.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Pwm Hero Lead.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Pwm Hero Lead.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Pwm Hero Lead.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9644.91,
+              "pitch_span_cents": 16.56,
+              "rate_hz": 2.9,
+              "raw_pitch_span_cents": 16.34,
+              "sine_r2": 0.038,
+              "sine_span_cents": 2.9
+            },
+            {
+              "median_pitch_cents": 9652.62,
+              "pitch_span_cents": 91.22,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 91.79,
+              "sine_r2": 0.936,
+              "sine_span_cents": 88.68
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/pwm master.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Pwm Master.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Pwm Master.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Pwm Master.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.44,
+              "pitch_span_cents": 3.19,
+              "rate_hz": 2.55,
+              "raw_pitch_span_cents": 3.2,
+              "sine_r2": 0.842,
+              "sine_span_cents": 2.77
+            },
+            {
+              "median_pitch_cents": 9643.51,
+              "pitch_span_cents": 81.08,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 81.01,
+              "sine_r2": 0.959,
+              "sine_span_cents": 87.62
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/pwm space.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Pwm Space.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Pwm Space.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Pwm Space.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "pitch_uncertain",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 8436.76,
+              "pitch_span_cents": 102.84,
+              "rate_hz": 2.8,
+              "raw_pitch_span_cents": 3.47,
+              "sine_r2": 0.06,
+              "sine_span_cents": 122.09
+            },
+            null
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/rubber keys.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Rubber Keys.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Rubber Keys.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Rubber Keys.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 34,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9646.23,
+              "pitch_span_cents": 17.5,
+              "rate_hz": 2.75,
+              "raw_pitch_span_cents": 22.03,
+              "sine_r2": 0.053,
+              "sine_span_cents": 3.48
+            },
+            {
+              "median_pitch_cents": 9653.1,
+              "pitch_span_cents": 81.67,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 86.44,
+              "sine_r2": 0.94,
+              "sine_span_cents": 78.83
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/soft acoustic guitar.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Soft Acoustic Guitar.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Soft Acoustic Guitar.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Soft Acoustic Guitar.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9637.5,
+              "pitch_span_cents": 3.06,
+              "rate_hz": 3.55,
+              "raw_pitch_span_cents": 3.19,
+              "sine_r2": 0.052,
+              "sine_span_cents": 0.7
+            },
+            {
+              "median_pitch_cents": 9640.49,
+              "pitch_span_cents": 72.56,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 72.7,
+              "sine_r2": 0.992,
+              "sine_span_cents": 75.54
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/keys/space flute.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Keys/Space Flute.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Keys/Space Flute.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Keys/Space Flute.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "no_clear_pitch_change",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9640.62,
+              "pitch_span_cents": 35.99,
+              "rate_hz": 6.55,
+              "raw_pitch_span_cents": 35.95,
+              "sine_r2": 0.969,
+              "sine_span_cents": 36.5
+            },
+            {
+              "median_pitch_cents": 9636.85,
+              "pitch_span_cents": 45.9,
+              "rate_hz": 6.4,
+              "raw_pitch_span_cents": 46.09,
+              "sine_r2": 0.944,
+              "sine_span_cents": 42.69
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/pads/ding pad.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Pads/Ding Pad.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Pads/Ding Pad.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Pads/Ding Pad.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 35,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 8443.17,
+              "pitch_span_cents": 10.8,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 10.55,
+              "sine_r2": 0.189,
+              "sine_span_cents": 4.26
+            },
+            {
+              "median_pitch_cents": 8446.8,
+              "pitch_span_cents": 77.66,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 77.93,
+              "sine_r2": 0.965,
+              "sine_span_cents": 77.62
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/pads/distorter.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Pads/Distorter.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Pads/Distorter.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Pads/Distorter.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9638.21,
+              "pitch_span_cents": 1.52,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 1.94,
+              "sine_r2": 0.152,
+              "sine_span_cents": 0.5
+            },
+            {
+              "median_pitch_cents": 9651.0,
+              "pitch_span_cents": 81.93,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 80.48,
+              "sine_r2": 0.956,
+              "sine_span_cents": 91.72
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/pads/resonant pad.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Pads/Resonant Pad.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Pads/Resonant Pad.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Pads/Resonant Pad.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 1024,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9646.06,
+              "pitch_span_cents": 2.34,
+              "rate_hz": 2.1,
+              "raw_pitch_span_cents": 4.58,
+              "sine_r2": 0.198,
+              "sine_span_cents": 0.87
+            },
+            {
+              "median_pitch_cents": 9647.6,
+              "pitch_span_cents": 115.82,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 115.98,
+              "sine_r2": 0.999,
+              "sine_span_cents": 117.43
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/pads/sitar pad.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Pads/Sitar Pad.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Pads/Sitar Pad.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Pads/Sitar Pad.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 36,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9651.55,
+              "pitch_span_cents": 17.21,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 17.17,
+              "sine_r2": 0.472,
+              "sine_span_cents": 10.77
+            },
+            {
+              "median_pitch_cents": 9651.65,
+              "pitch_span_cents": 79.27,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 78.94,
+              "sine_r2": 0.962,
+              "sine_span_cents": 76.99
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/pads/twisted pad.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Pads/Twisted Pad.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Pads/Twisted Pad.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Pads/Twisted Pad.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 32,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9643.27,
+              "pitch_span_cents": 2.51,
+              "rate_hz": 2.3,
+              "raw_pitch_span_cents": 2.8,
+              "sine_r2": 0.226,
+              "sine_span_cents": 1.26
+            },
+            {
+              "median_pitch_cents": 9645.93,
+              "pitch_span_cents": 82.24,
+              "rate_hz": 6.5,
+              "raw_pitch_span_cents": 83.26,
+              "sine_r2": 0.894,
+              "sine_span_cents": 84.41
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/pads/warm strings.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Pads/Warm Strings.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Pads/Warm Strings.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Pads/Warm Strings.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9644.92,
+              "pitch_span_cents": 5.03,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 5.17,
+              "sine_r2": 0.331,
+              "sine_span_cents": 2.81
+            },
+            {
+              "median_pitch_cents": 9649.04,
+              "pitch_span_cents": 72.52,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 72.83,
+              "sine_r2": 0.971,
+              "sine_span_cents": 76.71
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/presets/com.plogue.aria/pads/warped noise.ariax",
+        "reference": {
+          "display": "TableWarp2/Presets/com.Plogue.Aria/Pads/Warped Noise.ariax",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Presets/com.Plogue.Aria/Pads/Warped Noise.ariax",
+          "path_rest": "TableWarp2/Presets/com.Plogue.Aria/Pads/Warped Noise.ariax",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 33,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "CC1 routing for an ARIA instrument is not available from SFZ opcodes",
+          "trials": [
+            {
+              "median_pitch_cents": 9639.88,
+              "pitch_span_cents": 5.55,
+              "rate_hz": 2.0,
+              "raw_pitch_span_cents": 5.56,
+              "sine_r2": 0.128,
+              "sine_span_cents": 1.77
+            },
+            {
+              "median_pitch_cents": 9652.64,
+              "pitch_span_cents": 78.35,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 78.75,
+              "sine_r2": 0.943,
+              "sine_span_cents": 84.73
+            }
+          ]
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "tablewarp2/programs/tablewarp2.sfz",
+        "reference": {
+          "display": "TableWarp2/Programs/TableWarp2.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "TableWarp2",
+          "category_rest": "Programs/TableWarp2.sfz",
+          "path_rest": "TableWarp2/Programs/TableWarp2.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 31,
+      "sfz_sample_bytes": 0,
+      "sfz_sample_files": 0,
+      "cc1": {
+        "pitch_change_likely": true,
+        "observation": {
+          "classification": "vibrato_increase_candidate",
+          "conditions": {
+            "analysis": "nsdf_pitch_comparison_v2",
+            "block_samples": 512,
+            "cc1_values": [
+              0,
+              127
+            ],
+            "duration_seconds": 2,
+            "fresh_instance_per_cc": true,
+            "note_number": 60,
+            "preroll_blocks": 10,
+            "sample_rate_hz": 48000,
+            "velocity": 100
+          },
+          "frame_samples": 4096,
+          "method": "audio",
+          "plugin_version": "2.1.2.4",
+          "routing_unresolved": "SFZ line 6: SFZ contains a CC1 reference",
+          "trials": [
+            {
+              "median_pitch_cents": 9644.46,
+              "pitch_span_cents": 1.81,
+              "rate_hz": 2.05,
+              "raw_pitch_span_cents": 1.79,
+              "sine_r2": 0.379,
+              "sine_span_cents": 1.21
+            },
+            {
+              "median_pitch_cents": 9650.59,
+              "pitch_span_cents": 77.72,
+              "rate_hz": 6.45,
+              "raw_pitch_span_cents": 77.05,
+              "sine_r2": 0.773,
+              "sine_span_cents": 68.82
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

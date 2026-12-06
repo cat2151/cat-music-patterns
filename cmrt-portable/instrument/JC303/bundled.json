@@ -1,0 +1,604 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "JC303",
+    "plugin_id": "co.midilab.JC303"
+  },
+  "origin": "bundled",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "factory/dice_acid.json",
+        "reference": {
+          "display": "factory/dice_acid.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "dice_acid.json",
+          "path_rest": "factory/dice_acid.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 1323,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/floppy_drop.json",
+        "reference": {
+          "display": "factory/floppy_drop.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "floppy_drop.json",
+          "path_rest": "factory/floppy_drop.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 12,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/formant_talk.json",
+        "reference": {
+          "display": "factory/formant_talk.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "formant_talk.json",
+          "path_rest": "factory/formant_talk.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 12,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/hoover.json",
+        "reference": {
+          "display": "factory/hoover.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "hoover.json",
+          "path_rest": "factory/hoover.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/hornet_morph.json",
+        "reference": {
+          "display": "factory/hornet_morph.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "hornet_morph.json",
+          "path_rest": "factory/hornet_morph.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 10,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/init.json",
+        "reference": {
+          "display": "factory/init.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "init.json",
+          "path_rest": "factory/init.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/mind_bender.json",
+        "reference": {
+          "display": "factory/mind_bender.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "mind_bender.json",
+          "path_rest": "factory/mind_bender.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/miss_scream.json",
+        "reference": {
+          "display": "factory/miss_scream.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "miss_scream.json",
+          "path_rest": "factory/miss_scream.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 18,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/muff_stomp.json",
+        "reference": {
+          "display": "factory/muff_stomp.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "muff_stomp.json",
+          "path_rest": "factory/muff_stomp.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 19,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/rail_crusher.json",
+        "reference": {
+          "display": "factory/rail_crusher.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "rail_crusher.json",
+          "path_rest": "factory/rail_crusher.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 19,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/ripple_lead.json",
+        "reference": {
+          "display": "factory/ripple_lead.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "ripple_lead.json",
+          "path_rest": "factory/ripple_lead.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/spicy_devil.json",
+        "reference": {
+          "display": "factory/spicy_devil.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "spicy_devil.json",
+          "path_rest": "factory/spicy_devil.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/squelch.json",
+        "reference": {
+          "display": "factory/squelch.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "squelch.json",
+          "path_rest": "factory/squelch.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/stiff_spring.json",
+        "reference": {
+          "display": "factory/stiff_spring.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "stiff_spring.json",
+          "path_rest": "factory/stiff_spring.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 12,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/sub_tracker.json",
+        "reference": {
+          "display": "factory/sub_tracker.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "sub_tracker.json",
+          "path_rest": "factory/sub_tracker.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/super_jp.json",
+        "reference": {
+          "display": "factory/super_jp.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "super_jp.json",
+          "path_rest": "factory/super_jp.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/vowel_sync.json",
+        "reference": {
+          "display": "factory/vowel_sync.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "vowel_sync.json",
+          "path_rest": "factory/vowel_sync.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "factory/wasp_sting.json",
+        "reference": {
+          "display": "factory/wasp_sting.json",
+          "plugin": "id:co.midilab.JC303"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "factory",
+          "category_rest": "wasp_sting.json",
+          "path_rest": "factory/wasp_sting.json",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 11,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "JC303 abac3b353a8eb505a45cbc884112da9e8b9b5888: processBlock handles notes and All Notes Off. CC1 is unhandled for every preset.",
+          "method": "routing",
+          "plugin_version": "0.12.3"
+        }
+      }
+    }
+  ]
+}

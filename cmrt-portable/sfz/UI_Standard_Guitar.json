@@ -1,0 +1,256 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Sforzando",
+    "plugin_id": "com.Plogue Art et Technologie, Inc.sforzando"
+  },
+  "origin": "sfz-library",
+  "library": "UI_Standard_Guitar",
+  "patches": [
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_guitar/programs/01-standard guitar ksop.sfz",
+        "reference": {
+          "display": "sfz/UI_Standard_Guitar/Programs/01-Standard Guitar KSOP.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_Standard_Guitar/Programs/01-Standard Guitar KSOP.sfz",
+          "path_rest": "sfz/UI_Standard_Guitar/Programs/01-Standard Guitar KSOP.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 578,
+      "sfz_sample_bytes": 465543097,
+      "sfz_sample_files": 2286,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (129 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_guitar/programs/02-standard guitar ksop xtracking.sfz",
+        "reference": {
+          "display": "sfz/UI_Standard_Guitar/Programs/02-Standard Guitar KSOP XTracking.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_Standard_Guitar/Programs/02-Standard Guitar KSOP XTracking.sfz",
+          "path_rest": "sfz/UI_Standard_Guitar/Programs/02-Standard Guitar KSOP XTracking.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 770,
+      "sfz_sample_bytes": 465543097,
+      "sfz_sample_files": 2286,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (129 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_guitar/programs/03-standard guitar vsop.sfz",
+        "reference": {
+          "display": "sfz/UI_Standard_Guitar/Programs/03-Standard Guitar VSOP.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_Standard_Guitar/Programs/03-Standard Guitar VSOP.sfz",
+          "path_rest": "sfz/UI_Standard_Guitar/Programs/03-Standard Guitar VSOP.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 477,
+      "sfz_sample_bytes": 462496949,
+      "sfz_sample_files": 2276,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (115 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_guitar/programs/04-standard guitar vsop xtracking.sfz",
+        "reference": {
+          "display": "sfz/UI_Standard_Guitar/Programs/04-Standard Guitar VSOP XTracking.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_Standard_Guitar/Programs/04-Standard Guitar VSOP XTracking.sfz",
+          "path_rest": "sfz/UI_Standard_Guitar/Programs/04-Standard Guitar VSOP XTracking.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 385,
+      "sfz_sample_bytes": 462496949,
+      "sfz_sample_files": 2276,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (115 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_guitar/programs/05-guitar chord central.sfz",
+        "reference": {
+          "display": "sfz/UI_Standard_Guitar/Programs/05-Guitar Chord Central.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_Standard_Guitar/Programs/05-Guitar Chord Central.sfz",
+          "path_rest": "sfz/UI_Standard_Guitar/Programs/05-Guitar Chord Central.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 391,
+      "sfz_sample_bytes": 84932330,
+      "sfz_sample_files": 192,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (110 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_guitar/programs/06-simple arpeggio.sfz",
+        "reference": {
+          "display": "sfz/UI_Standard_Guitar/Programs/06-Simple Arpeggio.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_Standard_Guitar/Programs/06-Simple Arpeggio.sfz",
+          "path_rest": "sfz/UI_Standard_Guitar/Programs/06-Simple Arpeggio.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 137,
+      "sfz_sample_bytes": 37520268,
+      "sfz_sample_files": 19,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (8 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    },
+    {
+      "audio": {
+        "normalized_display": "sfz/ui_standard_guitar/samples/legacy_samples/legacy/legacy.sfz",
+        "reference": {
+          "display": "sfz/UI_Standard_Guitar/Samples/Legacy_Samples/Legacy/Legacy.sfz",
+          "plugin": "id:com.Plogue Art et Technologie, Inc.sforzando"
+        },
+        "selector_category": null,
+        "sort": {
+          "category": "sfz",
+          "category_rest": "UI_Standard_Guitar/Samples/Legacy_Samples/Legacy/Legacy.sfz",
+          "path_rest": "sfz/UI_Standard_Guitar/Samples/Legacy_Samples/Legacy/Legacy.sfz",
+          "source_rank": 0,
+          "vendor": ""
+        },
+        "voicing": {
+          "kind": "known",
+          "voicing": "poly"
+        }
+      },
+      "first_load_error": null,
+      "second_load_error": null,
+      "second_load_ms": 24,
+      "sfz_sample_bytes": 4949504,
+      "sfz_sample_files": 14,
+      "cc1": {
+        "pitch_change_likely": false,
+        "observation": {
+          "classification": "unconnected",
+          "evidence": "SFZ program and includes (1 files, macros expanded): no CC1 reference or script. Scope: SFZ-defined routing.",
+          "method": "routing",
+          "plugin_version": "2.1.2.4"
+        }
+      }
+    }
+  ]
+}

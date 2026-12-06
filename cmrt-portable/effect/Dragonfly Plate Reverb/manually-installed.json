@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Dragonfly Plate Reverb",
+    "plugin_id": "michaelwillis.dragonfly.plate"
+  },
+  "origin": "manually-installed",
+  "presets": []
+}

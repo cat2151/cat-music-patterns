@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Dragonfly Room Reverb",
+    "plugin_id": "michaelwillis.dragonfly.room"
+  },
+  "origin": "manually-installed",
+  "presets": []
+}

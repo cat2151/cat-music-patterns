@@ -1,0 +1,9 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "TONE3000",
+    "plugin_id": "com.tone3000.plugin"
+  },
+  "origin": "manually-installed",
+  "presets": []
+}

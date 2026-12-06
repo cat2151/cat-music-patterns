@@ -1,0 +1,50 @@
+{
+  "format_version": 2,
+  "plugin": {
+    "name": "Dragonfly Plate Reverb",
+    "plugin_id": "michaelwillis.dragonfly.plate"
+  },
+  "origin": "bundled",
+  "presets": [
+    {
+      "json_key": "Dragonfly Plate Reverb preset",
+      "value": "Abrupt Plate",
+      "display": "Dragonfly Plate Reverb: Abrupt Plate"
+    },
+    {
+      "json_key": "Dragonfly Plate Reverb preset",
+      "value": "Bright Plate",
+      "display": "Dragonfly Plate Reverb: Bright Plate"
+    },
+    {
+      "json_key": "Dragonfly Plate Reverb preset",
+      "value": "Clear Plate",
+      "display": "Dragonfly Plate Reverb: Clear Plate"
+    },
+    {
+      "json_key": "Dragonfly Plate Reverb preset",
+      "value": "Dark Plate",
+      "display": "Dragonfly Plate Reverb: Dark Plate"
+    },
+    {
+      "json_key": "Dragonfly Plate Reverb preset",
+      "value": "Foil Tray",
+      "display": "Dragonfly Plate Reverb: Foil Tray"
+    },
+    {
+      "json_key": "Dragonfly Plate Reverb preset",
+      "value": "Metal Roof",
+      "display": "Dragonfly Plate Reverb: Metal Roof"
+    },
+    {
+      "json_key": "Dragonfly Plate Reverb preset",
+      "value": "Narrow Tank",
+      "display": "Dragonfly Plate Reverb: Narrow Tank"
+    },
+    {
+      "json_key": "Dragonfly Plate Reverb preset",
+      "value": "Phat Tank",
+      "display": "Dragonfly Plate Reverb: Phat Tank"
+    }
+  ]
+}
